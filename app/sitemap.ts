@@ -100,6 +100,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: absoluteUrl("/lumber-takeoff-services/"),
+      lastModified: "2026-11-28",
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: absoluteUrl("/roofing-estimating-services/"),
       lastModified: "2026-11-19",
       changeFrequency: "weekly",
@@ -274,6 +280,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: absoluteUrl("/ohio-construction-estimating-services/"),
+      lastModified: "2026-11-28",
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: absoluteUrl("/texas/houston-construction-estimating/"),
       lastModified: "2026-11-19",
       changeFrequency: "weekly",
@@ -344,6 +356,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: "2026-11-07",
       changeFrequency: "monthly",
       priority: 0.7,
+    },
+    {
+      url: absoluteUrl("/pricing/"),
+      lastModified: "2026-11-28",
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: absoluteUrl("/how-much-does-it-cost-to-build-a-bowling-alley/"),
+      lastModified: "2026-11-28",
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: absoluteUrl("/cost-to-build-a-quadplex/"),
+      lastModified: "2026-11-28",
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
     {
       url: absoluteUrl("/contact/"),

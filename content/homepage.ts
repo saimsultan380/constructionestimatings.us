@@ -617,6 +617,10 @@ export const homepage = {
       href: "/framing-estimating-services/",
     },
     {
+      title: "Lumber Takeoff Services",
+      href: "/lumber-takeoff-services/",
+    },
+    {
       title: "Structural Steel Estimating",
       href: "/structural-steel-estimating-services/",
     },
@@ -670,12 +674,14 @@ export const homepage = {
     { title: "Pennsylvania Construction Estimating", href: "/pennsylvania-construction-estimating-services/" },
     { title: "Arizona Construction Estimating", href: "/arizona-construction-estimating-services/" },
     { title: "Nevada Construction Estimating", href: "/nevada-construction-estimating-services/" },
+    { title: "Ohio Construction Estimating", href: "/ohio-construction-estimating-services/" },
   ],
   nav: [
     { href: "/", label: "Home" },
     { href: "/commercial-estimating-service/", label: "Services", menu: "services" as const },
     { href: "/concrete-estimating-services/", label: "Trades", menu: "trades" as const },
     { href: "/texas-construction-estimating-services/", label: "Areas", menu: "areas" as const },
+    { href: "/pricing/", label: "Pricing" },
     { href: "/about/", label: "About" },
     { href: "/contact/", label: "Contact" },
   ],
