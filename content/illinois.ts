@@ -1,3 +1,5 @@
+import { stateBriefs } from "@/content/area-shared";
+
 export const illinois = {
   seo: {
     title: "Construction Estimating Services Illinois | Free Quote",
@@ -7,7 +9,7 @@ export const illinois = {
   },
   hero: {
     title: "Construction Estimating Services Illinois Contractors Use for Bid Day",
-    body: "Quantities and prices are measured from your drawings with Illinois ZIP-code labor and material rates. Contractors across Chicago, the suburbs, Rockford, Peoria, and Springfield upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    body: "We measure your drawings and price labor and material to the Illinois ZIP code on the bid. Contractors across Chicago, the suburbs, Rockford, Peoria, and Springfield upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
       { value: "ZIP rates", label: "priced to your Illinois market" },
@@ -59,6 +61,13 @@ export const illinois = {
       { label: "Trades often bid in Illinois", links: [{ title: "Concrete Estimating", href: "/concrete-estimating-services/" }, { title: "Electrical Estimating", href: "/electrical-estimating-services/" }, { title: "HVAC Estimating", href: "/hvac-estimating-services/" }, { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" }, { title: "Roofing Estimating", href: "/roofing-estimating-services/" }, { title: "Sitework Estimating", href: "/sitework-estimating-services/" }] },
     ],
   },
+  briefs: stateBriefs("Illinois", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Chicago and suburban bids" },
+    { title: "MEP Estimating", href: "/mep-estimating-services/", note: "High-rise and plant systems" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Power, lighting, and gear" },
+    { title: "Plumbing Estimating", href: "/plumbing-estimating-services/", note: "Fixtures and piping" },
+    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Foundations and decks" },
+  ]),
   cities: {
     title: "Illinois Cities and Regions We Price Remotely",
     intro: "Construction estimating services Illinois metros use the same remote workflow. City pages will link here as they publish.",

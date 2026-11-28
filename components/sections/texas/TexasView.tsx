@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { texas } from "@/content/texas";
+import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
@@ -141,6 +142,8 @@ export function TexasView() {
         </div>
       </Section>
 
+      <AreaBriefs {...texas.briefs} />
+
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
@@ -148,8 +151,14 @@ export function TexasView() {
             <p className={body}>{texas.cities.intro}</p>
             <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
               {texas.cities.items.map((city) => (
-                <li key={city} className="border-b border-line py-2 text-sm text-ink">
-                  {city}
+                <li key={city.name} className="border-b border-line py-2 text-sm text-ink">
+                  {"href" in city && city.href ? (
+                    <Link href={city.href} className="font-semibold hover:text-brand-strong hover:underline">
+                      {city.name}
+                    </Link>
+                  ) : (
+                    city.name
+                  )}
                 </li>
               ))}
             </ul>

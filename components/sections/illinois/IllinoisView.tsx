@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { illinois } from "@/content/illinois";
+import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
@@ -140,6 +141,8 @@ export function IllinoisView() {
           ))}
         </div>
       </Section>
+
+      <AreaBriefs {...illinois.briefs} />
 
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">

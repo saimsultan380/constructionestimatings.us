@@ -1,3 +1,5 @@
+import { stateBriefs } from "@/content/area-shared";
+
 export const texas = {
   seo: {
     title: "Construction Estimating Services Texas | Free Quote",
@@ -7,7 +9,7 @@ export const texas = {
   },
   hero: {
     title: "Construction Estimating Services Texas Contractors Use for Bid Day",
-    body: "Quantities and prices are measured from your drawings with Texas ZIP-code labor and material rates. Contractors across Houston, Dallas, Fort Worth, Austin, and San Antonio upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    body: "We measure your drawings and price labor and material to the Texas ZIP code on the bid. Houston, Dallas, Fort Worth, Austin, and San Antonio contractors upload plans, get a free quote first, and receive the estimate in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
       { value: "ZIP rates", label: "priced to your Texas market" },
@@ -20,7 +22,7 @@ export const texas = {
   },
   answer: {
     title: "Quick Answer: How Construction Estimating Services Texas Bids Get Priced",
-    body: "Construction estimating services Texas contractors order start with a digital takeoff of your plan set, then apply local rates for the project ZIP code. You get a free quote before work starts, then an itemized Excel and PDF package you can bid from.",
+    body: "We start construction estimating services Texas contractors order with a digital takeoff, then we apply rates for the project ZIP code. You approve a free quote first. We then send Excel and PDF files you can bid from.",
   },
   snapshot: {
     title: "Texas Estimating Snapshot: Codes, Climate, and Labor Rules",
@@ -117,22 +119,30 @@ export const texas = {
       },
     ],
   },
+  briefs: stateBriefs("Texas", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Shells, cores, and ground-up bids" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Power, lighting, and gear counts" },
+    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Roof area, flashing, and accessories" },
+    { title: "Plumbing Estimating", href: "/plumbing-estimating-services/", note: "Fixtures, piping, and equipment" },
+    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "Equipment, piping, and controls" },
+    { title: "MEP Estimating", href: "/mep-estimating-services/", note: "Combined mechanical, electrical, plumbing" },
+  ]),
   cities: {
     title: "Texas Cities and Regions We Price Remotely",
-    intro: "Construction estimating services Texas metros use the same remote workflow. City pages will link here as they publish.",
+    intro: "Open a city page for local code notes. Construction estimating services Texas metros use the same remote workflow.",
     items: [
-      "Houston",
-      "Dallas",
-      "Fort Worth",
-      "Austin",
-      "San Antonio",
-      "El Paso",
-      "Plano",
-      "Corpus Christi",
-      "Arlington",
-      "Lubbock",
-      "Irving",
-      "Amarillo",
+      { name: "Houston", href: "/texas/houston-construction-estimating/" },
+      { name: "Dallas", href: "/texas/dallas-construction-estimating/" },
+      { name: "Fort Worth", href: "/texas/fort-worth-construction-estimating/" },
+      { name: "Austin", href: "/texas/austin-construction-estimating/" },
+      { name: "San Antonio", href: "/texas/san-antonio-construction-estimating/" },
+      { name: "El Paso" },
+      { name: "Plano" },
+      { name: "Corpus Christi" },
+      { name: "Arlington" },
+      { name: "Lubbock" },
+      { name: "Irving" },
+      { name: "Amarillo" },
     ],
   },
   projects: {
@@ -223,9 +233,14 @@ export const texas = {
           "Yes, when the bid documents require it. Send the wage schedule or note that the job is public, and those rates are used on the labor lines.",
       },
       {
-        question: "Can Fort Worth and Dallas contractors use the same workflow?",
+        question: "Where can I find construction estimating services near me in Texas?",
         answer:
-          "Yes. Upload the plan set with the project ZIP code. Fort Worth, Dallas, and the rest of the Metroplex use the same remote takeoff and pricing steps.",
+          "We work online in every Texas ZIP code. Search construction estimating services near me, upload the plans, and we price labor and material to that ZIP code. You do not need a local office.",
+      },
+      {
+        question: "Can I hire construction estimators for one Texas bid?",
+        answer:
+          "Yes. Hire construction estimators for one bid or keep the service on call. Each job still starts with a free quote.",
       },
       {
         question: "Do you pull permits or hold Texas trade licenses?",

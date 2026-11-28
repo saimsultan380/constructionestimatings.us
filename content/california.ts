@@ -1,3 +1,5 @@
+import { stateBriefs } from "@/content/area-shared";
+
 export const california = {
   seo: {
     title: "Construction Estimating Services California | Free Quote",
@@ -7,7 +9,7 @@ export const california = {
   },
   hero: {
     title: "Construction Estimating Services California Contractors Use for Bid Day",
-    body: "Quantities and prices are measured from your drawings with California ZIP-code labor and material rates. Contractors across Los Angeles, the Bay Area, San Diego, Sacramento, and the Central Valley upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    body: "We measure your drawings and price labor and material to the California ZIP code on the bid. Los Angeles, Bay Area, San Diego, Sacramento, and Central Valley contractors upload plans, get a free quote first, and receive the estimate in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
       { value: "ZIP rates", label: "priced to your California market" },
@@ -117,10 +119,31 @@ export const california = {
       },
     ],
   },
+  briefs: stateBriefs("California", [
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Power, lighting, and gear" },
+    { title: "Plumbing Estimating", href: "/plumbing-estimating-services/", note: "Fixtures, piping, and equipment" },
+    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Roof area and accessories" },
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Ground-up and core bids" },
+    { title: "Drywall Estimating", href: "/drywall-estimating-services/", note: "Walls, ceilings, and finishing" },
+    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "Equipment and distribution" },
+  ]),
   cities: {
     title: "California Cities and Regions We Price Remotely",
-    intro: "Construction estimating services California metros use the same remote workflow. City pages will link here as they publish.",
-    items: ["Los Angeles", "San Diego", "San Jose", "San Francisco", "Sacramento", "Oakland", "Fresno", "Long Beach", "Irvine", "Riverside", "Bakersfield", "Anaheim"],
+    intro: "Construction estimating services California metros use the same remote workflow. Open a linked city for local notes. Other cities stay on this page until a city page is published.",
+    items: [
+      { name: "Los Angeles", href: "/california/los-angeles-construction-estimating/" },
+      { name: "San Diego", href: "/california/san-diego-construction-estimating/" },
+      { name: "San Jose" },
+      { name: "San Francisco", href: "/california/san-francisco-construction-estimating/" },
+      { name: "Sacramento" },
+      { name: "Oakland" },
+      { name: "Fresno" },
+      { name: "Long Beach" },
+      { name: "Irvine" },
+      { name: "Riverside" },
+      { name: "Bakersfield" },
+      { name: "Anaheim" },
+    ],
   },
   projects: {
     title: "Project Types Common on California Bid Lists",

@@ -1,3 +1,5 @@
+import { stateBriefs } from "@/content/area-shared";
+
 export const florida = {
   seo: {
     title: "Construction Estimating Services Florida | Free Quote",
@@ -7,7 +9,7 @@ export const florida = {
   },
   hero: {
     title: "Construction Estimating Services Florida Contractors Use for Bid Day",
-    body: "Quantities and prices are measured from your drawings with Florida ZIP-code labor and material rates. Contractors across Miami, Orlando, Tampa, Jacksonville, and the Panhandle upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    body: "We measure your drawings and price labor and material to the Florida ZIP code on the bid. Contractors across Miami, Orlando, Tampa, Jacksonville, and the Panhandle upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
       { value: "ZIP rates", label: "priced to your Florida market" },
@@ -59,10 +61,31 @@ export const florida = {
       { label: "Trades often bid in Florida", links: [{ title: "Concrete Estimating", href: "/concrete-estimating-services/" }, { title: "Electrical Estimating", href: "/electrical-estimating-services/" }, { title: "HVAC Estimating", href: "/hvac-estimating-services/" }, { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" }, { title: "Roofing Estimating", href: "/roofing-estimating-services/" }, { title: "Sitework Estimating", href: "/sitework-estimating-services/" }] },
     ],
   },
+  briefs: stateBriefs("Florida", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Multifamily and hospitality" },
+    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Wind and HVHZ roof scopes" },
+    { title: "Plumbing Estimating", href: "/plumbing-estimating-services/", note: "Fixtures and piping" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Power and lighting" },
+    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "Cooling-led equipment counts" },
+    { title: "Landscape Estimating", href: "/landscape-estimating-services/", note: "Site landscape quantities" },
+  ]),
   cities: {
     title: "Florida Cities and Regions We Price Remotely",
-    intro: "Construction estimating services Florida metros use the same remote workflow. City pages will link here as they publish.",
-    items: ["Miami", "Orlando", "Tampa", "Jacksonville", "St. Petersburg", "Fort Lauderdale", "Tallahassee", "Cape Coral", "Hialeah", "Port St. Lucie", "Pembroke Pines", "Gainesville"],
+    intro: "Construction estimating services Florida metros use the same remote workflow. Open a linked city for local notes. Other cities stay on this page until a city page is published.",
+    items: [
+      { name: "Miami", href: "/florida/miami-construction-estimating/" },
+      { name: "Orlando" },
+      { name: "Tampa", href: "/florida/tampa-construction-estimating/" },
+      { name: "Jacksonville", href: "/florida/jacksonville-construction-estimating/" },
+      { name: "St. Petersburg" },
+      { name: "Fort Lauderdale" },
+      { name: "Tallahassee" },
+      { name: "Cape Coral" },
+      { name: "Hialeah" },
+      { name: "Port St. Lucie" },
+      { name: "Pembroke Pines" },
+      { name: "Gainesville" },
+    ],
   },
   projects: {
     title: "Project Types Common on Florida Bid Lists",

@@ -1,3 +1,5 @@
+import { stateBriefs } from "@/content/area-shared";
+
 export const georgia = {
   seo: {
     title: "Construction Estimating Services Georgia | Free Quote",
@@ -7,7 +9,7 @@ export const georgia = {
   },
   hero: {
     title: "Construction Estimating Services Georgia Contractors Use for Bid Day",
-    body: "Quantities and prices are measured from your drawings with Georgia ZIP-code labor and material rates. Contractors across Atlanta, Savannah, Augusta, Columbus, and Macon upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    body: "We measure your drawings and price labor and material to the Georgia ZIP code on the bid. Contractors across Atlanta, Savannah, Augusta, Columbus, and Macon upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
       { value: "ZIP rates", label: "priced to your Georgia market" },
@@ -59,6 +61,13 @@ export const georgia = {
       { label: "Trades often bid in Georgia", links: [{ title: "Concrete Estimating", href: "/concrete-estimating-services/" }, { title: "Electrical Estimating", href: "/electrical-estimating-services/" }, { title: "HVAC Estimating", href: "/hvac-estimating-services/" }, { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" }, { title: "Roofing Estimating", href: "/roofing-estimating-services/" }, { title: "Sitework Estimating", href: "/sitework-estimating-services/" }] },
     ],
   },
+  briefs: stateBriefs("Georgia", [
+    { title: "Construction Takeoff", href: "/construction-takeoff-services/", note: "Georgia takeoff packages" },
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Atlanta shells and cores" },
+    { title: "Sitework Estimating", href: "/sitework-estimating-services/", note: "Pads, utilities, and paving" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Data center and building power" },
+    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Roof area and wind details" },
+  ]),
   cities: {
     title: "Georgia Cities and Regions We Price Remotely",
     intro: "Construction estimating services Georgia metros use the same remote workflow. City pages will link here as they publish.",
