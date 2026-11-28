@@ -1,0 +1,182 @@
+import { stateBriefs } from "@/content/area-shared";
+
+export const alabama = {
+  seo: {
+    title: "Construction Estimating Services Alabama | Free Quote",
+    description:
+      "Construction estimating services Alabama contractors use for takeoffs and bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
+    path: "/alabama-construction-estimating-services/",
+  },
+  hero: {
+    title: "Construction Estimating Services Alabama Contractors Use for Bid Day",
+    body: "We measure your drawings and price labor and material to the Alabama ZIP code on the bid. General contractors, trade contractors, and builders across Birmingham, Huntsville, Mobile, Montgomery, and Tuscaloosa upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    stats: [
+      { value: "24 to 48 hrs", label: "typical turnaround" },
+      { value: "ZIP rates", label: "priced to your Alabama market" },
+      { value: "All metros", label: "served remotely statewide" },
+      { value: "$0", label: "quote before work starts" },
+    ],
+    primaryCta: "Upload Alabama Plans",
+    secondaryCta: "Get a Free Quote",
+    note: "Free quote first. NDA on request. Approve only if it fits. We estimate from plans. We do not pull permits, register as an Alabama general contractor, or claim an Alabama office.",
+  },
+  answer: {
+    title: "Quick Answer: How Construction Estimating Services Alabama Bids Get Priced",
+    body: "Construction estimating services Alabama contractors order start with a digital takeoff, then apply local rates for the project ZIP code. Coastal wind criteria, local city code adoptions, and energy requirements are followed when the documents show them. You get a free quote first, then Excel and PDF files.",
+  },
+  snapshot: {
+    title: "Alabama Estimating Snapshot: Local Codes, Coastal Wind, and Licensing",
+    intro: "Alabama municipal code adoptions, Division of Construction Management rules for state work, and Gulf Coast wind standards shape each estimate.",
+    columns: ["Factor", "What applies in Alabama", "Why it matters for estimates"],
+    rows: [
+      ["Building code", "Alabama has no universal mandatory code for private work; cities and counties adopt editions locally, commonly 2018 or 2021 IBC and IRC. State public buildings and schools fall under the Alabama Division of Construction Management (DCM).", "Confirm the municipal jurisdiction edition before locking assemblies and framing details"],
+      ["Energy code", "The Alabama Energy and Residential Codes establish minimum requirements based on the 2015 IECC with state amendments for commercial and residential construction.", "Insulation R-values, window SHGC ratings, and mechanical duct testing lines follow local energy notes"],
+      ["Climate zones", "Alabama spans IECC climate zones 2A (Gulf Coast, Mobile, and Baldwin counties) and 3A (central and northern counties including Birmingham and Huntsville).", "Envelope thermal resistance, moisture retarders, and cooling load allowances shift by latitude"],
+      ["Coastal wind and flood", "Mobile and Baldwin counties face severe tropical wind hazards under ASCE 7, with design wind speeds up to 140 to 160 mph, coastal flood zones, and Fortified construction criteria.", "Roof attachment schedules, impact-rated openings, continuous load paths, and hurricane clips increase scope"],
+      ["Licensing", "Commercial prime and subcontractors on contracts valued at $50,000 or more must be licensed by the Alabama Licensing Board for General Contractors. Residential builders are licensed by the Home Builders Licensure Board.", "We estimate quantities from drawings. State contractor licensing and bonding remain with the bidder"],
+      ["Prevailing wage", "Alabama has no state prevailing wage law. Federal Davis-Bacon Act wage scales apply when federal funding is involved.", "Send federal wage determinations when bidding government or defense sector work"],
+      ["Permitting", "Administered locally by municipal building departments such as Birmingham Planning, Engineering & Permits, and Huntsville Inspection Department.", "Local addenda and permit review comments move faster when included in the plan upload"],
+      ["Common project types", "Aerospace and defense facilities, automotive assembly plants, industrial warehouses, healthcare campuses, and coastal hospitality developments.", "Huntsville defense specifications and Gulf Coast wind standards appear frequently on bid sets"],
+    ],
+  },
+  localImpact: {
+    title: "How Alabama Conditions Change a Construction Estimate",
+    intro: "A Huntsville defense technology lab and a Gulf Shores beachfront development do not share the same labor or wind assumptions.",
+    columns: ["Local factor", "What we adjust"],
+    rows: [
+      ["ZIP-code labor", "Crew rates follow the city and region, not a national average"],
+      ["Coastal wind design", "Fastener patterns, framing ties, and impact glazing follow coastal engineering notes"],
+      ["Climate zone 2A and 3A", "Insulation quantities and cooling equipment efficiencies match local energy criteria"],
+      ["Foundation conditions", "Shallow footing depths reflect warm climate design, adjusted for coastal sand or inland clay"],
+      ["Industrial specs", "Heavy slab rebar, equipment pads, and electrical gear match manufacturing drawings"],
+      ["Federal wage scales", "Applied to military base and federally funded projects when specified"],
+    ],
+  },
+  services: {
+    title: "Construction Estimating Services Available for Alabama Projects",
+    intro: "Pick the service or trade page that matches the package you are bidding.",
+    groups: [
+      {
+        label: "Project types",
+        links: [
+          { title: "Commercial Estimating", href: "/commercial-estimating-service/" },
+          { title: "Residential Estimating", href: "/residential-estimating-services/" },
+          { title: "Industrial Estimating", href: "/industrial-estimating-services/" },
+          { title: "Renovation Estimating", href: "/renovation-estimating-services/" },
+        ],
+      },
+      {
+        label: "Takeoff and specialty",
+        links: [
+          { title: "Construction Takeoff", href: "/construction-takeoff-services/" },
+          { title: "Blueprint Estimating", href: "/blueprint-estimating-services/" },
+          { title: "MEP Estimating", href: "/mep-estimating-services/" },
+          { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" },
+        ],
+      },
+      {
+        label: "Trades often bid in Alabama",
+        links: [
+          { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
+          { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
+          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Roofing Estimating", href: "/roofing-estimating-services/" },
+          { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/" },
+        ],
+      },
+    ],
+  },
+  briefs: stateBriefs("Alabama", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Birmingham and regional commercial bids" },
+    { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/", note: "Industrial plant framing and heavy manufacturing" },
+    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Coastal hurricane wind-rated roof systems" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Industrial power, gear, and commercial lighting" },
+    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Heavy equipment foundations, pads, and slabs" },
+    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "High-efficiency cooling systems for hot, humid climates" },
+  ]),
+  cities: {
+    title: "Alabama Cities and Regions We Price Remotely",
+    intro: "Construction estimating services Alabama metros use the same remote workflow. City pages will link here as they publish.",
+    items: [
+      "Birmingham",
+      "Huntsville",
+      "Mobile",
+      "Montgomery",
+      "Tuscaloosa",
+      "Hoover",
+      "Auburn",
+      "Dothan",
+      "Decatur",
+      "Madison",
+      "Florence",
+      "Gulf Shores",
+    ],
+  },
+  projects: {
+    title: "Project Types Common on Alabama Bid Lists",
+    intro: "Aerospace hubs, automotive corridors, and coastal resort markets require tailored trade measurements.",
+    groups: [
+      { title: "Aerospace and defense", body: "secure facilities, test labs, and hangars around Huntsville and Redstone Arsenal" },
+      { title: "Automotive and industrial", body: "assembly plants, parts suppliers, and stamping facilities along I-65 and I-20" },
+      { title: "Coastal hospitality and condos", body: "wind-rated beachfront hotels, rental developments, and marine structures" },
+      { title: "Healthcare networks", body: "hospital towers, medical office buildings, and ambulatory centers" },
+      { title: "Higher education facilities", body: "university halls, athletic complexes, and student housing projects" },
+      { title: "Logistics and distribution", body: "tilt-up warehouses and cross-dock freight terminals" },
+    ],
+  },
+  steps: {
+    title: "How Remote Estimating Works for Alabama Contractors",
+    intro: "Three steps take an Alabama plan set from upload to a bid-ready number.",
+    items: [
+      { title: "Upload and get your quote", body: "Send PDF or DWG plans with the project ZIP code and bid date. You get a free quote before work starts." },
+      { title: "Takeoff and Alabama pricing", body: "We measure the drawings and price material and labor with ZIP-code rates. Coastal wind notes, local codes, and trade addenda are applied when provided." },
+      { title: "Check and deliver", body: "A second estimator checks quantities and totals. You receive Excel and PDF files ready for bid day." },
+    ],
+    prompt: "Ready for an Alabama number? Upload your plans for a free quote.",
+    cta: "Get My Alabama Estimate",
+  },
+  start: {
+    title: "What We Need to Start an Alabama Estimate",
+    intro: "Send what you have. The quote confirms what can be measured.",
+    drawingsLabel: "Drawings and specs",
+    drawings: ["Plan set for the trades you want priced (PDF or DWG)", "Specifications, schedules, and addenda", "Wind load, coastal engineering, or foundation notes when they affect scope"],
+    detailsLabel: "Project details",
+    details: ["Alabama ZIP code and bid due date", "Commercial, industrial, or residential classification", "Your material quotes or subcontractor rates if you want them included"],
+  },
+  pricing: {
+    title: "Alabama Pricing and Turnaround",
+    intro: "You see the price first. Most estimates arrive in 24 to 48 hours.",
+    columns: ["What affects your quote", "Why it matters"],
+    items: [
+      { title: "Sheet count and trades", body: "more scope means more measuring time" },
+      { title: "Plan completeness", body: "structural wind details and MEP schedules move faster when included" },
+      { title: "Federal wage requirements", body: "Davis-Bacon wage determinations add rate verification when required" },
+      { title: "Bid due date", body: "tell us when you upload" },
+    ],
+  },
+  nearby: {
+    title: "Nearby States Contractors Also Search",
+    intro: "Working across state lines? These markets often share crews and suppliers with Alabama.",
+    items: ["Georgia", "Florida", "Tennessee", "Mississippi", "Chattanooga corridor work", "Pensacola metro work"],
+  },
+  faq: {
+    title: "Alabama Construction Estimating FAQs",
+    items: [
+      { question: "Do you have an Alabama office for construction estimating services?", answer: "No. Construction estimating services Alabama contractors order are delivered online. ZIP-code pricing builds in local labor and material rates, so you do not need a local office." },
+      { question: "How much do construction estimating services cost in Alabama?", answer: "Cost depends on sheet count, trades, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts. The quote is free. The estimate is priced." },
+      { question: "How long does an Alabama takeoff take?", answer: "Most Alabama estimates are delivered in 24 to 48 hours. Large industrial sets or specialized defense facilities can take longer, so share your bid due date when you upload." },
+      { question: "Do you price coastal wind and Fortified standards in Alabama?", answer: "Yes, when specified on the drawings. In Mobile and Baldwin counties, roof ties, impact glazing, and shear wall fastening schedules are measured to the architectural and structural notes." },
+      { question: "Can Birmingham and Mobile contractors use the same workflow?", answer: "Yes. Upload the plan set with the project ZIP code. Coastal and inland contractors follow the same remote takeoff and local pricing process." },
+      { question: "Do you hold an Alabama general contractor license or pull permits?", answer: "No. We estimate from documents. We do not pull permits or hold state contractor licenses for you." },
+      { question: "What file types can Alabama contractors upload?", answer: "PDF is most common. DWG and image plans are accepted when they are readable. Include specs, structural schedules, and addenda when you have them." },
+    ],
+  },
+  finalCta: {
+    title: "Get Your Alabama Bid Numbers Before the Deadline",
+    body: "Upload your plans to Construction Estimations for construction estimating services Alabama teams use with a free quote before work starts.",
+    primaryCta: "Upload Alabama Plans",
+    secondaryCta: "Request My Free Quote",
+    note: "NDA on request. Approve only if the quote fits.",
+  },
+} as const;

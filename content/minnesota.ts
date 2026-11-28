@@ -1,0 +1,183 @@
+import { stateBriefs } from "@/content/area-shared";
+
+export const minnesota = {
+  seo: {
+    title: "Construction Estimating Services Minnesota | Free Quote",
+    description:
+      "Construction estimating services Minnesota contractors use for takeoffs and bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
+    path: "/minnesota-construction-estimating-services/",
+  },
+  hero: {
+    title: "Construction Estimating Services Minnesota Contractors Use for Bid Day",
+    body: "We measure your drawings and price labor and material to the Minnesota ZIP code on the bid. General contractors, trade contractors, and builders across Minneapolis, Saint Paul, Rochester, Duluth, and Bloomington upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    stats: [
+      { value: "24 to 48 hrs", label: "typical turnaround" },
+      { value: "ZIP rates", label: "priced to your Minnesota market" },
+      { value: "All metros", label: "served remotely statewide" },
+      { value: "$0", label: "quote before work starts" },
+    ],
+    primaryCta: "Upload Minnesota Plans",
+    secondaryCta: "Get a Free Quote",
+    note: "Free quote first. NDA on request. Approve only if it fits. We estimate from plans. We do not pull permits, hold a Minnesota trade license, or claim a Minnesota office.",
+  },
+  answer: {
+    title: "Quick Answer: How Construction Estimating Services Minnesota Bids Get Priced",
+    body: "Construction estimating services Minnesota contractors order start with a digital takeoff, then apply local rates for the project ZIP code. Snow loads, deep frost depth, and Minnesota energy rules are followed when the drawings show them. You get a free quote first, then Excel and PDF files.",
+  },
+  snapshot: {
+    title: "Minnesota Estimating Snapshot: Cold Weather Codes, Snow, and Frost",
+    intro: "Minnesota statewide building rules, heavy ground snow loads, and deep footing requirements change the estimate.",
+    columns: ["Factor", "What applies in Minnesota", "Why it matters for estimates"],
+    rows: [
+      ["Building code", "The Minnesota State Building Code is enforced statewide by the Department of Labor and Industry (DLI), incorporating the 2020 Minnesota Building Code based on the 2018 IBC with state amendments.", "Envelope, fireproofing, and structural lines follow Minnesota specific amendments"],
+      ["Energy code", "Commercial energy follows ASHRAE 90.1-2016 and the 2018 IECC with Minnesota amendments. Residential code requires strict continuous insulation and envelope air leakage thresholds.", "Insulation thickness, continuous exterior foam, and heating efficiencies follow local energy notes"],
+      ["Climate zones", "Minnesota sits in IECC climate zones 6 and 7. The Twin Cities metro is in zone 6, while Duluth and northern counties fall into severe zone 7.", "Thermal barrier quantities and vapor retarder specifications follow the climate zone on the set"],
+      ["Snow load", "Ground snow loads range from 35 psf in southern counties to 50 to 70 psf or higher across northern Minnesota and Lake Superior ridges.", "Truss framing, structural steel sizes, and roof decking quantities follow structural snow notes"],
+      ["Frost depth", "Design frost line ranges from 42 inches in the south to 60 inches or deeper in central and northern Minnesota.", "Excavation, backfill, and foundation wall depths follow structural frost requirements"],
+      ["Licensing", "Minnesota DLI licenses residential building contractors, remodelers, roofers, plumbers, and electricians statewide. Commercial general contractors register with local cities.", "We estimate quantities from drawings. Trade licenses and bonds remain with the contractor"],
+      ["Prevailing wage", "The Minnesota Prevailing Wage Act applies to state-funded highway and commercial public building projects.", "Send wage determinations with public bid sets so labor lines match the requirement"],
+      ["Permitting", "Administered by local building inspection departments such as Minneapolis CPED, Saint Paul DSI, and county offices.", "Addenda and city plan review notes move faster when uploaded with the set"],
+      ["Common project types", "Healthcare facilities, university buildings, cold storage, industrial manufacturing, data centers, and multi-family housing.", "Winter condition allowances and cold-weather concrete heating notes appear frequently"],
+    ],
+  },
+  localImpact: {
+    title: "How Minnesota Conditions Change a Construction Estimate",
+    intro: "A Minneapolis urban core project and a northern Iron Range industrial facility do not share the same labor or frost assumptions.",
+    columns: ["Local factor", "What we adjust"],
+    rows: [
+      ["ZIP-code labor", "Crew rates follow the city and region, not a national average"],
+      ["Deep frost line", "Excavation and stem wall depths follow the 42 to 60 inch design criteria"],
+      ["High snow loads", "Roof framing and deck gauges follow the structural snow criteria"],
+      ["Zone 6 and 7 energy", "Continuous insulation, glazing U-factors, and air barriers follow state energy code"],
+      ["Winter protection", "Temporary heating and cold-weather concrete additives are priced when specified"],
+      ["State prevailing wage", "Applied to public bid sets when mandated by project contract documents"],
+    ],
+  },
+  services: {
+    title: "Construction Estimating Services Available for Minnesota Projects",
+    intro: "Pick the service or trade page that matches the package you are bidding.",
+    groups: [
+      {
+        label: "Project types",
+        links: [
+          { title: "Commercial Estimating", href: "/commercial-estimating-service/" },
+          { title: "Residential Estimating", href: "/residential-estimating-services/" },
+          { title: "Industrial Estimating", href: "/industrial-estimating-services/" },
+          { title: "Renovation Estimating", href: "/renovation-estimating-services/" },
+        ],
+      },
+      {
+        label: "Takeoff and specialty",
+        links: [
+          { title: "Construction Takeoff", href: "/construction-takeoff-services/" },
+          { title: "Blueprint Estimating", href: "/blueprint-estimating-services/" },
+          { title: "MEP Estimating", href: "/mep-estimating-services/" },
+          { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" },
+        ],
+      },
+      {
+        label: "Trades often bid in Minnesota",
+        links: [
+          { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
+          { title: "Insulation Estimating", href: "/insulation-estimating-services/" },
+          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Roofing Estimating", href: "/roofing-estimating-services/" },
+          { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/" },
+        ],
+      },
+    ],
+  },
+  briefs: stateBriefs("Minnesota", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Twin Cities and regional commercial bids" },
+    { title: "Insulation Estimating", href: "/insulation-estimating-services/", note: "Zone 6 and 7 continuous thermal assemblies" },
+    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "Heating systems and ventilation packages" },
+    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Deep frost footings and foundation slabs" },
+    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Snow-load membranes and ice barrier assemblies" },
+    { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/", note: "Beams, columns, and joist framing" },
+  ]),
+  cities: {
+    title: "Minnesota Cities and Regions We Price Remotely",
+    intro: "Construction estimating services Minnesota metros use the same remote workflow. City pages will link here as they publish.",
+    items: [
+      "Minneapolis",
+      "Saint Paul",
+      "Rochester",
+      "Duluth",
+      "Bloomington",
+      "Brooklyn Park",
+      "Plymouth",
+      "Woodbury",
+      "Lakeville",
+      "Saint Cloud",
+      "Eagan",
+      "Maple Grove",
+    ],
+  },
+  projects: {
+    title: "Project Types Common on Minnesota Bid Lists",
+    intro: "Urban commercial developments and northern industrial sites require trade-specific takeoff sheets.",
+    groups: [
+      { title: "Healthcare and medical", body: "clinics, hospital additions, and outpatient centers in Rochester and the Twin Cities" },
+      { title: "Education and campuses", body: "school district expansions and university renovations with state code rules" },
+      { title: "Cold storage and food plants", body: "insulated processing facilities and refrigerated warehouses" },
+      { title: "Multi-family residential", body: "podium buildings, senior living centers, and suburban apartments" },
+      { title: "Industrial and manufacturing", body: "heavy fabrication plants, mills, and clean room facilities" },
+      { title: "Corporate office renovations", body: "tenant improvements and interior buildouts across the metro area" },
+    ],
+  },
+  steps: {
+    title: "How Remote Estimating Works for Minnesota Contractors",
+    intro: "Three steps take a Minnesota plan set from upload to a bid-ready number.",
+    items: [
+      { title: "Upload and get your quote", body: "Send PDF or DWG plans with the project ZIP code and bid date. You get a free quote before work starts." },
+      { title: "Takeoff and Minnesota pricing", body: "We measure the drawings and price material and labor with ZIP-code rates. Frost depth, snow loads, and prevailing wage are applied when specified." },
+      { title: "Check and deliver", body: "A second estimator checks quantities and totals. You receive Excel and PDF files ready for bid day." },
+    ],
+    prompt: "Ready for a Minnesota number? Upload your plans for a free quote.",
+    cta: "Get My Minnesota Estimate",
+  },
+  start: {
+    title: "What We Need to Start a Minnesota Estimate",
+    intro: "Send what you have. The quote confirms what can be measured.",
+    drawingsLabel: "Drawings and specs",
+    drawings: ["Plan set for the trades you want priced (PDF or DWG)", "Specifications, schedules, and addenda", "Structural snow load and frost footing notes when they affect scope"],
+    detailsLabel: "Project details",
+    details: ["Minnesota ZIP code and bid due date", "Public or private project status and wage schedules", "Your material quotes or subcontractor rates if you want them included"],
+  },
+  pricing: {
+    title: "Minnesota Pricing and Turnaround",
+    intro: "You see the price first. Most estimates arrive in 24 to 48 hours.",
+    columns: ["What affects your quote", "Why it matters"],
+    items: [
+      { title: "Sheet count and trades", body: "more scope means more measuring time" },
+      { title: "Plan completeness", body: "clear structural notes and insulation schedules move faster" },
+      { title: "Public wage requirements", body: "Minnesota prevailing wage schedules add pricing checks when required" },
+      { title: "Bid due date", body: "tell us when you upload" },
+    ],
+  },
+  nearby: {
+    title: "Nearby States Contractors Also Search",
+    intro: "Working across state lines? These markets often share crews and suppliers with Minnesota.",
+    items: ["Wisconsin", "Iowa", "North Dakota", "South Dakota", "La Crosse corridor work", "Fargo-Moorhead metro work"],
+  },
+  faq: {
+    title: "Minnesota Construction Estimating FAQs",
+    items: [
+      { question: "Do you have a Minnesota office for construction estimating services?", answer: "No. Construction estimating services Minnesota contractors order are delivered online. ZIP-code pricing builds in local labor and material rates, so you do not need a local office." },
+      { question: "How much do construction estimating services cost in Minnesota?", answer: "Cost depends on sheet count, trades, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts. The quote is free. The estimate is priced." },
+      { question: "How long does a Minnesota takeoff take?", answer: "Most Minnesota estimates are delivered in 24 to 48 hours. Large commercial sets or complex multi-trade packages can take longer, so share your bid due date when you upload." },
+      { question: "Do you price Minnesota prevailing wage?", answer: "Yes, when the bid documents require it. The Minnesota Prevailing Wage Act applies to state-funded contracts. Send the wage schedule, and those rates are used on the labor lines." },
+      { question: "Can Twin Cities and outstate contractors use the same workflow?", answer: "Yes. Upload the plan set with the project ZIP code. Minneapolis, Saint Paul, Duluth, and rural county projects use the same remote takeoff and pricing steps." },
+      { question: "Do you pull Minnesota permits or hold a state contractor license?", answer: "No. We estimate from documents. We do not pull permits or hold residential building contractor or trade licenses for you." },
+      { question: "What file types can Minnesota contractors upload?", answer: "PDF is most common. DWG and image plans are accepted when they are readable. Include specs, geotechnical reports, and addenda when you have them." },
+    ],
+  },
+  finalCta: {
+    title: "Get Your Minnesota Bid Numbers Before the Deadline",
+    body: "Upload your plans to Construction Estimations for construction estimating services Minnesota teams use with a free quote before work starts.",
+    primaryCta: "Upload Minnesota Plans",
+    secondaryCta: "Request My Free Quote",
+    note: "NDA on request. Approve only if the quote fits.",
+  },
+} as const;

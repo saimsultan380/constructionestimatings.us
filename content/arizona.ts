@@ -1,0 +1,182 @@
+import { stateBriefs } from "@/content/area-shared";
+
+export const arizona = {
+  seo: {
+    title: "Construction Estimating Services Arizona | Free Quote",
+    description:
+      "Construction estimating services Arizona contractors use for takeoffs and bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
+    path: "/arizona-construction-estimating-services/",
+  },
+  hero: {
+    title: "Construction Estimating Services Arizona Contractors Use for Bid Day",
+    body: "We measure your drawings and price labor and material to the Arizona ZIP code on the bid. General contractors, trade contractors, and builders across Phoenix, Tucson, Mesa, Chandler, Scottsdale, and Glendale upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    stats: [
+      { value: "24 to 48 hrs", label: "typical turnaround" },
+      { value: "ZIP rates", label: "priced to your Arizona market" },
+      { value: "All metros", label: "served remotely statewide" },
+      { value: "$0", label: "quote before work starts" },
+    ],
+    primaryCta: "Upload Arizona Plans",
+    secondaryCta: "Get a Free Quote",
+    note: "Free quote first. NDA on request. Approve only if it fits. We estimate from plans. We do not pull permits, hold an Arizona ROC license, or claim an Arizona office.",
+  },
+  answer: {
+    title: "Quick Answer: How Construction Estimating Services Arizona Bids Get Priced",
+    body: "Construction estimating services Arizona contractors order start with a digital takeoff, then apply local rates for the project ZIP code. Desert climate zones, caliche soil conditions, and municipal code amendments are followed when the drawings show them. You get a free quote first, then Excel and PDF files.",
+  },
+  snapshot: {
+    title: "Arizona Estimating Snapshot: Desert Codes, Caliche, and ROC Licensing",
+    intro: "Arizona municipal code adoptions, extreme desert thermal criteria, and ROC contractor licensing rules govern the estimate.",
+    columns: ["Factor", "What applies in Arizona", "Why it matters for estimates"],
+    rows: [
+      ["Building code", "Arizona has no statewide building code; authority is delegated to local municipalities and counties (e.g. Phoenix, Tucson, Mesa, Maricopa County, Pima County), which adopt 2018 or 2021 IBC and IRC editions with desert amendments.", "Confirm the specific municipal or county amendments before locking quantities"],
+      ["Energy code", "Local jurisdictions enforce energy codes based on 2018 or 2021 IECC with regional desert modifications. Extreme solar heat gain coefficient (SHGC) limits and cool roof standards apply in valley cities.", "Glazing specifications, continuous exterior rigid insulation, and high-SEER mechanical equipment follow local energy notes"],
+      ["Climate zones", "Arizona features dramatic climate divergence: IECC zone 2B (hot, dry desert) across Phoenix, Tucson, and Yuma, versus zones 4B and 5B in high-elevation northern Arizona (Flagstaff and Prescott).", "Desert cooling and UV protection versus mountain snow framing and heating equipment change by project location"],
+      ["Soils and excavation", "Caliche hardpan layers and heavily cemented desert soils are prevalent across the Salt River Valley and Tucson basin.", "Mass grading, footing excavation, and utility trenching frequently require hydraulic ripper and rock breaker allowances"],
+      ["Frost depth", "Minimal frost line in desert valleys (0 to 12 inches), but Flagstaff and mountain regions require 30 to 36 inch frost footings.", "Foundation depth and stem wall concrete quantities reflect local elevation and geotech reports"],
+      ["Licensing", "The Arizona Registrar of Contractors (ROC) strictly licenses commercial (B-1, B-2), residential (B, B-3), and dual (KB-1, KB-2) contractors statewide with bonding and examination rules.", "We estimate quantities from drawings. State ROC licensing, bond limits, and trade qualifying parties remain with the bidder"],
+      ["Prevailing wage", "Arizona has no state prevailing wage law. Federal Davis-Bacon Act wage scales apply on federal, military, and tribal land projects.", "Send federal wage schedules when bidding military base work or federally supported infrastructure"],
+      ["Common project types", "Semiconductor fabs, hyperscale data centers, mega-distribution industrial parks along Loop 202 and Loop 303, master-planned residential communities, luxury desert resorts, and utility solar installations.", "Clean room assemblies, heavy power infrastructure, and desert civil sitework appear frequently"],
+    ],
+  },
+  localImpact: {
+    title: "How Arizona Conditions Change a Construction Estimate",
+    intro: "A Phoenix chip manufacturing facility and a Flagstaff mountain residential project do not share the same labor or environmental assumptions.",
+    columns: ["Local factor", "What we adjust"],
+    rows: [
+      ["ZIP-code labor", "Crew rates follow the city and region, not a national average"],
+      ["Caliche excavation", "Trenching and foundation equipment rates account for rock and cemented hardpan"],
+      ["Zone 2B desert energy", "Low SHGC solar glazing, cool roofs, and high-efficiency HVAC equipment match desert criteria"],
+      ["High-elevation snow", "Roof trusses and framing in northern Arizona reflect structural snow notes"],
+      ["Shallow desert footings", "Excavation and foundation scope follow the project geotechnical report"],
+      ["Federal wage scales", "Applied to military base and tribal reservation contracts when mandated"],
+    ],
+  },
+  services: {
+    title: "Construction Estimating Services Available for Arizona Projects",
+    intro: "Pick the service or trade page that matches the package you are bidding.",
+    groups: [
+      {
+        label: "Project types",
+        links: [
+          { title: "Commercial Estimating", href: "/commercial-estimating-service/" },
+          { title: "Residential Estimating", href: "/residential-estimating-services/" },
+          { title: "Industrial Estimating", href: "/industrial-estimating-services/" },
+          { title: "Renovation Estimating", href: "/renovation-estimating-services/" },
+        ],
+      },
+      {
+        label: "Takeoff and specialty",
+        links: [
+          { title: "Construction Takeoff", href: "/construction-takeoff-services/" },
+          { title: "Blueprint Estimating", href: "/blueprint-estimating-services/" },
+          { title: "MEP Estimating", href: "/mep-estimating-services/" },
+          { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" },
+        ],
+      },
+      {
+        label: "Trades often bid in Arizona",
+        links: [
+          { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
+          { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
+          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Roofing Estimating", href: "/roofing-estimating-services/" },
+          { title: "Sitework Estimating", href: "/sitework-estimating-services/" },
+        ],
+      },
+    ],
+  },
+  briefs: stateBriefs("Arizona", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Valley and statewide commercial bids" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Industrial power, substations, and data center feeds" },
+    { title: "Sitework Estimating", href: "/sitework-estimating-services/", note: "Desert mass grading, retention basins, and caliche excavation" },
+    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Post-tension slabs, tilt-up panels, and equipment pads" },
+    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "Extreme summer cooling loads and chilled water systems" },
+    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Cool roof reflective membranes and desert insulation" },
+  ]),
+  cities: {
+    title: "Arizona Cities and Regions We Price Remotely",
+    intro: "Construction estimating services Arizona metros use the same remote workflow. City pages will link here as they publish.",
+    items: [
+      "Phoenix",
+      "Tucson",
+      "Mesa",
+      "Chandler",
+      "Scottsdale",
+      "Glendale",
+      "Gilbert",
+      "Tempe",
+      "Peoria",
+      "Surprise",
+      "Yuma",
+      "Flagstaff",
+    ],
+  },
+  projects: {
+    title: "Project Types Common on Arizona Bid Lists",
+    intro: "Semiconductor facilities, mega-warehouses, and desert residential subdivisions require comprehensive takeoff sheets.",
+    groups: [
+      { title: "Semiconductor and clean rooms", body: "fabs, chemical distribution spaces, and high-tech manufacturing in Phoenix and Chandler" },
+      { title: "Data centers and mission critical", body: "hyperscale facilities with redundant power, backup generators, and heavy cooling" },
+      { title: "Industrial logistics parks", body: "tilt-up distribution centers and freight warehouses along the Loop 303 corridor" },
+      { title: "Master-planned residential", body: "single-family subdivisions, multi-family garden complexes, and clubhouse amenities" },
+      { title: "Hospitality and luxury resorts", body: "destination hotels, casitas, and outdoor recreation structures" },
+      { title: "Healthcare and medical centers", body: "regional hospital additions, outpatient clinics, and surgery centers" },
+    ],
+  },
+  steps: {
+    title: "How Remote Estimating Works for Arizona Contractors",
+    intro: "Three steps take an Arizona plan set from upload to a bid-ready number.",
+    items: [
+      { title: "Upload and get your quote", body: "Send PDF or DWG plans with the project ZIP code and bid date. You get a free quote before work starts." },
+      { title: "Takeoff and Arizona pricing", body: "We measure the drawings and price material and labor with ZIP-code rates. Caliche soil allowances, desert energy details, and municipal amendments are applied when provided." },
+      { title: "Check and deliver", body: "A second estimator checks quantities and totals. You receive Excel and PDF files ready for bid day." },
+    ],
+    prompt: "Ready for an Arizona number? Upload your plans for a free quote.",
+    cta: "Get My Arizona Estimate",
+  },
+  start: {
+    title: "What We Need to Start an Arizona Estimate",
+    intro: "Send what you have. The quote confirms what can be measured.",
+    drawingsLabel: "Drawings and specs",
+    drawings: ["Plan set for the trades you want priced (PDF or DWG)", "Specifications, schedules, and addenda", "Geotechnical reports showing caliche or rock notes when they affect sitework"],
+    detailsLabel: "Project details",
+    details: ["Arizona ZIP code and bid due date", "Municipal jurisdiction and project type", "Your material quotes or subcontractor rates if you want them included"],
+  },
+  pricing: {
+    title: "Arizona Pricing and Turnaround",
+    intro: "You see the price first. Most estimates arrive in 24 to 48 hours.",
+    columns: ["What affects your quote", "Why it matters"],
+    items: [
+      { title: "Sheet count and trades", body: "more scope means more measuring time" },
+      { title: "Plan completeness", body: "detailed MEP and sitework drawings move faster" },
+      { title: "Federal wage requirements", body: "Davis-Bacon wage schedules add rate verification when required" },
+      { title: "Bid due date", body: "tell us when you upload" },
+    ],
+  },
+  nearby: {
+    title: "Nearby States Contractors Also Search",
+    intro: "Working across state lines? These markets often share crews and suppliers with Arizona.",
+    items: ["Nevada", "California", "Utah", "New Mexico", "Colorado", "Las Vegas corridor work"],
+  },
+  faq: {
+    title: "Arizona Construction Estimating FAQs",
+    items: [
+      { question: "Do you have an Arizona office for construction estimating services?", answer: "No. Construction estimating services Arizona contractors order are delivered online. ZIP-code pricing builds in local labor and material rates, so you do not need a local office." },
+      { question: "How much do construction estimating services cost in Arizona?", answer: "Cost depends on sheet count, trades, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts. The quote is free. The estimate is priced." },
+      { question: "How long does an Arizona takeoff take?", answer: "Most Arizona estimates are delivered in 24 to 48 hours. Large industrial sets or specialized semiconductor packages can take longer, so share your bid due date when you upload." },
+      { question: "Do you account for caliche and rock excavation in Arizona?", answer: "Yes, when geotechnical reports or earthwork specifications call out caliche or rock layers. We separate rock excavation and trenching quantities so you can apply appropriate equipment rates." },
+      { question: "Can Phoenix, Tucson, and northern Arizona contractors use the same workflow?", answer: "Yes. Upload the plan set with the project ZIP code. Valley desert projects and northern mountain builds use the same remote takeoff and local ZIP-code pricing steps." },
+      { question: "Do you hold an Arizona ROC license or pull municipal permits?", answer: "No. We estimate from documents. We do not pull permits or hold Arizona Registrar of Contractors licenses for you." },
+      { question: "What file types can Arizona contractors upload?", answer: "PDF is most common. DWG and image plans are accepted when they are readable. Include specs, geotech reports, and addenda when you have them." },
+    ],
+  },
+  finalCta: {
+    title: "Get Your Arizona Bid Numbers Before the Deadline",
+    body: "Upload your plans to Construction Estimations for construction estimating services Arizona teams use with a free quote before work starts.",
+    primaryCta: "Upload Arizona Plans",
+    secondaryCta: "Request My Free Quote",
+    note: "NDA on request. Approve only if the quote fits.",
+  },
+} as const;

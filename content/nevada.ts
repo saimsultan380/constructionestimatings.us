@@ -1,0 +1,182 @@
+import { stateBriefs } from "@/content/area-shared";
+
+export const nevada = {
+  seo: {
+    title: "Construction Estimating Services Nevada | Free Quote",
+    description:
+      "Construction estimating services Nevada contractors use for takeoffs and bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
+    path: "/nevada-construction-estimating-services/",
+  },
+  hero: {
+    title: "Construction Estimating Services Nevada Contractors Use for Bid Day",
+    body: "We measure your drawings and price labor and material to the Nevada ZIP code on the bid. General contractors, trade contractors, and commercial builders across Las Vegas, Henderson, Reno, North Las Vegas, and Sparks upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    stats: [
+      { value: "24 to 48 hrs", label: "typical turnaround" },
+      { value: "ZIP rates", label: "priced to your Nevada market" },
+      { value: "All metros", label: "served remotely statewide" },
+      { value: "$0", label: "quote before work starts" },
+    ],
+    primaryCta: "Upload Nevada Plans",
+    secondaryCta: "Get a Free Quote",
+    note: "Free quote first. NDA on request. Approve only if it fits. We estimate from plans. We do not pull permits, hold a Nevada State Contractors Board license, or claim a Nevada office.",
+  },
+  answer: {
+    title: "Quick Answer: How Construction Estimating Services Nevada Bids Get Priced",
+    body: "Construction estimating services Nevada contractors order start with a digital takeoff, then apply local rates for the project ZIP code. Regional building amendments in Clark and Washoe counties, caliche rock conditions, and Nevada prevailing wage rules are followed when the documents require them. You get a free quote first, then Excel and PDF files.",
+  },
+  snapshot: {
+    title: "Nevada Estimating Snapshot: Regional Codes, Caliche, and Prevailing Wage",
+    intro: "Southern Nevada Building Officials (SNBO) amendments, Reno high-desert climate factors, and NSCB licensing guidelines shape each estimate.",
+    columns: ["Factor", "What applies in Nevada", "Why it matters for estimates"],
+    rows: [
+      ["Building code", "Nevada enforces codes locally; Clark County jurisdictions (Las Vegas, Henderson, North Las Vegas) adopt the Southern Nevada Building Officials (SNBO) regional amendments to the 2018 or 2021 IBC and IRC. Northern Nevada (Reno, Washoe County) adopts Northern Nevada amendments.", "Resort corridors, casino fitouts, and industrial spaces follow regional code amendments"],
+      ["Energy code", "Local jurisdictions enforce energy codes based on 2018 or 2021 IECC with regional amendments. Reflective roofing, low-e solar glazing, and ventilation criteria reflect extreme desert summer conditions in the south.", "Insulation quantities, thermal envelope barriers, and cooling loads match regional energy notes"],
+      ["Climate zones", "Nevada spans distinct climate zones: IECC zone 3B (hot, dry desert) in Clark County and Las Vegas, versus zone 5B in Washoe County and Reno (high desert plateau with subfreezing winters and mountain snow).", "Cooling-dominated equipment in Las Vegas shifts to heating and snow load requirements in Reno and Tahoe areas"],
+      ["Soils and rock", "The Las Vegas Valley contains extensive caliche rock lenses, cemented gypsum, and expansive clay formations.", "Site grading, utility trenching, and footing excavation often require heavy rock rippers, hydraulic hammers, or blasting allowances"],
+      ["Licensing", "The Nevada State Contractors Board (NSCB) strictly licenses commercial and specialty contractors under Class A (Engineering), Class B (Building), and Class C (Specialty) classifications with assigned monetary bid limits.", "We estimate quantities from drawings. NSCB license classifications, bid limits, and bonds remain with the contractor"],
+      ["Prevailing wage", "Nevada Prevailing Wage Law (NRS Chapter 338) mandates prevailing wages on public works contracts valued at $100,000 or more, regulated by the Nevada Labor Commissioner.", "Public project bids must incorporate current craft wage determinations published by the Labor Commissioner"],
+      ["Permitting", "Administered by local building departments such as Clark County Department of Building & Fire Prevention, City of Las Vegas Building & Safety, and City of Reno Community Development.", "Local fire safety requirements and expedited plan review addenda move faster when included in the upload"],
+      ["Common project types", "Mega-resort casino hospitality expansions, entertainment arenas, convention facilities, hyperscale data centers in Reno and TRIC, industrial logistics parks along I-15 and I-80, and master-planned residential communities.", "Specialized finishes, heavy electrical switchgear, and complex structural packages appear frequently"],
+    ],
+  },
+  localImpact: {
+    title: "How Nevada Conditions Change a Construction Estimate",
+    intro: "A Las Vegas Strip casino renovation and a Tahoe-Reno industrial center project do not share the same labor or site assumptions.",
+    columns: ["Local factor", "What we adjust"],
+    rows: [
+      ["ZIP-code labor", "Crew rates follow the city and region, not a national average"],
+      ["Caliche hardpan excavation", "Earthwork rates account for rock trenching and pneumatic rock breakers"],
+      ["Clark County fire amendments", "Smoke evacuation, high-hazard fire protection, and egress items follow SNBO notes"],
+      ["Zone 3B vs 5B climate", "Roof insulation, glazing U-values, and mechanical equipment reflect local climate design"],
+      ["Nevada prevailing wage (NRS 338)", "Applied to public works contracts over $100,000 when required"],
+      ["Resort hospitality finishes", "High-end finishes, acoustic treatments, and architectural millwork follow interior drawings"],
+    ],
+  },
+  services: {
+    title: "Construction Estimating Services Available for Nevada Projects",
+    intro: "Pick the service or trade page that matches the package you are bidding.",
+    groups: [
+      {
+        label: "Project types",
+        links: [
+          { title: "Commercial Estimating", href: "/commercial-estimating-service/" },
+          { title: "Residential Estimating", href: "/residential-estimating-services/" },
+          { title: "Industrial Estimating", href: "/industrial-estimating-services/" },
+          { title: "Renovation Estimating", href: "/renovation-estimating-services/" },
+        ],
+      },
+      {
+        label: "Takeoff and specialty",
+        links: [
+          { title: "Construction Takeoff", href: "/construction-takeoff-services/" },
+          { title: "Blueprint Estimating", href: "/blueprint-estimating-services/" },
+          { title: "MEP Estimating", href: "/mep-estimating-services/" },
+          { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" },
+        ],
+      },
+      {
+        label: "Trades often bid in Nevada",
+        links: [
+          { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
+          { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
+          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Roofing Estimating", href: "/roofing-estimating-services/" },
+          { title: "Sitework Estimating", href: "/sitework-estimating-services/" },
+        ],
+      },
+    ],
+  },
+  briefs: stateBriefs("Nevada", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Casino resort, hospitality, and commercial bids" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Heavy power feeds, switchgear, and architectural lighting" },
+    { title: "Sitework Estimating", href: "/sitework-estimating-services/", note: "Caliche excavation, utility trenches, and desert grading" },
+    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Heavy foundations, post-tension decks, and flatwork" },
+    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "Central chilled water plants and commercial rooftop packages" },
+    { title: "Drywall Estimating", href: "/drywall-estimating-services/", note: "Metal stud framing, acoustic assemblies, and interior finish" },
+  ]),
+  cities: {
+    title: "Nevada Cities and Regions We Price Remotely",
+    intro: "Construction estimating services Nevada metros use the same remote workflow. City pages will link here as they publish.",
+    items: [
+      "Las Vegas",
+      "Henderson",
+      "Reno",
+      "North Las Vegas",
+      "Sparks",
+      "Carson City",
+      "Elko",
+      "Mesquite",
+      "Boulder City",
+      "Fernley",
+      "Fallon",
+      "Pahrump",
+    ],
+  },
+  projects: {
+    title: "Project Types Common on Nevada Bid Lists",
+    intro: "Gaming resort expansions, data campuses, and logistics hubs require comprehensive trade takeoff sheets.",
+    groups: [
+      { title: "Resort hospitality and casinos", body: "Strip resort renovations, gaming floor expansions, and convention halls" },
+      { title: "Data centers and mission critical", body: "hyperscale facilities at TRIC and Las Vegas with heavy power and cooling" },
+      { title: "Industrial distribution centers", body: "logistics parks and warehouse complexes along I-15 and I-80" },
+      { title: "Entertainment and public assembly", body: "concert venues, sports complexes, and theater renovations" },
+      { title: "Master-planned residential communities", body: "subdivisions, luxury estates, and multi-family developments" },
+      { title: "Civic and public infrastructure", body: "school district facilities, county offices, and public utility projects" },
+    ],
+  },
+  steps: {
+    title: "How Remote Estimating Works for Nevada Contractors",
+    intro: "Three steps take a Nevada plan set from upload to a bid-ready number.",
+    items: [
+      { title: "Upload and get your quote", body: "Send PDF or DWG plans with the project ZIP code and bid date. You get a free quote before work starts." },
+      { title: "Takeoff and Nevada pricing", body: "We measure the drawings and price material and labor with ZIP-code rates. Caliche rock excavation, regional code amendments, and prevailing wage determinations are applied when provided." },
+      { title: "Check and deliver", body: "A second estimator checks quantities and totals. You receive Excel and PDF files ready for bid day." },
+    ],
+    prompt: "Ready for a Nevada number? Upload your plans for a free quote.",
+    cta: "Get My Nevada Estimate",
+  },
+  start: {
+    title: "What We Need to Start a Nevada Estimate",
+    intro: "Send what you have. The quote confirms what can be measured.",
+    drawingsLabel: "Drawings and specs",
+    drawings: ["Plan set for the trades you want priced (PDF or DWG)", "Specifications, schedules, and addenda", "Geotechnical reports or caliche notes when they affect sitework"],
+    detailsLabel: "Project details",
+    details: ["Nevada ZIP code and bid due date", "Public or private contract status and wage schedule", "Your material quotes or subcontractor rates if you want them included"],
+  },
+  pricing: {
+    title: "Nevada Pricing and Turnaround",
+    intro: "You see the price first. Most estimates arrive in 24 to 48 hours.",
+    columns: ["What affects your quote", "Why it matters"],
+    items: [
+      { title: "Sheet count and trades", body: "more scope means more measuring time" },
+      { title: "Plan completeness", body: "clear MEP schedules and architectural finish details move faster" },
+      { title: "Nevada prevailing wage (NRS 338)", body: "public wage schedules add pricing verification when required" },
+      { title: "Bid due date", body: "tell us when you upload" },
+    ],
+  },
+  nearby: {
+    title: "Nearby States Contractors Also Search",
+    intro: "Working across state lines? These markets often share crews and suppliers with Nevada.",
+    items: ["California", "Arizona", "Utah", "Idaho", "Oregon", "St. George corridor work"],
+  },
+  faq: {
+    title: "Nevada Construction Estimating FAQs",
+    items: [
+      { question: "Do you have a Nevada office for construction estimating services?", answer: "No. Construction estimating services Nevada contractors order are delivered online. ZIP-code pricing builds in local labor and material rates, so you do not need a local office." },
+      { question: "How much do construction estimating services cost in Nevada?", answer: "Cost depends on sheet count, trades, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts. The quote is free. The estimate is priced." },
+      { question: "How long does a Nevada takeoff take?", answer: "Most Nevada estimates are delivered in 24 to 48 hours. Large casino packages or complex multi-trade sets can take longer, so share your bid due date when you upload." },
+      { question: "Do you price Nevada prevailing wage under NRS 338?", answer: "Yes, when the bid documents require it. Nevada Prevailing Wage Law applies to public works contracts over $100,000. Send the wage determination, and those rates are used on the labor lines." },
+      { question: "Can Las Vegas and Reno contractors use the same workflow?", answer: "Yes. Upload the plan set with the project ZIP code. Southern Nevada desert projects and Northern Nevada high-desert projects use the same remote takeoff and ZIP-code pricing steps." },
+      { question: "Do you hold a Nevada State Contractors Board license or pull permits?", answer: "No. We estimate from documents. We do not pull permits or hold NSCB licenses for you." },
+      { question: "What file types can Nevada contractors upload?", answer: "PDF is most common. DWG and image plans are accepted when they are readable. Include specs, structural schedules, and addenda when you have them." },
+    ],
+  },
+  finalCta: {
+    title: "Get Your Nevada Bid Numbers Before the Deadline",
+    body: "Upload your plans to Construction Estimations for construction estimating services Nevada teams use with a free quote before work starts.",
+    primaryCta: "Upload Nevada Plans",
+    secondaryCta: "Request My Free Quote",
+    note: "NDA on request. Approve only if the quote fits.",
+  },
+} as const;

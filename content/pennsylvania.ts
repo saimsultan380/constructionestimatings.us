@@ -1,0 +1,182 @@
+import { stateBriefs } from "@/content/area-shared";
+
+export const pennsylvania = {
+  seo: {
+    title: "Construction Estimating Services Pennsylvania | Free Quote",
+    description:
+      "Construction estimating services Pennsylvania contractors use for takeoffs and bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
+    path: "/pennsylvania-construction-estimating-services/",
+  },
+  hero: {
+    title: "Construction Estimating Services Pennsylvania Contractors Use for Bid Day",
+    body: "We measure your drawings and price labor and material to the Pennsylvania ZIP code on the bid. General contractors, trade contractors, and commercial builders across Philadelphia, Pittsburgh, Allentown, Erie, Reading, and the Lehigh Valley upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    stats: [
+      { value: "24 to 48 hrs", label: "typical turnaround" },
+      { value: "ZIP rates", label: "priced to your Pennsylvania market" },
+      { value: "All metros", label: "served remotely statewide" },
+      { value: "$0", label: "quote before work starts" },
+    ],
+    primaryCta: "Upload Pennsylvania Plans",
+    secondaryCta: "Get a Free Quote",
+    note: "Free quote first. NDA on request. Approve only if it fits. We estimate from plans. We do not pull permits, register with Pennsylvania municipalities, or claim a Pennsylvania office.",
+  },
+  answer: {
+    title: "Quick Answer: How Construction Estimating Services Pennsylvania Bids Get Priced",
+    body: "Construction estimating services Pennsylvania contractors order start with a digital takeoff, then apply local rates for the project ZIP code. Pennsylvania Uniform Construction Code standards, frost lines, and prevailing wage schedules are followed when the documents require them. You get a free quote first, then Excel and PDF files.",
+  },
+  snapshot: {
+    title: "Pennsylvania Estimating Snapshot: UCC Standards, Frost, and Public Wages",
+    intro: "The Pennsylvania Uniform Construction Code, municipal city rules in Philadelphia and Pittsburgh, and prevailing wage mandates shape each estimate.",
+    columns: ["Factor", "What applies in Pennsylvania", "Why it matters for estimates"],
+    rows: [
+      ["Building code", "The Pennsylvania Uniform Construction Code (UCC) is administered statewide by the Department of Labor & Industry (L&I), based on the 2018 and 2021 I-Codes with Pennsylvania specific amendments.", "Structural, fire protection, and accessibility assemblies follow PA UCC provisions"],
+      ["City amendments", "Philadelphia Licenses and Inspections (L&I) and Pittsburgh Permits, Licenses, and Inspections (PLI) enforce local municipal amendments and administrative procedures.", "Urban core drawings require city-specific code notes rather than baseline county assumptions"],
+      ["Energy code", "Commercial and residential energy requirements follow the 2018 IECC with PA UCC modifications adopted statewide.", "Continuous wall insulation, roof R-values, and envelope air sealing follow state energy tables"],
+      ["Climate zones", "Pennsylvania spans IECC climate zones 4A (southeastern PA including Philadelphia) and 5A (central, western, and northern PA including Pittsburgh, Scranton, and Erie).", "Thermal insulation specifications and mechanical equipment sizing change between southeastern and northern regions"],
+      ["Frost and snow", "Design frost depth is typically 36 to 42 inches or deeper in northern mountain counties. Lake-effect snow creates high ground snow loads in Erie and northwest Pennsylvania.", "Footing excavation depths, stem walls, and structural roof framing follow local frost and snow notes"],
+      ["Licensing", "Pennsylvania does not license commercial general contractors at the state level (residential home improvement contractors register with the Attorney General). Philadelphia and Pittsburgh require municipal contractor licenses.", "We estimate quantities from drawings. Local licensing and trade registrations remain with the bidder"],
+      ["Prevailing wage", "The Pennsylvania Prevailing Wage Act applies to public work projects with an estimated cost exceeding $25,000 funded by public bodies.", "Send official Department of Labor & Industry wage determinations with public bids so labor lines match"],
+      ["Common project types", "Life sciences and research facilities in Philadelphia, megawarehouses in the Lehigh Valley and I-81 corridor, tech centers in Pittsburgh, universities, and historic renovations.", "Clean room assemblies, heavy industrial concrete slabs, and historic masonry restorations appear often"],
+    ],
+  },
+  localImpact: {
+    title: "How Pennsylvania Conditions Change a Construction Estimate",
+    intro: "A Center City Philadelphia commercial retrofit and a Lehigh Valley logistics hub do not share the same labor or site assumptions.",
+    columns: ["Local factor", "What we adjust"],
+    rows: [
+      ["ZIP-code labor", "Crew rates follow the city and region, not a national average"],
+      ["Philadelphia and Pittsburgh rules", "Urban logistics, crane access, and city fire codes match municipal notes"],
+      ["Frost depth and snow", "Footings match the 36 to 42 inch line, and roof steel accounts for regional snow"],
+      ["Climate zone 4A vs 5A", "Insulation R-values and thermal envelope barriers reflect the project zone"],
+      ["Pennsylvania prevailing wage", "Applied to state, school, and municipal projects exceeding $25,000"],
+      ["Megawarehouse specifications", "Heavy floor flatness, exterior paving, and dock equipment match logistics drawings"],
+    ],
+  },
+  services: {
+    title: "Construction Estimating Services Available for Pennsylvania Projects",
+    intro: "Pick the service or trade page that matches the package you are bidding.",
+    groups: [
+      {
+        label: "Project types",
+        links: [
+          { title: "Commercial Estimating", href: "/commercial-estimating-service/" },
+          { title: "Residential Estimating", href: "/residential-estimating-services/" },
+          { title: "Industrial Estimating", href: "/industrial-estimating-services/" },
+          { title: "Renovation Estimating", href: "/renovation-estimating-services/" },
+        ],
+      },
+      {
+        label: "Takeoff and specialty",
+        links: [
+          { title: "Construction Takeoff", href: "/construction-takeoff-services/" },
+          { title: "Blueprint Estimating", href: "/blueprint-estimating-services/" },
+          { title: "MEP Estimating", href: "/mep-estimating-services/" },
+          { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" },
+        ],
+      },
+      {
+        label: "Trades often bid in Pennsylvania",
+        links: [
+          { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
+          { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
+          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Masonry Estimating", href: "/masonry-estimating-services/" },
+          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/" },
+        ],
+      },
+    ],
+  },
+  briefs: stateBriefs("Pennsylvania", [
+    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Philadelphia, Pittsburgh, and regional bids" },
+    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Heavy distribution slabs, foundations, and footings" },
+    { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/", note: "Industrial framing, warehouse trusses, and joists" },
+    { title: "Masonry Estimating", href: "/masonry-estimating-services/", note: "Brick, CMU partitions, and historic restoration" },
+    { title: "MEP Estimating", href: "/mep-estimating-services/", note: "Commercial building systems and laboratory fit-outs" },
+    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Power distribution, lighting, and low-voltage systems" },
+  ]),
+  cities: {
+    title: "Pennsylvania Cities and Regions We Price Remotely",
+    intro: "Construction estimating services Pennsylvania metros use the same remote workflow. City pages will link here as they publish.",
+    items: [
+      "Philadelphia",
+      "Pittsburgh",
+      "Allentown",
+      "Erie",
+      "Reading",
+      "Scranton",
+      "Bethlehem",
+      "Lancaster",
+      "Harrisburg",
+      "York",
+      "State College",
+      "Wilkes-Barre",
+    ],
+  },
+  projects: {
+    title: "Project Types Common on Pennsylvania Bid Lists",
+    intro: "Logistics corridors, life science developments, and university campus additions require trade-focused takeoff accuracy.",
+    groups: [
+      { title: "Logistics and distribution", body: "million-square-foot fulfillment centers and tilt-up warehouses in the Lehigh Valley and I-81 corridor" },
+      { title: "Life sciences and healthcare", body: "biotech labs, clean rooms, and medical research towers across the Philadelphia metro" },
+      { title: "Higher education and civic", body: "university halls, research centers, and public school additions with prevailing wage" },
+      { title: "Technology and robotics", body: "R&D facilities, light manufacturing, and office conversions in Pittsburgh" },
+      { title: "Historic adaptive reuse", body: "converting industrial brick and masonry mills into residential and commercial spaces" },
+      { title: "Commercial tenant improvements", body: "retail fitouts, medical clinics, and professional office renovations" },
+    ],
+  },
+  steps: {
+    title: "How Remote Estimating Works for Pennsylvania Contractors",
+    intro: "Three steps take a Pennsylvania plan set from upload to a bid-ready number.",
+    items: [
+      { title: "Upload and get your quote", body: "Send PDF or DWG plans with the project ZIP code and bid date. You get a free quote before work starts." },
+      { title: "Takeoff and Pennsylvania pricing", body: "We measure the drawings and price material and labor with ZIP-code rates. UCC code notes, frost depths, and prevailing wage schedules are applied when specified." },
+      { title: "Check and deliver", body: "A second estimator checks quantities and totals. You receive Excel and PDF files ready for bid day." },
+    ],
+    prompt: "Ready for a Pennsylvania number? Upload your plans for a free quote.",
+    cta: "Get My Pennsylvania Estimate",
+  },
+  start: {
+    title: "What We Need to Start a Pennsylvania Estimate",
+    intro: "Send what you have. The quote confirms what can be measured.",
+    drawingsLabel: "Drawings and specs",
+    drawings: ["Plan set for the trades you want priced (PDF or DWG)", "Specifications, schedules, and addenda", "City notes for Philadelphia or Pittsburgh and wage schedules when required"],
+    detailsLabel: "Project details",
+    details: ["Pennsylvania ZIP code and bid due date", "Public or private contract status", "Your material quotes or labor rates if you want them used"],
+  },
+  pricing: {
+    title: "Pennsylvania Pricing and Turnaround",
+    intro: "You see the price first. Most estimates arrive in 24 to 48 hours.",
+    columns: ["What affects your quote", "Why it matters"],
+    items: [
+      { title: "Sheet count and trades", body: "more scope means more measuring time" },
+      { title: "Plan completeness", body: "clear structural notes and finish schedules move faster" },
+      { title: "Pennsylvania prevailing wage", body: "official wage scales add pricing checks when required" },
+      { title: "Bid due date", body: "tell us when you upload" },
+    ],
+  },
+  nearby: {
+    title: "Nearby States Contractors Also Search",
+    intro: "Working across state lines? These markets often share crews and suppliers with Pennsylvania.",
+    items: ["New Jersey", "New York", "Ohio", "Maryland", "Delaware", "West Virginia"],
+  },
+  faq: {
+    title: "Pennsylvania Construction Estimating FAQs",
+    items: [
+      { question: "Do you have a Pennsylvania office for construction estimating services?", answer: "No. Construction estimating services Pennsylvania contractors order are delivered online. ZIP-code pricing builds in local labor and material rates, so you do not need a local office." },
+      { question: "How much do construction estimating services cost in Pennsylvania?", answer: "Cost depends on sheet count, trades, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts. The quote is free. The estimate is priced." },
+      { question: "How long does a Pennsylvania takeoff take?", answer: "Most Pennsylvania estimates are delivered in 24 to 48 hours. Large commercial sets or multi-trade packages can take longer, so share your bid due date when you upload." },
+      { question: "Do you price Pennsylvania prevailing wage?", answer: "Yes, when the bid documents require it. The Pennsylvania Prevailing Wage Act applies to public work projects over $25,000. Send the determination, and those rates are applied to the labor lines." },
+      { question: "Can Philadelphia, Pittsburgh, and rural contractors use the same workflow?", answer: "Yes. Upload the plan set with the project ZIP code. Urban, suburban, and rural projects follow the same remote takeoff and ZIP-code pricing steps." },
+      { question: "Do you pull Pennsylvania permits or hold a municipal contractor license?", answer: "No. We estimate from documents. We do not pull permits or hold city licenses in Philadelphia or Pittsburgh for you." },
+      { question: "What file types can Pennsylvania contractors upload?", answer: "PDF is most common. DWG and image plans are accepted when they are readable. Include specs, structural schedules, and addenda when you have them." },
+    ],
+  },
+  finalCta: {
+    title: "Get Your Pennsylvania Bid Numbers Before the Deadline",
+    body: "Upload your plans to Construction Estimations for construction estimating services Pennsylvania teams use with a free quote before work starts.",
+    primaryCta: "Upload Pennsylvania Plans",
+    secondaryCta: "Request My Free Quote",
+    note: "NDA on request. Approve only if the quote fits.",
+  },
+} as const;

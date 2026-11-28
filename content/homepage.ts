@@ -665,6 +665,11 @@ export const homepage = {
     { title: "Colorado Construction Estimating", href: "/colorado-construction-estimating-services/" },
     { title: "Illinois Construction Estimating", href: "/illinois-construction-estimating-services/" },
     { title: "Florida Construction Estimating", href: "/florida-construction-estimating-services/" },
+    { title: "Minnesota Construction Estimating", href: "/minnesota-construction-estimating-services/" },
+    { title: "Alabama Construction Estimating", href: "/alabama-construction-estimating-services/" },
+    { title: "Pennsylvania Construction Estimating", href: "/pennsylvania-construction-estimating-services/" },
+    { title: "Arizona Construction Estimating", href: "/arizona-construction-estimating-services/" },
+    { title: "Nevada Construction Estimating", href: "/nevada-construction-estimating-services/" },
   ],
   nav: [
     { href: "/", label: "Home" },
