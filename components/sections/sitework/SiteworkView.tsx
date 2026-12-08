@@ -1,9 +1,12 @@
+import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { sitework } from "@/content/sitework";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteworkFaq } from "@/components/sections/sitework/SiteworkFaq";
 
@@ -106,7 +109,9 @@ export function SiteworkView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <h2 className={heading}>{sitework.cover.title}</h2>
@@ -160,7 +165,9 @@ export function SiteworkView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{sitework.services.title}</h2>
         <p className={body}>{sitework.services.intro}</p>
         <h3 className="mt-10 font-heading text-xl font-semibold">{sitework.services.takeoffLabel}</h3>
@@ -220,7 +227,9 @@ export function SiteworkView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{sitework.scope.title}</h2>
         <p className={body}>{sitework.scope.intro}</p>
         <DataTable caption={sitework.scope.title} columns={sitework.scope.columns} rows={sitework.scope.rows} />
@@ -237,7 +246,9 @@ export function SiteworkView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{sitework.types.title}</h2>
@@ -267,7 +278,9 @@ export function SiteworkView() {
         <DataTable caption={sitework.csi.title} columns={sitework.csi.columns} rows={sitework.csi.rows} />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{sitework.software.title}</h2>
         <p className={body}>{sitework.software.intro}</p>
         <dl className="mt-8 border-t border-line">
@@ -324,7 +337,9 @@ export function SiteworkView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{sitework.why.title}</h2>
         <p className={body}>{sitework.why.intro}</p>
         <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
@@ -350,7 +365,9 @@ export function SiteworkView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <h2 className={heading}>{sitework.coverage.title}</h2>
@@ -362,11 +379,20 @@ export function SiteworkView() {
         <div className="mt-8 border-t border-line pt-6">
           <h3 className="font-heading text-lg font-semibold">{sitework.coverage.areasLabel}</h3>
           <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {sitework.coverage.areas.map((area) => (
-              <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                {area}
-              </li>
-            ))}
+            {sitework.coverage.areas.map((area) => {
+              const href = statePageHref(area);
+              return (
+                <li key={area} className="border-b border-line py-3 text-sm text-ink">
+                  {href ? (
+                    <Link href={href} className="font-medium text-brand-strong hover:underline">
+                      {area}
+                    </Link>
+                  ) : (
+                    area
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </Section>
@@ -378,7 +404,11 @@ export function SiteworkView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" />
+
+      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{sitework.finalCta.title}</h2>

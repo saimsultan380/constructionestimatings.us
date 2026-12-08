@@ -302,11 +302,19 @@ export function Header() {
           ) : null}
           <Button href="/contact/">{homepage.hero.primaryCta}</Button>
         </div>
-        {openMenu ? (
-          <div id={menuId + openMenu} className="hidden lg:contents">
-            <MegaMenu menu={openMenu} pathname={pathname} onNavigate={closeMenus} />
-          </div>
-        ) : null}
+        {(["services", "trades", "areas"] as const).map((menuKey) => {
+          const active = openMenu === menuKey;
+          return (
+            <div
+              key={menuKey}
+              id={menuId + menuKey}
+              aria-hidden={!active}
+              className={active ? "hidden lg:contents" : "hidden"}
+            >
+              <MegaMenu menu={menuKey} pathname={pathname} onNavigate={closeMenus} />
+            </div>
+          );
+        })}
         <Dialog.Root open={drawer} onOpenChange={setDrawer}>
           <Dialog.Trigger asChild>
             <button

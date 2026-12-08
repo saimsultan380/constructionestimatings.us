@@ -26,14 +26,18 @@ export function Services() {
       <p className="mt-4 max-w-[68ch] text-ink-soft lg:text-[17px]">{services.intro}</p>
       <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {services.items.map((item, index) => {
-          const href =
-            item.key === "commercial"
-              ? "/commercial-estimating-service/"
-              : item.key === "residential"
-                ? "/residential-estimating-services/"
-                : item.key === "industrial"
-                  ? "/industrial-estimating-services/"
-                  : "/contact/";
+          const serviceHrefMap: Record<string, string> = {
+            cost: "/construction-takeoff-services/",
+            takeoff: "/construction-takeoff-services/",
+            design: "/blueprint-estimating-services/",
+            commercial: "/commercial-estimating-service/",
+            residential: "/residential-estimating-services/",
+            industrial: "/industrial-estimating-services/",
+            freelance: "/quantity-surveyor-services/",
+            bid: "/pricing/",
+            change: "/renovation-estimating-services/",
+          };
+          const href = serviceHrefMap[item.key] ?? "/contact/";
           return (
             <article key={item.key} className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-surface shadow-[var(--shadow)]">
               <div className="relative aspect-[16/10] overflow-hidden bg-surface-tint">

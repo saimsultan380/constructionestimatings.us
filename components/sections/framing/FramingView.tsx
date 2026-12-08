@@ -1,9 +1,12 @@
+import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { framing } from "@/content/framing";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FramingFaq } from "@/components/sections/framing/FramingFaq";
 
@@ -106,7 +109,9 @@ export function FramingView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <h2 className={heading}>{framing.cover.title}</h2>
@@ -152,7 +157,9 @@ export function FramingView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{framing.services.title}</h2>
         <p className={body}>{framing.services.intro}</p>
         <h3 className="mt-10 font-heading text-xl font-semibold">{framing.services.takeoffLabel}</h3>
@@ -202,7 +209,9 @@ export function FramingView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div>
             <h2 className={heading}>{framing.formulas.title}</h2>
@@ -230,7 +239,9 @@ export function FramingView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{framing.scope.title}</h2>
         <p className={body}>{framing.scope.intro}</p>
         <DataTable caption={framing.scope.title} columns={framing.scope.columns} rows={framing.scope.rows} />
@@ -247,7 +258,9 @@ export function FramingView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{framing.types.title}</h2>
@@ -277,7 +290,9 @@ export function FramingView() {
         <DataTable caption={framing.csi.title} columns={framing.csi.columns} rows={framing.csi.rows} />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{framing.software.title}</h2>
         <p className={body}>{framing.software.intro}</p>
         <dl className="mt-8 border-t border-line">
@@ -334,7 +349,9 @@ export function FramingView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{framing.why.title}</h2>
         <p className={body}>{framing.why.intro}</p>
         <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
@@ -360,7 +377,9 @@ export function FramingView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <h2 className={heading}>{framing.coverage.title}</h2>
@@ -372,11 +391,20 @@ export function FramingView() {
         <div className="mt-8 border-t border-line pt-6">
           <h3 className="font-heading text-lg font-semibold">{framing.coverage.areasLabel}</h3>
           <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {framing.coverage.areas.map((area) => (
-              <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                {area}
-              </li>
-            ))}
+            {framing.coverage.areas.map((area) => {
+              const href = statePageHref(area);
+              return (
+                <li key={area} className="border-b border-line py-3 text-sm text-ink">
+                  {href ? (
+                    <Link href={href} className="font-medium text-brand-strong hover:underline">
+                      {area}
+                    </Link>
+                  ) : (
+                    area
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </Section>
@@ -388,7 +416,11 @@ export function FramingView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" />
+
+      <RelatedLinks cluster="framing" excludePath="/framing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{framing.finalCta.title}</h2>

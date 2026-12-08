@@ -503,6 +503,9 @@ export const homepage = {
       { title: "Construction Takeoff", href: "/construction-takeoff-services/" },
       { title: "MEP Estimating", href: "/mep-estimating-services/" },
       { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" },
+      { title: "Estimating Pricing", href: "/pricing/" },
+      { title: "Bowling Alley Cost", href: "/how-much-does-it-cost-to-build-a-bowling-alley/" },
+      { title: "Quadplex Cost Guide", href: "/cost-to-build-a-quadplex/" },
     ],
     trades: [
       { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
@@ -565,6 +568,18 @@ export const homepage = {
     {
       title: "Quantity Surveyor Services",
       href: "/quantity-surveyor-services/",
+    },
+    {
+      title: "Pricing & Plans",
+      href: "/pricing/",
+    },
+    {
+      title: "Bowling Alley Cost Guide",
+      href: "/how-much-does-it-cost-to-build-a-bowling-alley/",
+    },
+    {
+      title: "Cost to Build a Quadplex",
+      href: "/cost-to-build-a-quadplex/",
     },
   ],
   publishedTrades: [

@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { mep } from "@/content/mep";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { MepFaq } from "@/components/sections/mep/MepFaq";
 
@@ -107,7 +109,9 @@ export function MepView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <h2 className={heading}>{mep.cover.title}</h2>
@@ -171,7 +175,9 @@ export function MepView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{mep.services.title}</h2>
         <p className={body}>{mep.services.intro}</p>
         <h3 className="mt-10 font-heading text-xl font-semibold">{mep.services.takeoffLabel}</h3>
@@ -231,7 +237,9 @@ export function MepView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{mep.scope.title}</h2>
         <p className={body}>{mep.scope.intro}</p>
         <DataTable caption={mep.scope.title} columns={mep.scope.columns} rows={mep.scope.rows} />
@@ -248,7 +256,9 @@ export function MepView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{mep.types.title}</h2>
@@ -278,7 +288,9 @@ export function MepView() {
         <DataTable caption={mep.csi.title} columns={mep.csi.columns} rows={mep.csi.rows} />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{mep.software.title}</h2>
         <p className={body}>{mep.software.intro}</p>
         <dl className="mt-8 border-t border-line">
@@ -335,7 +347,9 @@ export function MepView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{mep.why.title}</h2>
         <p className={body}>{mep.why.intro}</p>
         <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
@@ -361,7 +375,9 @@ export function MepView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <h2 className={heading}>{mep.coverage.title}</h2>
@@ -373,11 +389,20 @@ export function MepView() {
         <div className="mt-8 border-t border-line pt-6">
           <h3 className="font-heading text-lg font-semibold">{mep.coverage.areasLabel}</h3>
           <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {mep.coverage.areas.map((area) => (
-              <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                {area}
-              </li>
-            ))}
+            {mep.coverage.areas.map((area) => {
+              const href = statePageHref(area);
+              return (
+                <li key={area} className="border-b border-line py-3 text-sm text-ink">
+                  {href ? (
+                    <Link href={href} className="font-medium text-brand-strong hover:underline">
+                      {area}
+                    </Link>
+                  ) : (
+                    area
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </Section>
@@ -389,7 +414,11 @@ export function MepView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" />
+
+      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{mep.finalCta.title}</h2>

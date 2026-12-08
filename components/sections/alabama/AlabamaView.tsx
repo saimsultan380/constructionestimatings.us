@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { alabama } from "@/content/alabama";
 import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
@@ -234,11 +235,20 @@ export function AlabamaView() {
             <h2 className={heading}>{alabama.nearby.title}</h2>
             <p className={body}>{alabama.nearby.intro}</p>
             <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3">
-              {alabama.nearby.items.map((item) => (
-                <li key={item} className="border-b border-line py-2 text-sm text-ink">
-                  {item}
-                </li>
-              ))}
+              {alabama.nearby.items.map((item) => {
+                const href = statePageHref(item);
+                return (
+                  <li key={item} className="border-b border-line py-2 text-sm text-ink">
+                    {href ? (
+                      <Link href={href} className="font-medium text-brand-strong hover:underline">
+                        {item}
+                      </Link>
+                    ) : (
+                      item
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </div>
           <div className="mx-auto w-full max-w-[420px] lg:mx-0 lg:ml-auto">

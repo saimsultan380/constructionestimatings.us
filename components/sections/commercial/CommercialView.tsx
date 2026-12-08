@@ -1,9 +1,12 @@
+import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { commercial } from "@/content/commercial";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CommercialFaq } from "@/components/sections/commercial/CommercialFaq";
 
@@ -80,7 +83,9 @@ export function CommercialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div>
             <h2 className={heading}>{commercial.failures.title}</h2>
@@ -117,7 +122,9 @@ export function CommercialView() {
         </div>
       </section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <h2 className={heading}>{commercial.services.title}</h2>
         <p className={body}>{commercial.services.intro}</p>
         <div className="mt-10 border-t border-line">
@@ -151,7 +158,9 @@ export function CommercialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <h2 className={heading}>{commercial.pricingMethod.title}</h2>
         <p className={body}>{commercial.pricingMethod.intro}</p>
         <dl className="mt-8 grid border-t border-line lg:grid-cols-2 lg:gap-x-12">
@@ -176,7 +185,9 @@ export function CommercialView() {
         </ul>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{commercial.types.title}</h2>
@@ -242,7 +253,9 @@ export function CommercialView() {
         <p className="mt-6 max-w-[68ch] text-ink">{commercial.software.note}</p>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-2">
           <div>
             <h2 className={heading}>{commercial.start.title}</h2>
@@ -283,7 +296,9 @@ export function CommercialView() {
         </ul>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <h2 className={heading}>{commercial.audiences.title}</h2>
         <p className={body}>{commercial.audiences.intro}</p>
         <ul className="mt-8 flex flex-col border-t border-line sm:flex-row sm:flex-wrap sm:border-t-0">
@@ -324,7 +339,9 @@ export function CommercialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <h2 className={heading}>{commercial.coverage.title}</h2>
@@ -336,11 +353,20 @@ export function CommercialView() {
         <div className="mt-8 border-t border-line pt-6">
           <h3 className="font-heading text-lg font-semibold">{commercial.coverage.areasLabel}</h3>
           <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {commercial.coverage.areas.map((area) => (
-              <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                {area}
-              </li>
-            ))}
+            {commercial.coverage.areas.map((area) => {
+              const href = statePageHref(area);
+              return (
+                <li key={area} className="border-b border-line py-3 text-sm text-ink">
+                  {href ? (
+                    <Link href={href} className="font-medium text-brand-strong hover:underline">
+                      {area}
+                    </Link>
+                  ) : (
+                    area
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </Section>
@@ -352,7 +378,11 @@ export function CommercialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <RelatedLinks cluster="commercial" excludePath="/commercial-estimating-service/" />
+
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{commercial.finalCta.title}</h2>

@@ -1,9 +1,12 @@
+import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { residential } from "@/content/residential";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ResidentialFaq } from "@/components/sections/residential/ResidentialFaq";
 
@@ -83,7 +86,9 @@ export function ResidentialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div>
             <h2 className={heading}>{residential.failures.title}</h2>
@@ -120,7 +125,9 @@ export function ResidentialView() {
         </div>
       </section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <h2 className={heading}>{residential.services.title}</h2>
         <p className={body}>{residential.services.intro}</p>
         <div className="mt-10 border-t border-line">
@@ -157,7 +164,9 @@ export function ResidentialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <h2 className={heading}>{residential.pricingMethod.title}</h2>
         <p className={body}>{residential.pricingMethod.intro}</p>
         <dl className="mt-8 grid border-t border-line lg:grid-cols-2 lg:gap-x-12">
@@ -182,7 +191,9 @@ export function ResidentialView() {
         </ul>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{residential.types.title}</h2>
@@ -247,7 +258,9 @@ export function ResidentialView() {
         <p className="mt-6 max-w-[68ch] text-ink">{residential.software.note}</p>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-2">
           <div>
             <h2 className={heading}>{residential.start.title}</h2>
@@ -290,7 +303,9 @@ export function ResidentialView() {
         </ul>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <h2 className={heading}>{residential.audiences.title}</h2>
         <p className={body}>{residential.audiences.intro}</p>
         <ul className="mt-8 flex flex-col border-t border-line sm:flex-row sm:flex-wrap sm:border-t-0">
@@ -337,7 +352,9 @@ export function ResidentialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <h2 className={heading}>{residential.coverage.title}</h2>
@@ -349,11 +366,20 @@ export function ResidentialView() {
         <div className="mt-8 border-t border-line pt-6">
           <h3 className="font-heading text-lg font-semibold">{residential.coverage.areasLabel}</h3>
           <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {residential.coverage.areas.map((area) => (
-              <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                {area}
-              </li>
-            ))}
+            {residential.coverage.areas.map((area) => {
+              const href = statePageHref(area);
+              return (
+                <li key={area} className="border-b border-line py-3 text-sm text-ink">
+                  {href ? (
+                    <Link href={href} className="font-medium text-brand-strong hover:underline">
+                      {area}
+                    </Link>
+                  ) : (
+                    area
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </Section>
@@ -365,7 +391,11 @@ export function ResidentialView() {
         </div>
       </Section>
 
-      <Section>
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <RelatedLinks cluster="residential" excludePath="/residential-estimating-services/" />
+
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{residential.finalCta.title}</h2>

@@ -1,9 +1,12 @@
+import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { equipment } from "@/content/equipment";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { EquipmentFaq } from "@/components/sections/equipment/EquipmentFaq";
 
@@ -390,11 +393,20 @@ export function EquipmentView() {
         <div className="mt-8 border-t border-line pt-6">
           <h3 className="font-heading text-lg font-semibold">{equipment.coverage.areasLabel}</h3>
           <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {equipment.coverage.areas.map((area) => (
-              <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                {area}
-              </li>
-            ))}
+            {equipment.coverage.areas.map((area) => {
+              const href = statePageHref(area);
+              return (
+                <li key={area} className="border-b border-line py-3 text-sm text-ink">
+                  {href ? (
+                    <Link href={href} className="font-medium text-brand-strong hover:underline">
+                      {area}
+                    </Link>
+                  ) : (
+                    area
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </Section>
@@ -405,6 +417,8 @@ export function EquipmentView() {
           <EquipmentFaq />
         </div>
       </Section>
+
+      <RelatedLinks cluster="site" excludePath="/equipment-estimating-services/" />
 
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">

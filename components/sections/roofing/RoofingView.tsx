@@ -1,9 +1,12 @@
+import Link from "next/link";
+import { statePageHref } from "@/lib/internal-links";
 import { roofing } from "@/content/roofing";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RoofingFaq } from "@/components/sections/roofing/RoofingFaq";
 
@@ -106,7 +109,9 @@ export function RoofingView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <h2 className={heading}>{roofing.cover.title}</h2>
@@ -160,7 +165,9 @@ export function RoofingView() {
         </div>
       </section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{roofing.services.title}</h2>
         <p className={body}>{roofing.services.intro}</p>
         <h3 className="mt-10 font-heading text-xl font-semibold">{roofing.services.takeoffLabel}</h3>
@@ -220,7 +227,9 @@ export function RoofingView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{roofing.scope.title}</h2>
         <p className={body}>{roofing.scope.intro}</p>
         <DataTable caption={roofing.scope.title} columns={roofing.scope.columns} rows={roofing.scope.rows} />
@@ -237,7 +246,9 @@ export function RoofingView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{roofing.types.title}</h2>
@@ -267,7 +278,9 @@ export function RoofingView() {
         <DataTable caption={roofing.csi.title} columns={roofing.csi.columns} rows={roofing.csi.rows} />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{roofing.software.title}</h2>
         <p className={body}>{roofing.software.intro}</p>
         <dl className="mt-8 border-t border-line">
@@ -324,7 +337,9 @@ export function RoofingView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <h2 className={heading}>{roofing.why.title}</h2>
         <p className={body}>{roofing.why.intro}</p>
         <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
@@ -350,7 +365,9 @@ export function RoofingView() {
         />
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <h2 className={heading}>{roofing.coverage.title}</h2>
@@ -362,11 +379,20 @@ export function RoofingView() {
         <div className="mt-8 border-t border-line pt-6">
           <h3 className="font-heading text-lg font-semibold">{roofing.coverage.areasLabel}</h3>
           <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {roofing.coverage.areas.map((area) => (
-              <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                {area}
-              </li>
-            ))}
+            {roofing.coverage.areas.map((area) => {
+              const href = statePageHref(area);
+              return (
+                <li key={area} className="border-b border-line py-3 text-sm text-ink">
+                  {href ? (
+                    <Link href={href} className="font-medium text-brand-strong hover:underline">
+                      {area}
+                    </Link>
+                  ) : (
+                    area
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </Section>
@@ -378,7 +404,11 @@ export function RoofingView() {
         </div>
       </Section>
 
-      <Section tint>
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" />
+
+      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
+
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{roofing.finalCta.title}</h2>

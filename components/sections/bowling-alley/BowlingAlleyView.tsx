@@ -4,6 +4,7 @@ import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UploadForm } from "@/components/sections/UploadForm";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { BowlingAlleyFaq } from "@/components/sections/bowling-alley/BowlingAlleyFaq";
 
 const heading = "font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[40px]";
@@ -222,7 +223,9 @@ export function BowlingAlleyView() {
         </div>
       </Section>
 
-      <Section id="upload" tint>
+      <RelatedLinks cluster="commercial" excludePath="/how-much-does-it-cost-to-build-a-bowling-alley/" tint />
+
+      <Section id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{bowlingAlley.finalCta.title}</h2>

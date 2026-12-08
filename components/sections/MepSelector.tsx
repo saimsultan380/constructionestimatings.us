@@ -2,8 +2,16 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import * as Tabs from "@radix-ui/react-tabs";
 import { homepage } from "@/content/homepage";
+
+const mepHrefMap: Record<string, string> = {
+  hvac: "/hvac-estimating-services/",
+  electrical: "/electrical-estimating-services/",
+  plumbing: "/plumbing-estimating-services/",
+  fire: "/fireproofing-estimating-services/",
+};
 
 const briefs: Record<string, string> = {
   "mep-hvac": "Ductwork and HVAC equipment in a warehouse",
@@ -47,6 +55,14 @@ export function MepSelector({
           {src ? (
             <Image src={src} alt={briefs[current.slot]} fill sizes="(min-width: 1024px) 520px, 100vw" className="object-cover" />
           ) : null}
+        </div>
+        <div className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
+          <Link href={mepHrefMap[current.key] ?? "/mep-estimating-services/"} className="text-brand-strong hover:underline">
+            Explore {current.title.replace(":", "")} →
+          </Link>
+          <Link href="/mep-estimating-services/" className="text-ink-soft hover:text-brand-strong hover:underline">
+            All MEP Estimating Services →
+          </Link>
         </div>
       </div>
     </Tabs.Root>

@@ -2,9 +2,25 @@
 
 import { useRef } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { CaretLeft, CaretRight } from "@phosphor-icons/react";
 import { homepage } from "@/content/homepage";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
+
+const tradeHrefMap: Record<string, string> = {
+  "trade-concrete": "/concrete-estimating-services/",
+  "trade-masonry": "/masonry-estimating-services/",
+  "trade-drywall": "/drywall-estimating-services/",
+  "trade-painting": "/painting-estimating-services/",
+  "trade-steel": "/structural-steel-estimating-services/",
+  "trade-lumber": "/lumber-takeoff-services/",
+  "trade-millwork": "/framing-estimating-services/",
+  "trade-sitework": "/sitework-estimating-services/",
+  "trade-roofing": "/roofing-estimating-services/",
+  "trade-demolition": "/demolition-estimating-services/",
+  "trade-solar": "/electrical-estimating-services/",
+  "trade-flooring": "/flooring-estimating-services/",
+};
 
 const briefs: Record<string, string> = {
   "trade-concrete": "Crew tying rebar for a concrete pour",
@@ -88,7 +104,11 @@ export function TradeIndexClient({ images }: { images: Record<string, string | n
                 )}
               </div>
               <div className="p-4">
-                <h3 className="font-heading text-lg font-semibold leading-snug">{item.title}</h3>
+                <h3 className="font-heading text-lg font-semibold leading-snug">
+                  <Link href={tradeHrefMap[item.slot] ?? "/concrete-estimating-services/"} className="hover:text-brand-strong hover:underline">
+                    {item.title}
+                  </Link>
+                </h3>
                 <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
               </div>
             </article>
