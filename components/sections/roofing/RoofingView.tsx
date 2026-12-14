@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { roofing } from "@/content/roofing";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
@@ -38,7 +37,7 @@ function DataTable({
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={row.join("|")} className="border-b border-line last:border-b-0">
+              <tr key={row[0]} className="border-b border-line last:border-b-0">
                 <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
                   {row[0]}
                 </th>
@@ -83,7 +82,7 @@ export function RoofingView() {
                 {roofing.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{roofing.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{roofing.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {roofing.hero.stats.map((stat) => (
                 <div
@@ -100,7 +99,7 @@ export function RoofingView() {
             <FramedImage
               section="roofing"
               slotId="hero-main"
-              brief="Commercial low-slope membrane roof with flashing and roof drains"
+              brief="Commercial low-slope membrane roof with parapet flashing and roof drains"
               ratio="4 / 3"
               priority
               sizes="(min-width: 1024px) 480px, 100vw"
@@ -109,30 +108,24 @@ export function RoofingView() {
         </div>
       </section>
 
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
-
-      <Section>
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{roofing.cover.title}</h2>
-            <p className={body}>{roofing.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{roofing.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {roofing.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
+            <h2 className={heading}>{roofing.overview.title}</h2>
+            <p className={body}>{roofing.overview.paragraphs[0]}</p>
+            <p className={body}>{roofing.overview.paragraphs[1]}</p>
+            <div className="mt-6 flex flex-wrap gap-5 text-sm">
+              {roofing.overview.links.map((l) => (
+                <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
+                  {l.label} →
+                </Link>
               ))}
-            </ul>
-            <p className={body}>{roofing.cover.paragraphs[1]}</p>
+            </div>
           </div>
           <FramedImage
             section="roofing"
             slotId="cover-plans"
-            brief="Roof plan sheets marked for area, pitch, and flashing takeoff"
+            brief="Roof plan sheets calibrated for area, pitch, tapered insulation, and flashing takeoff"
             ratio="4 / 3"
             sizes="(min-width: 1024px) 520px, 100vw"
           />
@@ -140,82 +133,46 @@ export function RoofingView() {
       </Section>
 
       <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+        <h2 className={heading}>{roofing.systems.title}</h2>
+        <p className={body}>{roofing.systems.intro}</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {roofing.systems.groups.map((g) => (
+            <article key={g.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{g.heading}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{g.body}</p>
+            </article>
+          ))}
+        </div>
+      </Section>
+
+      <Section tint>
+        <div className="grid gap-10 lg:grid-cols-[1.18fr_0.82fr] lg:items-start">
           <div>
-            <h2 className={heading}>{roofing.squares.title}</h2>
-            <p className={body}>{roofing.squares.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{roofing.squares.note}</p>
-            <DataTable caption={roofing.squares.title} columns={roofing.squares.columns} rows={roofing.squares.rows} />
+            <h2 className={heading}>{roofing.geometry.title}</h2>
+            <p className={body}>{roofing.geometry.intro}</p>
+            <DataTable
+              caption={roofing.geometry.title}
+              columns={roofing.geometry.columns}
+              rows={roofing.geometry.rows}
+            />
           </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{roofing.squares.example}</p>
+          <aside className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
+            <h3 className="font-heading text-lg font-semibold text-brand-strong">{roofing.geometry.exampleTitle}</h3>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{roofing.geometry.exampleBody}</p>
           </aside>
         </div>
       </Section>
 
       <section className="bg-surface px-4 py-2 min-[480px]:px-6">
         <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {roofing.squares.prompt}
+          <p className="max-w-[40ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
+            {roofing.geometry.prompt}
           </p>
           <Button href="#upload" variant="onYellow">
-            {roofing.squares.cta}
+            {roofing.geometry.cta}
           </Button>
         </div>
       </section>
-
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{roofing.services.title}</h2>
-        <p className={body}>{roofing.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{roofing.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {roofing.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{roofing.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {roofing.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{roofing.steps.title}</h2>
-        <p className={body}>{roofing.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {roofing.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{roofing.steps.prompt}</p>
-          <Button href="#upload">{roofing.steps.cta}</Button>
-        </div>
-      </Section>
 
       <Section>
         <h2 className={heading}>{roofing.comparison.title}</h2>
@@ -225,34 +182,38 @@ export function RoofingView() {
           columns={roofing.comparison.columns}
           rows={roofing.comparison.rows}
         />
+        <div className="mt-6 flex flex-wrap gap-6 text-sm">
+          {roofing.comparison.links.map((l) => (
+            <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
+              {l.label} →
+            </Link>
+          ))}
+        </div>
       </Section>
 
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{roofing.scope.title}</h2>
-        <p className={body}>{roofing.scope.intro}</p>
-        <DataTable caption={roofing.scope.title} columns={roofing.scope.columns} rows={roofing.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{roofing.scope.key}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{roofing.pricingMethod.title}</h2>
-        <p className={body}>{roofing.pricingMethod.intro}</p>
+      <Section tint>
+        <h2 className={heading}>{roofing.csiAndProjects.csiTitle}</h2>
+        <p className={body}>{roofing.csiAndProjects.csiIntro}</p>
         <DataTable
-          caption={roofing.pricingMethod.title}
-          columns={roofing.pricingMethod.columns}
-          rows={roofing.pricingMethod.items.map((item) => [item.title, item.body])}
+          caption={roofing.csiAndProjects.csiTitle}
+          columns={roofing.csiAndProjects.csiColumns}
+          rows={roofing.csiAndProjects.csiRows}
         />
-      </Section>
 
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{roofing.types.title}</h2>
-            <p className={body}>{roofing.types.intro}</p>
+            <h2 className={heading}>{roofing.csiAndProjects.projectsTitle}</h2>
+            <div className="mt-6 border-t border-line">
+              {roofing.csiAndProjects.projectGroups.map((g) => (
+                <div key={g.title} className="border-b border-line py-4">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{g.title}</h3>
+                  <p className="mt-1 text-sm leading-6 text-ink-soft">{g.body}</p>
+                  <Link href={g.href} className="mt-2 inline-block text-sm font-semibold text-brand-strong hover:underline">
+                    {g.linkLabel} →
+                  </Link>
+                </div>
+              ))}
+            </div>
           </div>
           <FramedImage
             section="roofing"
@@ -262,138 +223,57 @@ export function RoofingView() {
             sizes="(min-width: 1024px) 460px, 100vw"
           />
         </div>
-        <dl className="mt-10 border-t border-line">
-          {roofing.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{roofing.csi.title}</h2>
-        <p className={body}>{roofing.csi.intro}</p>
-        <DataTable caption={roofing.csi.title} columns={roofing.csi.columns} rows={roofing.csi.rows} />
-      </Section>
-
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{roofing.software.title}</h2>
-        <p className={body}>{roofing.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {roofing.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{roofing.software.note}</p>
       </Section>
 
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{roofing.start.title}</h2>
-            <p className={body}>{roofing.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{roofing.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {roofing.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{roofing.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {roofing.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className={heading}>{roofing.includes.title}</h2>
-            <p className={body}>{roofing.includes.intro}</p>
+            <h2 className={heading}>{roofing.deliverablesAndProcess.deliverablesTitle}</h2>
             <dl className="mt-6 border-t border-line">
-              {roofing.includes.items.map((item) => (
+              {roofing.deliverablesAndProcess.deliverables.map((item) => (
                 <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="mt-1 text-sm leading-6 text-ink-soft">{item.body}</dd>
                 </div>
               ))}
             </dl>
           </div>
-        </div>
-      </Section>
-
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{roofing.why.title}</h2>
-        <p className={body}>{roofing.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {roofing.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{roofing.why.close}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{roofing.pricing.title}</h2>
-        <p className={body}>{roofing.pricing.intro}</p>
-        <DataTable
-          caption={roofing.pricing.title}
-          columns={roofing.pricing.columns}
-          rows={roofing.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
-
-      <Section>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
-            <h2 className={heading}>{roofing.coverage.title}</h2>
-            <p className={body}>{roofing.coverage.body}</p>
-            <p className={body}>{roofing.coverage.note}</p>
-          </div>
-          <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{roofing.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {roofing.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
+            <h2 className={heading}>{roofing.deliverablesAndProcess.processTitle}</h2>
+            <ul className="mt-6 space-y-4">
+              {roofing.deliverablesAndProcess.steps.map((s) => (
+                <li key={s} className="rounded-xl border border-line bg-surface p-5 text-sm leading-6 text-ink shadow-[var(--shadow)]">
+                  {s}
                 </li>
-              );
-            })}
-          </ul>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </Section>
+
+      <Section tint>
+        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+          <div>
+            <h2 className={heading}>{roofing.pricingAndCoverage.pricingTitle}</h2>
+            <p className={body}>{roofing.pricingAndCoverage.pricingIntro}</p>
+            <DataTable
+              caption={roofing.pricingAndCoverage.pricingTitle}
+              columns={["Quote factor", "How it shapes turnaround & fee"]}
+              rows={roofing.pricingAndCoverage.factors}
+            />
+            <p className="mt-5 text-sm">
+              <Link href={roofing.pricingAndCoverage.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {roofing.pricingAndCoverage.pricingLinkLabel} →
+              </Link>
+            </p>
+          </div>
+          <div className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{roofing.pricingAndCoverage.coverageTitle}</h2>
+            <p className="mt-4 text-sm leading-6 text-ink-soft">{roofing.pricingAndCoverage.coverageBody}</p>
+            <div className="mt-6">
+              <UsMap />
+            </div>
+          </div>
         </div>
       </Section>
 
@@ -404,11 +284,9 @@ export function RoofingView() {
         </div>
       </Section>
 
-      <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" />
-
       <RelatedLinks cluster="envelope" excludePath="/roofing-estimating-services/" tint />
 
-      <Section>
+      <Section id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{roofing.finalCta.title}</h2>

@@ -1,0 +1,20 @@
+PRIMARY KEYWORD:
+painting estimating services
+
+INCLUDED WORKBOOK & SEMANTIC KEYWORDS:
+painting estimating
+commercial painting estimator
+painting takeoff services
+paint estimating
+paint takeoff service
+paint takeoff services
+cost estimating painting
+compare exterior painting bids
+bidding paint jobs
+paint bid
+painting bid
+CSI Division 09 painting takeoff (09 72 00, 09 91 13, 09 91 23, 09 93 00, 09 96 00, 09 97 00)
+
+EXCLUDED WORKBOOK KEYWORDS (INTENT / COMPETITOR MISMATCH):
+painting estimator jobs (excluded: employment / career search intent)
+painting estimates absolutbleu.com (excluded: third-party competitor brand/domain navigational query)

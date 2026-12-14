@@ -1,363 +1,309 @@
 export const painting = {
   seo: {
-    title: "Painting Estimating Services | Surface-by-Surface Takeoffs",
+    title: "Painting Estimating Services | Paint Takeoff Service",
     description:
-      "Painting estimating services with paint takeoffs by surface, coat & prep. Upload plans, get a free quote, and a bid-ready painting estimate in 24 to 48 hours.",
+      "Painting estimating services and paint takeoffs for interior, exterior, and protective coatings. Upload plans to get a free quote and 24 to 48 hour delivery.",
     path: "/painting-estimating-services/",
   },
   hero: {
-    title: "Painting Estimating Services That Measure Every Surface Before You Bid",
-    body: "Walls, ceilings, trim, doors and exteriors are counted by surface, coat and coating system, so your painting bid covers prep, paint and labor. Painters, general contractors and property managers upload plans, see a free quote first, and get an itemized paint estimate in 24 to 48 hours.",
+    title: "Painting Estimating Services for Interior and Exterior Projects",
+    body:
+      "Construction Estimations provides remote painting estimating services and digital paint takeoff services for painting subcontractors, commercial painting estimators, general contractors, property managers, and builders across all 50 US states. Upload your PDF floor plans, room finish schedules, exterior elevations, and Division 09 specifications to receive surface quantities by substrate and coat system, theoretical gallon counts, and localized labor and material pricing.",
+    primaryCta: "Upload Plans for a Free Paint Quote",
+    secondaryCta: "See Paint Takeoff Deliverables",
+    note: "Free upfront quote before estimating begins. Plan-based remote takeoffs only: no physical painting, site visits, or lead/asbestos testing.",
     stats: [
-      { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "Surface-by-surface", label: "takeoffs" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "24 - 48 hrs", label: "Typical delivery for most single-trade paint takeoffs" },
+      { value: "Div 09", label: "09 91 00 painting, 09 93 00 stains, 09 96 00 coatings & 09 72 00 wallcovering" },
+      { value: "SF / LF / EA", label: "Substrates separated by room, elevation, height band & coat count" },
+      { value: "All 50 States", label: "Remote estimating with ZIP-code labor & material benchmarks" },
     ],
-    primaryCta: "Upload Painting Plans",
-    secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits.",
   },
-  cover: {
-    title: "What Painting Estimating Services Include",
+  overview: {
+    title: "Finish-Schedule-Driven Paint Takeoffs Built for Accurate Bidding",
     paragraphs: [
-      "Painting estimating services measure every paintable surface in your plans, then turn those measurements into paint quantities, labor hours, and a priced estimate. A painting estimator counts walls, ceilings, trim, doors, and exteriors by coat and system, adds prep and access, and delivers an itemized estimate you can bid from.",
-      "Need a commercial painting estimator for one bid, or paint estimating support all year? Our painting takeoff services and cost estimating painting scopes run from first budget to final paint bid, so you can say yes to more work without adding payroll.",
+      "Bidding paint jobs from gross floor-area rules of thumb hides the exact variables that make or break margin: 18-foot lobby ceilings, porous split-face CMU requiring heavy block filler, exposed open-web joists and fluted metal deck, multi-color accent walls, and hollow-metal door frames. Our commercial painting estimators cross-reference architectural floor plans, reflected ceiling plans, interior and exterior elevations, door schedules, and room finish schedules so every paintable surface is tied to its specified coating system.",
+      "Whether you need a fast quantity-only paint takeoff service to plug into your in-house production rates or full cost estimating for painting with prep hours, lift access, and ZIP-code material pricing, every spreadsheet keeps net measured areas separate from waste, touch-up, and surface-prep allowances.",
     ],
-    surfacesLabel: "Surfaces at a glance",
-    surfaces: [
-      "Interior walls and ceilings",
-      "Trim, doors and frames",
-      "Exterior siding, stucco and masonry",
-      "Metal, railings and steel",
-      "Stains and clear finishes",
-      "Floor and high-performance coatings",
-      "Wallcoverings",
+    links: [
+      { label: "Drywall Estimating Services", href: "/drywall-estimating-services/" },
+      { label: "Waterproofing Estimating Services", href: "/waterproofing-estimating-services/" },
+      { label: "Renovation Estimating Services", href: "/renovation-estimating-services/" },
     ],
   },
-  failures: {
-    title: "What Quietly Breaks a Painting Bid",
-    intro: "Four small oversights in a painting takeoff can erase the margin on a whole job.",
-    example:
-      "A bid priced for one finish coat on 10,000 square feet of wall, when the spec calls for primer plus two finish coats, leaves two full coats of material and labor out of the paint bid. Skipped prep widens the gap even faster.",
-    items: [
-      {
-        title: "Skipped prep",
-        body: "Washing, scraping, patching, and priming often take longer than painting. When prep is left off the takeoff, labor runs over before the first finish coat.",
-      },
-      {
-        title: "Wrong coat count",
-        body: "Specs may call for primer plus two finish coats, yet bids often price one. Every missed coat leaves material and labor out of your number.",
-      },
-      {
-        title: "Access and height",
-        body: "Lifts, scaffolding, and tall walls slow production and add rental cost. Guessing access is where exterior and high-ceiling bids lose money.",
-      },
-      {
-        title: "Missed surfaces",
-        body: "Doors counted on one side, frames skipped, and soffits forgotten add up quickly. A surface-by-surface takeoff keeps every paintable item in the bid.",
-      },
-    ],
-    prompt: "Paint bid due this week? Upload your plans and see your price first.",
-    cta: "Upload Painting Plans",
-  },
-  services: {
-    title: "Painting Estimating Services We Offer",
-    intro: "Pick the paint estimate that fits your job, from a quick takeoff to a full bid-ready estimate.",
-    items: [
-      {
-        title: "Painting Takeoff Services",
-        body: "Interior and exterior surfaces measured by area, length, and count, grouped by room, elevation, and coating system. Painters get clear quantities for pricing labor and materials.",
-      },
-      {
-        title: "Commercial Painting Estimating",
-        body: "Offices, retail, hospitals and schools priced from the finish schedule, with prep, access and after-hours work listed. Every room and elevation is reviewed before pricing.",
-      },
-      {
-        title: "Residential Painting Estimating",
-        body: "Interior repaints, new homes, and exterior repaints priced room by room or elevation by elevation. Clear line items help you quote clients fast.",
-      },
-      {
-        title: "Exterior Painting Estimates",
-        body: "Siding, stucco, masonry, trim, soffits, and fascia measured by elevation, with prep level and access height noted. Weather-sensitive scopes are listed with clear assumptions.",
-      },
-      {
-        title: "Paint Material Takeoff Service",
-        body: "Gallons calculated from surface area, coats, and product spread rates. Your assumptions are listed, so you can adjust coverage and order with confidence.",
-      },
-      {
-        title: "High-Performance Coatings Estimating",
-        body: "Epoxy floors, protective coatings and special finishes measured by surface, with systems taken from your specs. Prep and application requirements are written into the estimate.",
-      },
-      {
-        title: "Painting Bid Preparation",
-        body: "Bid-day numbers with scope, assumptions, and exclusions written out. Use them to price confidently, compare subcontractor quotes, and defend your painting bid.",
-      },
-      {
-        title: "Bid Comparison Baseline",
-        body: "An independent takeoff gives owners and general contractors a baseline for surface area, coats, and prep. Use it to compare exterior painting bids line by line.",
-      },
-    ],
-  },
-  steps: {
-    title: "How We Build a Painting Estimate in 3 Steps",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Surface and spec review",
-        body: "We start with your plans, finish schedules, and painting specs. Coating systems, sheens, prep requirements, and unclear surfaces are flagged before any measuring begins.",
-      },
-      {
-        title: "Measure and price",
-        body: "Our painting estimators run a digital takeoff by surface type, with deductions for openings. Quantities are then priced with ZIP-code-based labor, material and equipment rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks areas, coats, and totals. You receive an itemized Excel and PDF estimate, ready for your paint bid.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your plans for a free quote.",
-    cta: "Get My Painting Estimate",
-  },
-  pricingMethod: {
-    title: "How We Price Painting Estimates to Win Bids",
-    intro: "A painting bid you can defend starts with transparent pricing, so every estimate follows these checks.",
-    items: [
-      { title: "Surface-by-surface quantities", body: "walls, ceilings, trim, doors, and exteriors measured separately" },
-      { title: "Coats and systems", body: "primer, finish coats and sheens taken from your specs" },
-      { title: "Prep scope", body: "washing, scraping, patching and sanding listed as line items" },
-      { title: "Access and equipment", body: "lifts, scaffolding and sprayers priced to building height" },
-      { title: "Product spread rates", body: "gallon quantities calculated from product coverage" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Current material costs", body: "paint and supplies follow supplier pricing for your ZIP code" },
-      { title: "Occupied-space factors", body: "masking, protection, and after-hours work noted" },
-      { title: "Lead-safe and low-VOC needs", body: "priced when your specs or building age call for them" },
-      { title: "Wage-rule awareness", body: "prevailing wage considered where public funding applies" },
-      { title: "Overhead and profit lines", body: "visible, so you can set your margin" },
-      { title: "Second-estimator review", body: "areas, coats and totals checked before delivery" },
-    ],
-  },
-  trades: {
-    title: "Painting Surfaces and CSI Divisions We Estimate",
-    intro: "Every surface is priced from the same plan set, so your painting totals line up room by room.",
-    items: [
-      "Interior Walls and Ceilings (Div 09 91)",
-      "Trim, Doors and Frames (Div 09 91)",
-      "Exterior Siding, Stucco and Masonry (Div 09 91)",
-      "Stains and Clear Finishes (Div 09 93)",
-      "High-Performance Coatings (Div 09 96)",
-      "Special and Floor Coatings (Div 09 97)",
-      "Wallcoverings (Div 09 72)",
-      "Steel and Railings (Div 05)",
-    ],
-  },
-  types: {
-    title: "Painting Project Types We Estimate, From Repaints to Industrial Coatings",
-    intro: "Every building type has its own cost drivers, so we measure them differently.",
+  scopes: {
+    title: "Interior, Exterior, Prep, and Specialty Coating Scopes We Quantify",
+    intro:
+      "Painting production rates and material coverage change dramatically with substrate porosity, working height, and coating chemistry. We separate every paint takeoff into six clear operational buckets.",
     groups: [
       {
-        title: "Commercial interiors",
-        body: "offices, retail, restaurants, hotels, tenant improvements",
+        heading: "Interior Walls, Ceilings & Exposed Structure",
+        body:
+          "Gypsum board, plaster, and CMU walls broken out by room, floor, and finish code (PT-1, PT-2, accent walls); drywall ceilings and bulkheads; and exposed open-structure ceilings including bar joists, structural steel, fluted metal deck, and exposed spiral ductwork. Standard small openings vs. large storefront/curtain-wall deductions are documented clearly per spec and trade convention.",
       },
       {
-        title: "Healthcare and education",
-        body: "hospitals, medical offices, schools, universities",
+        heading: "Doors, Frames, Trim, Millwork & Wallcoverings",
+        body:
+          "Wood and hollow-metal doors and welded frames (EA), borrowed-light frames, wood and MDF baseboards, door and window casings, chair rails, crown molding (LF), built-in cabinetry and shelving, wood stains and clear sealers (09 93 00), and commercial vinyl or fabric wallcoverings and acoustic wall panels (09 72 00).",
       },
       {
-        title: "Multifamily and residential",
-        body: "apartments, condominiums, townhomes, single-family homes, new builds and repaints",
+        heading: "Exterior Facades, Siding, Stucco & Metal",
+        body:
+          "Tilt-up and cast-in-place concrete, smooth and split-face masonry, EIFS and cementitious stucco, fiber-cement and wood siding, fascia, soffits, eaves, exterior doors, shutters, steel handrails, guardrails, balconies, bollards, lintels, and canopies organized by building elevation and working height.",
       },
       {
-        title: "Exteriors and facades",
-        body: "building exteriors, stucco, siding, balconies, railings, parking structures",
+        heading: "Surface Preparation, Caulking & Masking",
+        body:
+          "Pressure washing, scraping, sanding, joint caulking, minor patching/skimming, prime-sealing, and masking/protection quantified strictly from Division 09 specifications and drawing notes. Because drawings cannot reveal hidden peeling, chalking, or moisture damage on existing buildings, unconfirmed repaint prep is isolated as a labeled allowance. We do not perform lead or asbestos testing or abatement.",
       },
       {
-        title: "Industrial and protective",
-        body: "warehouses, steel structures, floors, piping",
+        heading: "Primers, Architectural Finishes & Protective Coatings",
+        body:
+          "PVA drywall primers, masonry block fillers, stain-blockers, rust-inhibitive primers, acrylic/latex finishes (flat to gloss), alkyd/waterborne enamels, direct-to-metal (DTM), high-build elastomerics, two-part epoxies, aliphatic polyurethanes, zinc-rich primers, anti-graffiti coatings, concrete floor coatings, and specified intumescent architectural coatings.",
+      },
+      {
+        heading: "Lifts, Scaffolding & Jobsite Access Factors",
+        body:
+          "Scissor lifts, articulated boom lifts, rolling towers, stairwell or atrium scaffolding, containment sheeting, and occupied-facility or off-hours shift labor factors broken out separately from net wall and ceiling SF so you can price high-reach production accurately.",
       },
     ],
-    tableCaption: "What we measure, and what drives cost",
-    columns: ["Project type", "What we measure closely", "What drives cost"],
+    specialtyLinks: [
+      { label: "Dedicated Structural Fireproofing (Div 07)", href: "/fireproofing-estimating-services/" },
+      { label: "Resilient, Tile & Carpet Flooring Takeoffs", href: "/flooring-estimating-services/" },
+    ],
+  },
+  calculations: {
+    title: "How Paintable Quantities and Theoretical Gallons Are Calculated",
+    intro:
+      "We never apply a single universal spread rate or assume every surface gets one primer and two finish coats. Coat counts and gallon conversions come directly from the room finish schedule, Division 09 specification, or manufacturer product data sheet.",
+    columns: ["Unit", "Surfaces & components measured", "How it converts into a paint bid"],
     rows: [
-      ["Commercial interiors", "Walls, ceilings, doors, frames, accent colors", "Finish schedule, after-hours work"],
-      ["Apartments and multifamily", "Repeating unit walls, ceilings, trim, doors", "Unit turns, repetition, color changes"],
-      ["Exterior repaints", "Siding, trim, soffits, fascia, windows", "Prep level, access height, weather windows"],
-      ["Healthcare and schools", "Corridors, rooms, doors, frames", "Coating specs, phasing, infection control"],
-      ["Concrete and parking structures", "Walls, columns, ceilings, coatings", "Surface prep, coating system"],
-      ["Industrial and steel", "Steel surface area, piping, floors", "Prep standard, protective coating system"],
+      ["SF (Square Feet)", "Interior/exterior walls, ceilings, exposed deck, stucco, CMU, concrete floor coatings", "Divided by substrate-specific spread rate per coat to establish theoretical gallons and crew hours"],
+      ["LF (Linear Feet)", "Baseboards, crown molding, casings, chair rails, fascia, soffit trim, handrails, caulk joints", "Priced by trim width/profile and cut-in labor rate rather than lumped into flat wall SF"],
+      ["EA (Each)", "Doors, hollow-metal frames, windows, bollards, structural columns, louvers, lintels", "Counted individually by size, substrate, and coat system so detail labor is never missed"],
+      ["GAL (Gallons)", "Primers, block fillers, intermediate coats, finish sheens, epoxies, elastomerics", "Calculated per product system with net theoretical gallons separated from spray/roller loss"],
+      ["HR (Crew Hours)", "Surface prep, masking, prime/finish application, lift movement (full cost estimates)", "Adjusted by substrate texture, height band, application method (brush/roll vs. airless spray), and ZIP code"],
     ],
+    exampleTitle: "Worked Gallon Calculation (Illustrative)",
+    exampleBody:
+      "Formula: Theoretical Gallons = (Net Paintable SF x Number of Coats) / Specified Spread Rate (SF per Gal). Suppose a corridor schedule specifies 2,400 net SF of smooth gypsum board receiving 2 finish coats of eggshell acrylic rated at 300 SF/gal: (2,400 SF x 2 coats) = 4,800 coat-SF / 300 SF/gal = 16.0 theoretical finish gallons (plus a separate primer line if new drywall primer is specified). Spray transfer loss, roller absorption, or porous CMU block-filler rates (often 75 to 125 SF/gal) are shown on separate editable lines rather than hidden inside net SF.",
+    prompt: "Need room-by-room paintable SF, trim LF, and coat-system gallon counts for an upcoming painting bid?",
+    cta: "Upload Plans for a Free Quote",
   },
-  compare: {
-    title: "How to Compare Exterior Painting Bids",
-    intro: "Compare exterior painting bids on scope, not just price, because the lowest number can leave work out.",
-    columns: ["What to compare", "Why it matters", "What a clear bid shows"],
+  compareBids: {
+    title: "How to Compare Exterior Painting Bids Apples-to-Apples",
+    intro:
+      "When general contractors, owners, or painting estimators compare exterior painting bids, big price gaps almost always trace back to unstated differences in prep level, coat thickness, or access equipment rather than hourly wage differences alone.",
+    columns: ["Bid comparison checkpoint", "Low / incomplete painting bid risk", "Apples-to-apples verified paint estimate"],
     rows: [
-      ["Surface area", "Bids that measure different areas cannot be compared", "Square footage by elevation"],
-      ["Prep scope", "Washing, scraping and patching drive labor", "Prep steps listed, not lumped"],
-      ["Coats and products", "Fewer coats cost less and may wear sooner", "Primer, finish coats, sheen, brand"],
-      ["Access and equipment", "Height changes cost and safety needs", "Lifts or scaffolding named"],
-      ["Exclusions", "Unpriced items become change orders", "A written exclusions list"],
+      [
+        "Surface prep & caulking",
+        "Vague 'prep as needed' note that excludes pressure washing, scraping, or perimeter sealant",
+        "Explicit wash SF, linear feet of caulked joints, masking, and defined SSPC/PDCA prep assumptions",
+      ],
+      [
+        "Primer & finish coat count",
+        "Single topcoat or spot-prime assumed over bare stucco, porous CMU, or chalky siding",
+        "Full primer/sealer or block filler plus specified finish coat count and wet/dry mil build",
+      ],
+      [
+        "Substrate & elevation split",
+        "Single blended SF price across smooth siding, rough stucco, soffits, and steel railings",
+        "Quantities itemized by elevation, substrate texture, and linear/each detail items",
+      ],
+      [
+        "Lifts, scaffolding & protection",
+        "Boom lifts, sidewalk protection, or landscaping/window masking omitted until change orders",
+        "Dedicated equipment rental, mobilization, and masking lines separated from wall SF",
+      ],
+      [
+        "Exclusions & hidden repairs",
+        "Unstated assumptions regarding rotten wood trim, spalled stucco, or off-hours work",
+        "Written basis-of-estimate notes clearly listing inclusions, exclusions, and unit-price repair allowances",
+      ],
     ],
-    close:
-      "Send your elevations or plans, and we deliver an independent takeoff as your baseline, so you can see exactly where each painting bid differs.",
   },
-  software: {
-    title: "Painting Estimating Software We Use",
-    intro: "We work in the same digital takeoff tools painters and general contractors use, then deliver files you can open right away.",
+  takeoffVsEstimate: {
+    title: "Paint Takeoff Service vs. Full Cost Estimating for Painting",
+    intro:
+      "Order a quantity-only paint takeoff when your estimating team wants to apply internal production rates and paint-store contract pricing, or choose a full painting cost estimate for complete material, labor, and equipment pricing.",
+    columns: ["Deliverable feature", "Paint Takeoff Service", "Full Painting Cost Estimate"],
     rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
+      [
+        "Surface & trim quantities",
+        "Included: SF, LF, and EA by room, elevation, substrate, height band, and finish code",
+        "Included: Complete takeoff quantities plus unit-cost extensions",
+      ],
+      [
+        "Coat systems & gallons",
+        "Included: Coat counts and theoretical gallons when spread rates are specified",
+        "Included: Priced primer, finish, specialty coating, and sundry allowances",
+      ],
+      [
+        "Labor & lift equipment",
+        "Excluded (quantities only)",
+        "Included: Prep, masking, and application crew hours, ZIP-code wages, and lift/scaffold lines",
+      ],
+      [
+        "Color-coded PDF markups",
+        "Included: Visual room, wall, ceiling, and elevation takeoff overlays",
+        "Included: Visual PDF markups plus editable Excel cost summary and markup sheet",
+      ],
     ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Painting Estimate",
-    intro: "Send what you have, and your quote confirms what can be priced.",
-    items: [
-      "Floor plans, elevations and finish schedules (PDF or DWG)",
-      "Painting specs and Division 09 sections",
-      "Color and sheen schedules, if available",
-      "Photos or notes on surface condition and prep",
-      "Building height and access notes",
-      "Project ZIP code and bid due date",
-      "Preferred template or format",
-    ],
-  },
-  includes: {
-    title: "What Your Painting Estimate Includes",
-    intro: "An itemized package you can bid from, with every surface accounted for.",
-    items: [
-      { title: "Surface takeoff by room or elevation", body: "measured from your drawings" },
-      { title: "Paint quantities", body: "gallons by product, coat and sheen" },
-      { title: "Labor breakdown", body: "prep, priming and finish coats" },
-      { title: "Access and equipment allowances", body: "lifts, scaffolding, sprayers" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was counted" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "your template or ours" },
+    links: [
+      { label: "Construction Takeoff Services", href: "/construction-takeoff-services/" },
+      { label: "Commercial Estimating Services", href: "/commercial-estimating-service/" },
+      { label: "Industrial Estimating Services", href: "/industrial-estimating-services/" },
+      { label: "Residential Estimating Services", href: "/residential-estimating-services/" },
     ],
   },
-  factors: {
-    title: "What Moves a Painting Estimate",
-    intro: "These factors shape most painting estimates, and we price each one.",
-    items: [
-      "Surface prep level",
-      "Number of coats and system",
-      "Surface type and condition",
-      "Building height and access",
-      "Occupied or vacant space",
-      "Color count and sheen",
-      "Lead-safe and low-VOC requirements",
-      "Weather for exterior work",
-      "Local labor rates",
+  csiAndProjects: {
+    csiTitle: "CSI MasterFormat Division 09 Coating & Wallcovering Scope",
+    csiIntro:
+      "Substrates such as structural steel (Division 05), concrete (Division 03), masonry (Division 04), and gypsum board (09 29 00) are erected under their own divisions, while field-applied architectural paints, stains, high-performance coatings, and wallcoverings are organized under CSI Division 09.",
+    csiColumns: ["CSI Division 09 section", "Painting & coating systems organized"],
+    csiRows: [
+      ["09 72 00 - Wall Coverings", "Vinyl wallcovering (Type I/II/III), fabric panels, wallcovering primer/sizing, adhesive, seam prep"],
+      ["09 91 13 - Exterior Painting", "Exterior acrylics, elastomerics, masonry block fillers, DTM metal primers/finishes, fascia/trim enamels"],
+      ["09 91 23 - Interior Painting", "Drywall primers, low-VOC latex sheens, door/frame enamels, exposed deck dry-fall coatings, accent walls"],
+      ["09 93 00 - Staining & Transparent Finishing", "Interior/exterior wood stains, sanding sealers, clear polyurethane, lacquer, and varnish systems"],
+      ["09 96 00 - High-Performance Coatings", "Two-component epoxies, aliphatic urethanes, zinc-rich primers, chemical- and abrasion-resistant systems"],
+      ["09 97 00 - Special Coatings", "Anti-graffiti coatings, steel tank/pipe protective finishes, and specified architectural fire-retardant coatings"],
+    ],
+    projectsTitle: "Projects We Estimate for Painting Contractors and GCs",
+    projectGroups: [
+      {
+        title: "Commercial Offices, Retail, Schools & Healthcare",
+        body: "Tenant improvements, medical suites, hotels, universities, and retail rollouts requiring room-by-room finish schedule mapping, Type II vinyl wallcovering, and low-VOC coating breakdowns.",
+        href: "/commercial-estimating-service/",
+        linkLabel: "Commercial Estimating Services",
+      },
+      {
+        title: "Multi-Family Apartments, Condos & Custom Homes",
+        body: "Unit-by-unit and common-area interior paint takeoffs, corridor/stairwell enamels, exterior siding and balcony railings, and repeatable floor-plan summaries.",
+        href: "/residential-estimating-services/",
+        linkLabel: "Residential Estimating Services",
+      },
+      {
+        title: "Warehouses, Manufacturing & Industrial Facilities",
+        body: "High-bay dry-fall deck spraying, tilt-up concrete exteriors, epoxy floor striping and sealers, structural steel protective coatings, and boom-lift access allowances.",
+        href: "/industrial-estimating-services/",
+        linkLabel: "Industrial Estimating Services",
+      },
+      {
+        title: "Interior Remodels & Exterior Facade Repaints",
+        body: "Occupied commercial renovations and HOA/property-management exterior repaints with clearly separated prep, caulking, masking, and phasing allowances.",
+        href: "/renovation-estimating-services/",
+        linkLabel: "Renovation Estimating Services",
+      },
     ],
   },
-  audiences: {
-    title: "Who Uses Our Painting Estimating Services",
-    intro: "Teams that need dependable paint numbers fast.",
-    items: [
-      "Painting Contractors",
-      "General Contractors",
-      "Property Managers",
-      "Facility Managers",
-      "Developers",
-      "Architects and Designers",
-      "Owners and Real Estate Investors",
+  deliverablesAndProcess: {
+    deliverablesTitle: "Deliverables You Receive & Plans to Upload",
+    deliverables: [
+      {
+        title: "Editable Excel Paint Takeoff & Bid Sheet",
+        body: "Organized by building, floor, room or elevation, substrate, and finish code (PT-1, WC-1, EPX-1) with separate net quantities, coat counts, theoretical gallons, labor hours, and markup cells.",
+      },
+      {
+        title: "Color-Coded PDF Takeoff Markups",
+        body: "Highlighted floor plans, reflected ceiling plans, and elevations showing exact wall types, ceiling zones, accent walls, doors/frames, and exterior facade sections measured.",
+      },
+      {
+        title: "Written Scope Notes, Prep Basis & Exclusions",
+        body: "Clear documentation of opening-deduction rules used, spread-rate sources, height bands, lift assumptions, exclusions, and RFIs for missing finish-schedule codes.",
+      },
+      {
+        title: "What to Send to Get Started",
+        body: "Upload scaled PDF floor plans, reflected ceiling plans, interior/exterior elevations, room finish and door schedules, Division 09 specs, addenda, project ZIP code, and bid due date.",
+      },
+    ],
+    processTitle: "5-Step Paint Takeoff & Quality Check Workflow",
+    steps: [
+      "01. Finish Schedule & Spec Audit: We align architectural floor plans, RCPs, elevations, door schedules, Division 09 specs, and addenda before confirming your fixed fee.",
+      "02. Scale Calibration & Height Mapping: Using PlanSwift, Bluebeam Revu, On-Screen Takeoff, or STACK, we verify sheet scales, wall heights, soffit drops, and multi-story facade bands.",
+      "03. Substrate & Coat-System Measurement: Walls, ceilings, exposed structure, doors/frames, linear trim, wallcoverings, and exterior facades are measured separately by substrate and finish code.",
+      "04. Gallon Conversion & ZIP-Code Pricing: Theoretical gallons follow specified spread rates; full estimates add prep/application crew hours, lift access, and RSMeans data, CostWorks, or vendor pricing.",
+      "05. Second-Estimator Verification: A senior estimator checks schedule cross-references, addenda updates, and exclusions, flagging any unscheduled rooms as explicit assumptions rather than guessing.",
     ],
   },
-  why: {
-    title: "Why Painters and Contractors Hire Us",
-    intro: "Speed, clear pricing and a written trail for every number.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Surface-by-Surface Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
+  pricingAndCoverage: {
+    pricingTitle: "Painting Estimate Pricing and Turnaround",
+    pricingIntro:
+      "Every submission receives a free quote before work starts. Fees are fixed upfront based on drawing volume and finish complexity rather than a percentage of your painting bid.",
+    factors: [
+      ["Typical 24 to 48 hour delivery", "Most single-trade residential and commercial paint takeoffs are completed within 24 to 48 hours."],
+      ["Multi-building & high-finish sets", "Hospitals, hotels, multi-tower apartments, and large campuses receive a confirmed delivery schedule upfront."],
+      ["Finish schedule complexity", "Single-color warehouse shells price lower than multi-sheen hospitality interiors with wallcovering and millwork."],
+      ["Takeoff-only vs. full cost estimate", "Choose quantities and PDF markups alone, or include localized material, labor, and access equipment pricing."],
     ],
-    close:
-      "Think of us as a paint estimating company on call for painters. Our estimators for hire pick up your overflow, so you get a painter's estimate you can trust on bid day.",
-  },
-  pricing: {
-    title: "Painting Estimating Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    items: [
-      { title: "Surface area and floors", body: "more area means more measuring time" },
-      { title: "Prep scope", body: "heavier prep adds labor lines" },
-      { title: "Coating systems and coats", body: "each system adds its own quantities" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "Painting Estimating Services Near Me: Nationwide Coverage",
-    body: "Searching for painting estimating services near me? We work online with painters and contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular areas",
-    areas: [
-      "painting estimating services California",
-      "painting estimating services NYC",
-      "painting estimating services Illinois",
-      "painting estimating services Pennsylvania",
-      "painting estimating services Michigan",
-      "painting estimating services Georgia",
-      "painting estimating services Arizona",
-      "painting estimating services Minnesota",
-    ],
+    pricingHref: "/pricing/",
+    pricingLinkLabel: "View Estimating Pricing & Ongoing Bid Packages",
+    coverageTitle: "Remote Commercial & Residential Painting Estimators in All 50 States",
+    coverageBody:
+      "We serve painting contractors, builders, and general contractors nationwide with 100% remote plan-based estimating, benchmarking labor rates, VOC-compliant coating specifications, and material pricing to your project ZIP code.",
   },
   faq: {
-    title: "Painting Estimating FAQs",
+    title: "Painting Estimating Services FAQs",
     items: [
       {
-        question: "What do painting estimating services include?",
+        question: "What is included in your painting estimating services?",
         answer:
-          "A surface-by-surface takeoff, paint quantities by coat and product, labor hours, prep scope, access and equipment allowances, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "Our painting estimating services include a full review of your plans, finish schedules, and Division 09 specifications; itemized interior and exterior quantities (SF, LF, and EA) grouped by room, elevation, substrate, and finish code; coat counts and theoretical gallon calculations where spread rates are specified; color-coded PDF takeoff markups; an editable Excel spreadsheet; and written assumptions and exclusions. Full cost estimates also add ZIP-code paint/sundry pricing, prep and application labor hours, and lift or scaffolding allowances.",
+      },
+      {
+        question: "What is the difference between a paint takeoff service and a full painting cost estimate?",
+        answer:
+          "A paint takeoff service delivers verified surface measurements, linear trim footage, door/frame counts, coat breakdowns, and PDF markups so you can apply your own crew production rates and paint-supplier pricing. A full painting cost estimate builds on that takeoff by adding localized material costs, prep and application labor hours, equipment/lift allowances, and editable overhead and profit formulas.",
+      },
+      {
+        question: "How do you handle doors, windows, and large openings when measuring wall square footage?",
+        answer:
+          "We follow the project specification and standard painting trade conventions, and we document the exact rule used in your takeoff notes. Large storefront glazing, curtain walls, and wide cased openings are deducted so wall SF and theoretical gallons are never inflated, while standard doors, frames, and window trims are counted separately (EA and LF) so cut-in, masking, and enamel labor are captured accurately.",
+      },
+      {
+        question: "How do you calculate paint gallons and spread rates across different substrates?",
+        answer:
+          "Theoretical gallons are calculated as (Net Paintable SF x Number of Coats) divided by the spread rate in the Division 09 specification or manufacturer product data sheet. Smooth drywall, rough stucco, split-face CMU block filler, and fluted metal deck require very different coverage rates, so we calculate gallons by substrate and keep spray or roller loss on a separate editable line rather than applying one universal spread rate.",
+      },
+      {
+        question: "How do you estimate surface preparation and existing repaint conditions from drawings?",
+        answer:
+          "On new construction and documented renovations, we quantify washing, sanding, caulking, prime-sealing, and masking directly from the Division 09 specification and drawing notes. Because PDF drawings cannot reveal concealed peeling paint, chalking, moisture damage, or hazardous materials on an existing structure, we isolate unconfirmed repaint prep as clearly labeled allowances and never claim physical site inspections or lead/asbestos testing or abatement.",
+      },
+      {
+        question: "Do you estimate high-performance coatings, epoxies, wallcoverings, and dry-fall ceilings?",
+        answer:
+          "Yes. Under CSI Division 09, we quantify exposed open-web joists and fluted metal deck dry-fall coatings, two-component epoxies, urethanes, DTM metal finishes, elastomeric masonry coatings, anti-graffiti systems, wood stains and transparent sealers (09 93 00), concrete floor sealers, specified architectural intumescent coatings, and commercial vinyl or fabric wallcoverings (09 72 00).",
+      },
+      {
+        question: "How can general contractors and owners compare exterior painting bids fairly?",
+        answer:
+          "To compare exterior painting bids apples-to-apples, verify that every bidder is pricing the same pressure-washing and caulking scope, full primer or masonry block-filler coats rather than spot priming, identical finish coat counts and mil thickness, separated stucco/masonry vs. metal/trim substrates, lift or scaffolding rentals, and explicit substrate-repair exclusions.",
+      },
+      {
+        question: "What drawings and documents should I upload for a paint takeoff?",
+        answer:
+          "Upload scaled PDF floor plans, reflected ceiling plans (especially when exposed structure or gypsum ceilings are painted), interior and exterior elevations, room finish schedules, door and frame schedules, Division 09 specifications, any addenda, the project ZIP code, and your bid deadline. If finish schedules are preliminary, share your preferred primer and topcoat assumptions.",
+      },
+      {
+        question: "How fast is turnaround for a painting takeoff or estimate?",
+        answer:
+          "Most single-trade residential and commercial painting takeoffs and estimates are delivered within 24 to 48 hours after you approve the free upfront quote. Multi-building apartment complexes, hospitals, hotels, or full multi-trade packages receive a confirmed delivery schedule before work starts.",
       },
       {
         question: "How much do painting estimating services cost?",
         answer:
-          "Cost depends on surface area, prep scope, number of coats and your bid deadline. You get a free quote before any work starts, so you see the price first.",
-      },
-      {
-        question: "How long does a painting estimate take?",
-        answer:
-          "Most painting estimates are delivered in 24 to 48 hours. Large or complex plan sets can take longer, so share your bid due date when you upload.",
-      },
-      {
-        question: "How do you calculate paint quantities and labor?",
-        answer:
-          "We measure each surface, deduct openings, multiply by the number of coats and divide by the product’s spread rate to get gallons. Labor hours reflect the surface, prep and access, and your assumptions log shows each input.",
-      },
-      {
-        question: "Is surface prep included in a painting takeoff?",
-        answer:
-          "Yes. Washing, scraping, patching, sanding and priming are listed as separate line items. If your specs do not call for a prep step, we note it as an assumption or exclusion.",
-      },
-      {
-        question: "Can you help me compare exterior painting bids?",
-        answer:
-          "Yes. Send the elevations or plans, and our takeoff gives you an independent baseline for surface area, coats and prep. Compare each bid against it to see where the numbers differ.",
-      },
-      {
-        question: "Do you offer paint takeoff services without a full estimate?",
-        answer:
-          "Yes. Our paint takeoff service delivers measured surface areas and paint quantities on their own. Use them to price your own labor, order materials or check a subcontractor’s painting bid.",
-      },
-      {
-        question: "Can I hire a commercial painting estimator for one bid?",
-        answer:
-          "Yes. Our estimators work project by project. Upload your plans, review the quote, and approve only if it fits.",
+          "Pricing is quoted upfront as a fixed fee based on total building count, sheet volume, room finish schedule complexity, exterior elevation detailing, and whether you need a quantity-only paint takeoff or a full priced cost estimate. Upload your plans to receive a free quote with no obligation.",
       },
     ],
   },
   finalCta: {
-    title: "Send Your Plans. We Count Every Surface.",
-    body: "Upload your plans for painting estimating services with a free quote before work starts.",
-    primaryCta: "Upload Painting Plans",
-    secondaryCta: "Request My Free Quote",
-    note: "NDA on request. Approve only if the quote fits.",
+    title: "Upload Your Plans for a Free Painting Estimate Quote",
+    body:
+      "Send your PDF floor plans, elevations, room finish schedules, Division 09 specs, and bid deadline. We will review your scope, provide a fixed upfront quote, and deliver room- and elevation-level paint quantities or complete bid pricing.",
+    primaryCta: "Get My Free Paint Quote",
+    secondaryCta: "Upload Plans Now",
+    note: "Confidential plan handling. NDA available on request.",
   },
 } as const;

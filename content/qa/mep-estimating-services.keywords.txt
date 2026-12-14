@@ -1,0 +1,17 @@
+PRIMARY KEYWORD:
+mep estimating services
+
+SUPPORTING & SEMANTIC KEYWORDS INTEGRATED:
+mechanical electrical plumbing estimating
+mep takeoff services
+mep cost estimating
+commercial mep estimator
+hvac ductwork and piping takeoff
+electrical gear raceway and lighting takeoff
+plumbing domestic water sanitary and storm takeoff
+CSI Division 21 22 23 26 27 28 estimating
+
+EXCLUDED / OUT-OF-SCOPE QUERIES:
+mep estimator jobs / salary (employment intent)
+bim clash detection coordination service (excluded engineering/BIM modeling claim; clarified scope boundary)
+mep pe stamp / load calculation engineering (excluded licensed engineering claim)

@@ -1,360 +1,255 @@
 export const lumber = {
   seo: {
-    title: "Lumber Takeoff Services | Framing Estimating Services",
+    title: "Lumber Takeoff Services | Wood Framing Material Counts",
     description:
-      "Professional lumber takeoff services and wood framing estimating. Count studs, joists, trusses, and sheathing by board feet and piece count in 24 to 48 hours.",
+      "Lumber takeoff services for wood framing piece counts, board feet, engineered wood, and sheathing panels. Upload plans to get a free quote in 24 to 48 hours.",
     path: "/lumber-takeoff-services/",
   },
   hero: {
-    title: "Lumber Takeoff Services: Cut Lists, Board Feet, and Framing Material Counts",
-    body: "We measure your architectural and structural drawings to produce complete cut lists, board footage, and piece counts for dimensional lumber, engineered wood, trusses, and sheathing. Lumber yards, framing contractors, and home builders upload plans, get a free quote first, and receive supplier-ready lumber takeoffs in 24 to 48 hours.",
+    title: "Lumber Takeoff Services for Accurate Wood Framing Material Counts",
+    body: "Dimensional studs, plates, headers, floor joists, rafters, trusses, engineered wood beams, sheathing panels, and specified connectors are quantified from your architectural and structural plans into piece counts, linear feet, board feet, and panel totals. Framing contractors, home builders, general contractors, developers, and material suppliers upload drawings, approve a free quote first, and receive itemized Excel and PDF deliverables with marked-up plans in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "BF + LF + EA", label: "board feet, linear feet, and piece counts" },
-      { value: "100%", label: "itemized by assembly" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "EA + LF + BF + SF", label: "pieces, linear ft, board ft, panels" },
+      { value: "50 states", label: "remote nationwide coverage" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Framing Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits.",
+    note: "Free quote first. NDA on request. We quantify wood materials from supplied plans and schedules; we do not supply lumber, engineer structural spans, design trusses, or guarantee zero jobsite waste.",
   },
-  cover: {
-    title: "What Our Lumber Takeoff Services Deliver: Complete Wood Framing Takeoffs",
+  overview: {
+    title: "What Our Lumber Takeoff Services Include",
     paragraphs: [
-      "Lumber takeoff services turn complex architectural and structural drawings into exact material lists that suppliers can price and crews can build from. We count every stud, sill plate, top plate, header, floor joist, roof rafter, truss, and sheathing panel by length, size, and wood grade.",
-      "Need a framing takeoff for a competitive bid, or an accurate material package list for your lumber yard? Our wood framing takeoff services give you the piece counts, board footage calculations, and hardware quantities needed to order without shortages or costly jobsite surplus.",
+      "A dedicated lumber takeoff turns architectural floor plans, building sections, and structural framing sheets into an organized material list sorted by assembly, nominal member size, stock length, wood grade, and treatment. Instead of combing through sheets late at night, builders and framing crews get clear piece counts, linear footage, board-foot summaries, and panel totals they can review and share when requesting lumberyard quotes.",
+      "Every takeoff keeps net measured plan quantities distinct from separately noted waste or cutting allowances so you see the exact baseline behind every number. When you also need material pricing or full framing labor and installation cost estimation, our broader Framing Estimating Services handle complete bid pricing.",
     ],
-    systemsLabel: "Lumber packages at a glance",
-    systems: [
-      "Wall studs, plates, and headers",
-      "Floor joists and rim boards",
-      "Roof rafters, ridges, and valleys",
-      "Pre-engineered roof truss packages",
-      "Subfloor, wall, and roof sheathing",
-      "Engineered wood (LVL, PSL, glulams)",
-      "I-joists and rim board packages",
-      "Hangers, clips, and framing fasteners",
-    ],
+    framingLinkLabel: "Need full framing labor and bid pricing? Visit Framing Estimating Services",
+    framingHref: "/framing-estimating-services/",
   },
-  lumber: {
-    title: "Lumber Price Volatility Demands Accurate Board Footage and Waste Planning",
-    intro: "Lumber yard prices fluctuate weekly, making accurate quantities and clear waste factors vital for profitable bids.",
-    note: "Whether framing lumber composite prices spike or decline, ordering mistakes erode margins immediately. Our takeoffs separate net measured quantities from jobsite cut waste so you control your material budget.",
-    columns: ["Estimating practice", "How it protects your profit", "How we show it in the takeoff"],
-    rows: [
-      [
-        "Assembly piece counts",
-        "Prevents jobsite shortages and extra supply runs",
-        "Every stud, plate, and joist itemized with specified lengths",
-      ],
-      [
-        "Board feet conversions",
-        "Allows direct pricing against mill and supplier bulk rates",
-        "Total board footage computed for each dimensional lumber group",
-      ],
-      [
-        "Separate waste allowances",
-        "Keeps true design quantities distinct from scrap allowances",
-        "Net counts and waste percentage displayed in separate columns",
-      ],
-      [
-        "Engineered lumber breakouts",
-        "Avoids mixing standard lumber pricing with high-cost beams",
-        "LVL, glulams, and I-joists listed with exact lengths and plies",
-      ],
-    ],
-    prompt: "Framing lumber package bid due soon? Upload your plans for a free quote.",
-    cta: "Get My Lumber Takeoff",
-  },
-  services: {
-    title: "Lumber Takeoff Services and Wood Framing Estimating We Offer",
-    intro: "Choose the lumber takeoff service that fits your workflow, from supply-only lumber lists to turnkey framing estimates.",
-    takeoffLabel: "Wood Framing Takeoff Services by Scope",
-    takeoff: [
-      {
-        title: "Wall Framing and Stud Takeoffs",
-        body: "Studs, bottom plates, double top plates, cripples, trimmers, and king studs counted by wall height and spacing. Intersections, corners, and window or door openings are factored into piece totals.",
-      },
-      {
-        title: "Floor Joist and Subfloor Takeoffs",
-        body: "Dimensional 2x10/2x12 floor joists, engineered I-joists, rim boards, mid-span blocking, and tongue-and-groove subfloor sheathing counted with sheet counts and adhesive requirements.",
-      },
-      {
-        title: "Roof Framing, Rafter, and Truss Takeoffs",
-        body: "Common rafters, hip and valley rafters, ridge boards, collar ties, and ceiling joists counted by slope and span, alongside manufacturer truss package layouts.",
-      },
-      {
-        title: "Sheathing and Structural Panel Takeoffs",
-        body: "Wall sheathing, roof decking, and shear wall panels measured by square footage and converted into exact 4x8 sheet counts, specifying OSB, CDX plywood, or specialty barrier panels.",
-      },
-      {
-        title: "Engineered Wood and Beam Packages",
-        body: "Laminated veneer lumber (LVL), parallel strand lumber (PSL), and glue-laminated (glulam) beams quantified by thickness, depth, length, and ply count directly from structural schedules.",
-      },
-    ],
-    estimatingLabel: "Lumber Estimating and Supplier Pricing Services",
-    estimating: [
-      {
-        title: "Lumber Yard RFQ and Supplier Packages",
-        body: "Formatted bill of materials (BOM) ready to send to building material distributors, organized by drop or phase for simplified delivery scheduling.",
-      },
-      {
-        title: "Framing Labor and Installation Estimating",
-        body: "Framing labor hours calculated based on square footage, wall heights, roof pitch complexity, and crew production rates, priced with local ZIP-code wages.",
-      },
-      {
-        title: "Hardware, Hangers, and Fastener Schedules",
-        body: "Joist hangers, hurricane ties, holdowns, anchor bolts, and framing nail box counts quantified to match the specified structural connector schedules.",
-      },
-      {
-        title: "Framing Value Engineering and Cut Optimization",
-        body: "Analysis of lumber lengths and span tables to recommend efficient stock lengths, minimizing drop-off waste and reducing overall package costs.",
-      },
-      {
-        title: "Framing Change Order and Revision Takeoffs",
-        body: "Rapid delta takeoffs when floor plans change, headers increase, or ceiling heights are modified during construction.",
-      },
-    ],
-  },
-  steps: {
-    title: "How Our Lumber Takeoff Process Works: From Upload to Delivery",
-    intro: "Three simple steps deliver an accurate, supplier-ready wood framing takeoff.",
-    items: [
-      {
-        title: "Upload plans and get your quote",
-        body: "Send your architectural and structural PDF plans with your project ZIP code. We review the drawings and send a free, fixed quote before starting work.",
-      },
-      {
-        title: "Digital takeoff and measurement",
-        body: "Our lumber estimators run digital takeoffs in Bluebeam and PlanSwift, measuring walls, floor assemblies, roof structures, and sheathing by size and length.",
-      },
-      {
-        title: "Audit check and final delivery",
-        body: "A senior framing estimator reviews all counts, board footage calculations, and waste factors. You receive an itemized Excel workbook and color-coded markups ready for your supplier.",
-      },
-    ],
-    prompt: "Ready for an accurate lumber list? Send your plans for a free quote.",
-    cta: "Request Lumber Takeoff",
-  },
-  formulas: {
-    title: "Lumber Takeoff Formulas: How Board Feet and Piece Counts Are Calculated",
-    intro: "Standard wood industry formulas govern each lumber item, ensuring calculations match timber mill standards.",
-    columns: ["Item", "Counting method", "Standard formula"],
-    rows: [
-      ["Board feet (BF)", "Nominal thickness, width, and length", "Nominal Thickness (in) × Nominal Width (in) × Length (ft) ÷ 12"],
-      ["Wall studs (16 in OC)", "Wall length in feet", "Wall Length (ft) × 12 ÷ 16 + 1 stud, plus corners and tees"],
-      ["Wall studs (24 in OC)", "Wall length in feet", "Wall Length (ft) × 12 ÷ 24 + 1 stud, plus corners and tees"],
-      ["Plate lumber", "Wall length in linear feet", "Wall Length (ft) × 3 (1 bottom plate + 2 top plates)"],
-      ["Sheathing panels", "Total surface area in square feet", "Surface Area (sq ft) ÷ 32 sq ft per 4x8 sheet + waste factor"],
-      ["Header lumber", "Opening width plus bearing length", "Clear Opening (ft) + 0.5 ft bearing × number of plies"],
-    ],
-    example:
-      "A 50-foot exterior 2x6 wall framed at 16 inches on center requires 39 common studs (50 × 12 ÷ 16 + 1 = 38.5, rounded up), plus plates (150 LF of 2x6). At 9 feet length, each 2x6x9 stud represents 9 board feet (2 × 6 × 9 ÷ 12 = 9 BF). The 39 studs total 351 board feet before adding corners, partition intersections, and headers.",
-  },
-  comparison: {
-    title: "Dimensional Lumber vs. Engineered Wood Takeoffs: Key Differences",
-    intro: "Traditional framing lumber and engineered wood members follow different purchasing units and pricing dynamics.",
-    columns: ["Factor", "Dimensional lumber (2x4 to 2x12)", "Engineered wood (LVL, PSL, I-joists)"],
-    rows: [
-      ["Purchasing units", "Pieces by standard length (8, 10, 12, 14, 16 ft) or board feet", "Linear feet by depth and thickness, or piece count"],
-      ["Waste factor allowance", "Typically 8% to 15% depending on wall complexity", "Typically 3% to 5% due to precision manufacturing"],
-      ["Cost sensitivity", "High commodity price volatility based on mill supply", "Stable pricing with premium cost per linear foot"],
-      ["Span capabilities", "Limited spans governed by IRC/IBC span tables", "Long clear spans, high load-bearing capacity"],
-      ["Hardware requirements", "Standard framing nails and common joist hangers", "Engineered structural hangers, multiple-ply screws"],
-    ],
-  },
-  scope: {
-    title: "Comprehensive Lumber Takeoff Scope by Assembly",
-    intro: "Every piece of wood is counted in the exact unit contractors buy and framers install.",
-    columns: ["Assembly", "What we count and measure", "Units"],
-    rows: [
-      ["Mud sills and plates", "Pressure-treated sills, bottom plates, double top plates", "LF, EA, BF"],
-      ["Wall studs", "Common studs, trimmers, kings, cripples, corner posts", "EA, LF, BF"],
-      ["Headers and beams", "Solid lumber, micro-lam LVL, glulam lintels", "EA, LF, BF"],
-      ["Floor framing", "2x10, 2x12 joists, I-joists, rim board, squash blocks", "EA, LF, BF"],
-      ["Ceiling and roof", "Ceiling joists, rafters, ridge boards, lookout ladders", "EA, LF, BF"],
-      ["Truss packages", "Common trusses, hip sets, gable ends, valley sets", "EA sets"],
-      ["Wall sheathing", "7/16 OSB, 1/2 plywood, continuous exterior barrier panels", "SF, sheets"],
-      ["Subfloor panels", "3/4 tongue-and-groove OSB or plywood panels", "SF, sheets"],
-      ["Roof sheathing", "1/2 OSB, 5/8 plywood, clips, and underlayment area", "SF, sheets"],
-      ["Fasteners and hardware", "Joist hangers, hurricane clips, sill anchors, nails", "EA, boxes"],
-    ],
-    key: "Key: LF = linear feet. EA = each. SF = square feet. BF = board feet. OC = on center.",
-  },
-  pricingMethod: {
-    title: "What Goes Into an Accurate Lumber Estimate: Our Verification Checks",
-    intro: "Every lumber takeoff undergoes strict verification so your ordering numbers are dependable.",
-    columns: ["Takeoff check", "How our estimators verify it"],
-    items: [
-      { title: "Scale calibration", body: "every architectural and structural sheet verified against known dimension callouts" },
-      { title: "Wall height cross-checks", body: "sections and elevations checked to catch 8, 9, 10-foot or vaulted ceiling changes" },
-      { title: "Structural schedule cross-reference", body: "beam schedules, header callouts, and point loads matched to framing plans" },
-      { title: "Treated wood isolation", body: "pressure-treated mud sills and exterior framing isolated from standard white wood" },
-      { title: "Engineered member plies", body: "2-ply, 3-ply, and 4-ply beam callouts verified to ensure accurate linear footage" },
-      { title: "Waste margins calibrated", body: "waste percentages tailored to layout complexity, roof cuts, and stock lengths" },
-      { title: "Local supplier pricing", body: "lumber packages priced against regional dealer market rates when pricing is requested" },
-      { title: "Second-estimator audit", body: "every lumber takeoff independently verified by a senior estimator before release" },
-    ],
-  },
-  types: {
-    title: "Project Types We Provide Lumber Takeoffs For",
-    intro: "From custom residential builds to multi-family developments and light commercial framing.",
+  assemblies: {
+    title: "Lumber Takeoffs by Framing Assembly",
+    intro:
+      "Material counts are broken down by building assembly and floor level rather than merged into one ungrouped list, making phase deliveries and field verification straightforward.",
     groups: [
-      { title: "Custom single-family homes", body: "complex rooflines, high ceilings, timber accents, and engineered beam packages" },
-      { title: "Multi-family residential", body: "townhome developments, duplexes, multi-story apartments, and podium framing" },
-      { title: "Production home subdivisions", body: "master model takeoffs and elevation option breakouts for volume homebuilders" },
-      { title: "Residential additions & remodels", body: "framing tie-ins, second-story additions, dormers, and structural wall removals" },
-      { title: "Light commercial wood framing", body: "retail stores, medical clinics, offices, and multi-use wood-framed facilities" },
-      { title: "Agricultural and pole barns", body: "post-frame buildings, heavy timber barns, equipment shelters, and truss roofs" },
+      {
+        heading: "1. Dimensional Lumber and Wall Framing",
+        body: "Common wall studs, king studs, jack/trimmer studs, cripple studs, pressure-treated sill plates, bottom plates, single or double top plates, multi-stud corners, partition-intersection backing, solid-sawn headers, blocking, and wood posts, organized by nominal size (2x4, 2x6, 2x8), wall height/length, species/grade, and treatment where specified.",
+      },
+      {
+        heading: "2. Floor Framing Systems",
+        body: "Dimensional 2x10 and 2x12 floor joists, engineered wood I-joists, rim/band boards, built-up girder beams, mid-span solid blocking or cross-bridging, and subfloor panels, separating individual linear/piece framing members from square-foot panel coverage.",
+      },
+      {
+        heading: "3. Conventional Roof Framing and Trusses",
+        body: "Stick-framed common rafters, hip and valley rafters, ridge boards or structural ridge beams, ceiling joists, collar ties, gable-end studs, and lookout framing, kept clearly distinct from pre-engineered roof truss counts pulled from roof plans or supplied truss layouts (we quantify scheduled trusses; we do not engineer or design trusses).",
+      },
+      {
+        heading: "4. Engineered Wood Products (EWP)",
+        body: "Laminated veneer lumber (LVL), parallel strand lumber (PSL), laminated strand lumber (LSL), glue-laminated timber (glulam) beams and columns, engineered I-joists, and engineered rim boards, recording exact plan designations, depths, ply counts, and member lengths without treating distinct engineered products as interchangeable.",
+      },
+      {
+        heading: "5. Wall, Roof, and Subfloor Sheathing Panels",
+        body: "OSB, CDX plywood, tongue-and-groove subflooring, shear-wall structural panels, and weather-resistive structural sheathing derived from measured surface areas, opening deductions where appropriate, and the actual panel dimensions specified on the drawings (such as 4x8, 4x9, or 4x10 sheets).",
+      },
+      {
+        heading: "6. Specified Connectors, Hardware, and Rough Carpentry",
+        body: "Joist hangers, hurricane ties, hold-downs, post bases/caps, anchor bolts, and specified structural fasteners taken strictly from structural details and hardware schedules, plus rough carpentry blocking, stair stringers, or deck/porch framing when shown in the agreed scope.",
+      },
     ],
   },
-  csi: {
-    title: "Lumber Takeoff CSI Divisions and Industry Standards",
-    intro: "Takeoffs are structured to align with CSI MasterFormat sections and recognized wood design standards.",
-    columns: ["CSI Division / Section", "Scope description", "Reference standards"],
+  measurement: {
+    title: "How Lumber Quantities and Board Feet Are Measured",
+    intro:
+      "Different wood products are purchased and reviewed in different units. Our spreadsheets label every line clearly and show the math behind conversions.",
+    columns: ["Unit / concept", "How it is used in a lumber takeoff", "Technical rule & assumptions"],
     rows: [
-      ["06 10 00 - Rough Carpentry", "General structural framing, blocking, furring, grounds", "IRC / IBC Section 2304"],
-      ["06 11 00 - Wood Framing", "Stud walls, floor framing, roof rafters, ceiling framing", "AWC Wood Frame Construction Manual"],
-      ["06 12 00 - Structural Panels", "Plywood and OSB wall, floor, and roof sheathing", "APA Engineered Wood Association"],
-      ["06 16 00 - Sheathing", "Subflooring, wall underlayment, weather-resistive sheathing", "ASTM D1037 / APA PR-N610"],
-      ["06 17 00 - Shop-Fabricated Wood", "Pre-engineered wood trusses, glulams, timber members", "ANSI/TPI 1 National Design Standard for Trusses"],
-      ["06 18 00 - Glued-Laminated Timber", "Glulam structural beams, architectural timber columns", "AITC 117 / ANSI A190.1"],
+      [
+        "Piece counts (EA) & stock lengths",
+        "Studs, joists, rafters, LVL plies, and sheathing sheets listed by nominal cross-section and length",
+        "Derived from actual wall heights, spans, spacing, corners, openings, and intersections, not a simplistic wall-length ratio alone",
+      ],
+      [
+        "Linear feet (LF)",
+        "Sill plates, top plates, rim boards, I-joists, blocking runs, and continuous fascia/ledger members",
+        "Measured along calibrated framing centerlines and converted into practical stock lengths where requested",
+      ],
+      [
+        "Board feet (BF)",
+        "Volume metric used to summarize dimensional framing packages and heavy timber members",
+        "Board Feet = (Nominal Thickness in. x Nominal Width in. x Length ft.) / 12 (uses nominal size, whereas dressed lumber is smaller)",
+      ],
+      [
+        "Panels / sheets & square feet (SF)",
+        "Subfloor, exterior wall sheathing, shear walls, and sloped roof decking",
+        "Measured net surface area (adjusted for roof pitch and large openings) divided by the specified panel size on the set",
+      ],
+      [
+        "Net quantity vs. waste allowance",
+        "Separates true plan geometry from cutting, lap, and layout overage",
+        "No single universal percentage fits every project; waste assumptions are shown in a separate column so you review and adjust them",
+      ],
     ],
+    exampleTitle: "Illustrative Board-Foot & Wall Stud Example (Sample Math Only)",
+    exampleBody:
+      "Board-foot example: A nominal 2 x 6 board measuring 10 feet long equals (2 x 6 x 10) / 12 = 10 board feet (using nominal dimensions, even though dressed S4S size is 1.5 x 5.5 in.). Simplified spacing illustration: A straight 40-foot wall at 16 inches on center has (40 x 12 / 16) + 1 = 31 baseline stud locations, before adding multi-stud corners, partition tees, king/jack studs, cripples at openings, plates, and a separately stated illustrative cutting allowance. Note: All member sizes, spans, grades, and connection selections follow the approved structural drawings; takeoff estimators do not perform structural span engineering.",
+    prompt: "Have architectural and framing plans ready? Get a free lumber takeoff quote before work starts.",
+    cta: "Request Lumber Takeoff Quote",
   },
-  software: {
-    title: "Lumber Estimating Software and Takeoff Tools We Use",
-    intro: "We utilize industry-standard digital takeoff platforms to deliver clean, transparent spreadsheets.",
+  vsFraming: {
+    title: "Lumber Takeoff vs. Broader Framing Estimating",
+    intro:
+      "Understanding the boundary between a lumber material takeoff and a full framing cost estimate ensures you order the exact deliverable your team needs.",
+    columns: ["Comparison area", "Lumber Takeoff Services (This Page)", "Framing Estimating Services"],
     rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff (OST)" },
-      { label: "Lumber pricing", value: "Regional dealer pricing feeds, RSMeans Wood & Plastics data" },
-      { label: "Engineering verification", value: "Span table checks via AWC Wood Frame Construction Manual" },
-      { label: "Delivery formats", value: "Itemized Excel workbook, marked-up PDF drawings, CSV lumber yard export" },
+      [
+        "Core focus",
+        "Quantifying wood framing materials, engineered lumber, panels, and scheduled connectors by size, length, BF, and EA",
+        "Complete bid cost estimation combining wood and/or light-gauge steel quantities with labor, equipment, and markups",
+      ],
+      [
+        "Pricing & labor",
+        "Focused on material quantities (optional ZIP-code material pricing available on request)",
+        "Includes regional crew installation labor hours, material pricing, and separate overhead & profit lines",
+      ],
+      [
+        "What neither includes",
+        "Not a final lumberyard inventory quote, structural engineering stamp, truss design, or physical framing service",
+        "Not physical carpentry installation, shop drawing engineering, or guaranteed supplier price locks",
+      ],
     ],
-    note: "All files are delivered in open Excel spreadsheets with live formulas so you can adjust waste factors or lumber yard unit prices anytime.",
-  },
-  start: {
-    title: "What We Need to Start Your Lumber Takeoff",
-    intro: "Send what drawings you have, and our team will confirm scope on your free quote.",
-    drawingsLabel: "Plans and drawings",
-    drawings: [
-      "Architectural floor plans, exterior elevations, and building sections (PDF or DWG)",
-      "Structural foundation, floor framing, and roof framing plans",
-      "Beam and header schedules, truss manufacturer layouts, and shear wall schedules",
-    ],
-    detailsLabel: "Project specifications",
-    details: [
-      "Project ZIP code and requested delivery deadline",
-      "Preferred stud spacing (16 in OC or 24 in OC) and sheathing thickness preferences",
-      "Specific lumber grades or supplier quote sheets if you want them incorporated",
+    links: [
+      { label: "Order full labor + material bids on Framing Estimating Services", href: "/framing-estimating-services/" },
+      { label: "Need multi-trade quantities? See Construction Takeoff Services", href: "/construction-takeoff-services/" },
     ],
   },
-  includes: {
-    title: "What Your Lumber Takeoff Package Includes",
-    intro: "A complete, contractor-ready lumber takeoff package formatted for bidding and material ordering.",
-    items: [
-      { title: "Itemized cut list", body: "piece counts, lengths, and grades organized by wall, floor, and roof" },
-      { title: "Board footage summary", body: "total board feet calculated per lumber size and grade for yard pricing" },
-      { title: "Sheathing breakdown", body: "square footage and sheet counts for walls, roof decking, and subfloors" },
-      { title: "Engineered lumber schedule", body: "LVL, glulams, and I-joists listed by depth, length, and ply count" },
-      { title: "Hardware and fastener counts", body: "joist hangers, hurricane ties, holdowns, and framing nail boxes" },
-      { title: "Waste allowance controls", body: "separate net vs. gross quantities with adjustable scrap margins" },
-      { title: "Color-coded marked-up plans", body: "auditable PDF drawings showing every measured wall, joist, and beam" },
-      { title: "Supplier RFQ format", body: "clean Excel workbook ready to forward directly to your lumber distributor" },
+  deliverablesAndProcess: {
+    deliverablesTitle: "What You Receive With a Lumber Takeoff",
+    deliverables: [
+      { title: "Itemized Excel quantity spreadsheet", body: "grouped by framing assembly (sills, walls, floors, roof, sheathing) and member size/length" },
+      { title: "Piece counts, LF & board-foot totals", body: "clear unit summaries to help you review quantities and request quotes from your lumber supplier" },
+      { title: "Engineered wood & panel schedules", body: "LVL, PSL, LSL, glulam, I-joist, and specified OSB/plywood sheet breakdowns" },
+      { title: "Scheduled connector counts", body: "hangers, ties, and hold-downs quantified where detailed on structural sheets" },
+      { title: "Separate waste allowance columns", body: "net measured quantities kept distinct from stated cutting/waste assumptions" },
+      { title: "Color-coded marked-up PDF plans", body: "visual overlays showing measured walls, joists, beams, and roof areas, plus written assumptions/exclusions" },
+    ],
+    processTitle: "Our Lumber Takeoff Process and Required Plans",
+    steps: [
+      "1. Submit drawings: Upload architectural floor plans, elevations/sections, structural floor/roof framing plans, beam/header schedules, truss layouts (if available), specs, addenda, and your bid deadline.",
+      "2. Free scope review & quote: We verify drawing completeness, flag any missing framing details, and send a free fixed quote before starting.",
+      "3. Digital assembly measurement: Estimators calibrate each sheet in Bluebeam Revu, PlanSwift, On-Screen Takeoff, or STACK and measure wood members by assembly.",
+      "4. Second-estimator check & delivery: Quantities, unit conversions, and written assumptions are audited by hand before Excel and marked-up PDF files are delivered.",
     ],
   },
-  why: {
-    title: "Why Framers, Builders, and Lumber Yards Choose Our Lumber Takeoff Services",
-    intro: "Fast turnaround, transparent piece counts, and reliable math on every framing package.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote Before Work Starts",
-      "Itemized Piece and Board Feet Counts",
-      "Independent Second-Estimator Audit",
-      "Color-Coded Marked-Up Drawings",
-      "Non-Disclosure Agreement on Request",
-      "Editable Excel Files with Live Formulas",
-      "Nationwide Remote Service Across All 50 States",
+  projectTypesAndCsi: {
+    projectsTitle: "Lumber Takeoffs for Residential and Commercial Wood-Framed Projects",
+    projectGroups: [
+      {
+        title: "Custom & Production Single-Family Homes",
+        body: "Multi-pitch roofs, vaulted ceilings, engineered beam packages, and option breakouts for home builders and residential framing subcontractors.",
+        linkLabel: "Residential Cost Estimating",
+        href: "/residential-estimating-services/",
+      },
+      {
+        title: "Duplexes, Townhomes & Multifamily Podiums",
+        body: "Floor-by-floor and building-by-building wood framing lists for fourplexes, townhome rows, and multi-story wood apartments.",
+        linkLabel: "Cost to Build a Quadplex Guide",
+        href: "/cost-to-build-a-quadplex/",
+      },
+      {
+        title: "Additions, Remodels & Structural Tie-Ins",
+        body: "Second-story additions, dormers, load-bearing wall headers, and porch/deck framing separated from existing structure.",
+        linkLabel: "Renovation Estimating Services",
+        href: "/renovation-estimating-services/",
+      },
+      {
+        title: "Light Commercial Wood-Framed Buildings",
+        body: "Wood-framed retail centers, hospitality buildings, clinics, and offices (with hybrid steel beams linked to Structural Steel when needed).",
+        linkLabel: "Commercial Estimating Services",
+        href: "/commercial-estimating-service/",
+      },
     ],
-    close:
-      "Whether you are ordering materials for a custom home or bidding a multi-family framing package, Construction Estimations gives you reliable, professional lumber takeoff services on demand.",
+    csiTitle: "CSI MasterFormat Division 06 Scope Organization",
+    csiIntro:
+      "When commercial or multi-family specifications require MasterFormat alignment, wood quantities are organized under the applicable Division 06 sections present in your project manual.",
+    csiRows: [
+      ["06 10 00: Rough Carpentry", "General framing blocking, nailers, furring, and miscellaneous rough wood supports"],
+      ["06 11 00: Wood Framing", "Dimensional stud walls, plates, headers, conventional floor joists, and roof rafters"],
+      ["06 12 00 & 06 16 00: Structural Panels & Sheathing", "Subflooring, exterior wall sheathing, shear panels, and roof deck panels"],
+      ["06 17 00 & 06 18 00: Shop-Fabricated & Glulam Wood", "Engineered I-joists, LVL/PSL/LSL members, pre-engineered wood trusses, and glulam beams"],
+    ],
   },
-  pricing: {
-    title: "Lumber Takeoff Pricing and Turnaround",
-    intro: "Transparent fixed pricing before any work starts. Most lumber takeoffs arrive within 24 to 48 hours.",
-    columns: ["Factor affecting quote", "Why it matters"],
-    items: [
-      { title: "Square footage and framing levels", body: "larger framing footprints and multi-story structures require more takeoff time" },
-      { title: "Roofline and ceiling complexity", body: "vaulted ceilings, dormers, and multiple roof pitches require detailed geometry checks" },
-      { title: "Plan completeness", body: "sets with clear framing layouts and beam schedules move through takeoff faster" },
-      { title: "Bid deadline", body: "share your required completion date when you upload" },
+  pricingAndCoverage: {
+    pricingTitle: "Lumber Takeoff Pricing and Turnaround",
+    pricingIntro:
+      "Every project begins with a free quote before work starts. Most single-family and light commercial lumber takeoffs are completed within 24 to 48 hours, while large multifamily complexes or incomplete framing sets are scheduled transparently upfront.",
+    factors: [
+      ["Framed square footage & story count", "Larger floor plates and multi-building developments require more assembly measurement"],
+      ["Roof & structural complexity", "Cut-up hip/valley stick roofs, stepped foundations, and heavy LVL/glulam schedules take longer than simple trusses"],
+      ["Drawing completeness & revisions", "Dedicated structural framing plans move faster than architectural-only sets requiring framing assumptions"],
+      ["Material-only vs. priced scope", "Quantity-only lumber lists cost less than adding regional ZIP-code material pricing"],
     ],
-  },
-  coverage: {
-    title: "Lumber Takeoff Services Near Me: Serving Contractors Nationwide",
-    body: "Searching for lumber takeoff services near me? We deliver remote lumber takeoffs and wood framing estimates to contractors, builders, and material suppliers in every US state.",
-    note: "All takeoffs are calibrated to local building codes, IRC/IBC requirements, and regional wood species availability.",
-    areasLabel: "Popular contractor searches",
-    areas: [
-      "lumber takeoff services California",
-      "lumber takeoff services Texas",
-      "lumber takeoff services Florida",
-      "lumber takeoff services Georgia",
-      "lumber takeoff services North Carolina",
-      "lumber takeoff services Ohio",
-      "lumber takeoff services Pennsylvania",
-      "lumber takeoff services Minnesota",
-    ],
+    pricingLinkLabel: "View our Estimating Pricing & Plans",
+    pricingHref: "/pricing/",
+    coverageTitle: "Nationwide Remote Lumber Takeoff Services",
+    coverageBody:
+      "Construction Estimations provides remote digital lumber takeoffs across all 50 U.S. states for framing contractors, home builders, general contractors, developers, and lumberyards reviewing customer plans. When optional material pricing is requested, ZIP-code cost references reflect regional markets without requiring a local office.",
   },
   faq: {
-    title: "Lumber Takeoff Services FAQs",
+    title: "Frequently Asked Questions About Lumber Takeoff Services",
     items: [
       {
         question: "What is included in a lumber takeoff service?",
         answer:
-          "A complete lumber takeoff includes piece counts, lengths, and board footage for studs, plates, headers, floor joists, rafters, trusses, sheathing panels, and engineered wood beams, plus connector hardware and color-coded plan markups.",
+          "A lumber takeoff service quantifies specified wood framing materials from your drawings, including wall studs, plates, headers, floor joists, rafters, scheduled trusses, engineered wood (LVL, PSL, LSL, glulams, I-joists), sheathing panels, and detailed connectors, organized by assembly, size, and length in Excel and PDF alongside color-coded marked-up plans and written assumptions.",
+      },
+      {
+        question: "What is the difference between a lumber takeoff and a framing estimate?",
+        answer:
+          "A lumber takeoff focuses on material quantities (piece counts, linear footage, board feet, and panel sheets) for reviewing wood scope and requesting supplier quotes. A full framing estimate adds crew installation labor hours, equipment, material pricing, and overhead and profit, which we offer on our dedicated Framing Estimating Services page.",
       },
       {
         question: "How do you calculate board feet for dimensional lumber?",
         answer:
-          "Board feet is calculated using the formula: Nominal Thickness (inches) × Nominal Width (inches) × Length (feet) ÷ 12. For example, a 2x6 board that is 16 feet long equals 16 board feet (2 × 6 × 16 ÷ 12 = 16 BF).",
+          "Board feet are calculated with the standard nominal formula: (Nominal Thickness in inches x Nominal Width in inches x Length in feet) / 12. For example, one 2 x 6 x 10-foot board equals (2 x 6 x 10) / 12 = 10 board feet, using nominal dimensions rather than dressed S4S dimensions.",
       },
       {
-        question: "How much does a lumber takeoff service cost?",
+        question: "How are cutting and waste allowances handled in your lumber takeoffs?",
         answer:
-          "Cost depends on the square footage, roof complexity, and number of framing assemblies. Construction Estimations provides a free quote before work starts, so you review the price first.",
+          "We keep net measured plan quantities separate from waste or cutting allowances rather than hiding a flat percentage inside piece counts. Because waste varies by roof geometry, stock lengths, and panel layout, assumptions are shown transparently so your team can review and adjust them before ordering.",
       },
       {
-        question: "How quickly can I receive my lumber takeoff?",
+        question: "Do your lumber takeoffs include LVL, glulams, I-joists, and roof trusses?",
         answer:
-          "Most residential and commercial lumber takeoffs are completed in 24 to 48 hours. Larger multi-family packages or complex custom residences may take 3 to 4 days.",
+          "Yes, specified LVL, PSL, LSL, glulam beams, engineered I-joists, and rim boards are listed by their exact plan designation, ply count, and length, and roof trusses are counted from roof framing plans or supplied vendor truss layouts. We quantify scheduled members only; we do not engineer beam spans or design trusses.",
       },
       {
-        question: "Can I send the lumber takeoff directly to my lumber yard for pricing?",
+        question: "Are wall, floor, and roof sheathing panels and framing hardware included?",
         answer:
-          "Yes. Our lumber takeoffs are organized into standard supplier bill-of-material (BOM) formats that building material dealers and lumber yards can price directly.",
+          "Yes, OSB and plywood panels for subfloors, walls, and roofs are calculated from measured surface areas using the panel dimensions specified on your drawings, and hangers, hurricane ties, hold-downs, and anchors are counted where detailed on the structural plans and schedules.",
       },
       {
-        question: "How do you handle waste factors in lumber takeoffs?",
+        question: "Can I use your lumber takeoff to request pricing from my local lumberyard?",
         answer:
-          "We show true measured quantities and waste allowances in separate columns. Typical waste factors range from 8% to 15% on dimensional lumber and 5% to 10% on sheathing, which you can adjust in Excel.",
+          "Yes, contractors and builders regularly share our assembly-grouped Excel material list when requesting quotes from their preferred lumber suppliers. Final stock length availability, mill pricing, and purchase orders remain directly between you and your supplier.",
       },
       {
-        question: "Do you calculate roof truss packages?",
+        question: "What drawings do I need to upload, and what if framing plans are incomplete?",
         answer:
-          "We count truss quantities, spans, and profiles from your roof plans and manufacturer truss layouts. If a truss layout is pending, we provide truss package counts and square footage allowances.",
+          "Upload your architectural floor plans, elevations, sections, and structural foundation, floor, and roof framing plans (PDF or DWG), plus beam schedules, specs, and addenda. If a residential set lacks full structural framing sheets, we confirm what can be quantified in your quote and document every spacing or assembly assumption in writing.",
       },
       {
-        question: "What file formats do you deliver?",
+        question: "How much does a lumber takeoff cost and how fast is delivery?",
         answer:
-          "You receive an itemized Microsoft Excel workbook with live formulas, a print-ready PDF summary, and color-coded PDF plan markups showing every counted assembly.",
+          "Cost depends on framed square footage, roof and structural complexity, drawing completeness, and your deadline. Every upload receives a free fixed quote before work begins, and most residential and light commercial lumber takeoffs are delivered within 24 to 48 hours.",
       },
     ],
   },
   finalCta: {
-    title: "Get an Accurate Lumber Takeoff Before Your Next Framing Bid",
-    body: "Upload your plans to Construction Estimations for professional lumber takeoff services with a free quote before work starts.",
+    title: "Upload Your Plans for a Free Lumber Takeoff Quote",
+    body: "Send your architectural and structural framing drawings along with your bid deadline. Receive a free fixed quote upfront and an itemized wood framing takeoff in 24 to 48 hours.",
     primaryCta: "Upload Framing Plans",
     secondaryCta: "Request My Free Quote",
-    note: "NDA on request. Approve only if the quote fits.",
+    note: "NDA available on request. Approve only if the quote fits.",
   },
 } as const;

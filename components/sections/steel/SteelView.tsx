@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { steel } from "@/content/steel";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
@@ -38,7 +37,7 @@ function DataTable({
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={row.join("|")} className="border-b border-line last:border-b-0">
+              <tr key={row[0]} className="border-b border-line last:border-b-0">
                 <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
                   {row[0]}
                 </th>
@@ -83,7 +82,7 @@ export function SteelView() {
                 {steel.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{steel.hero.note}</p>
+            <p className="mt-3 max-w-[54ch] text-sm text-ink-soft">{steel.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {steel.hero.stats.map((stat) => (
                 <div
@@ -100,7 +99,7 @@ export function SteelView() {
             <FramedImage
               section="steel"
               slotId="hero-main"
-              brief="Structural steel beams and columns erected on a commercial building frame"
+              brief="Structural steel wide-flange frame erection with bolted beam-to-column connections"
               ratio="4 / 3"
               priority
               sizes="(min-width: 1024px) 480px, 100vw"
@@ -112,278 +111,231 @@ export function SteelView() {
       <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{steel.cover.title}</h2>
-            <p className={body}>{steel.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{steel.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {steel.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
+            <h2 className={heading}>{steel.overview.title}</h2>
+            <p className={body}>{steel.overview.paragraphs[0]}</p>
+            <p className={body}>{steel.overview.paragraphs[1]}</p>
+            <div className="mt-5 flex flex-wrap gap-6 text-sm">
+              {steel.overview.links.map((l) => (
+                <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
+                  {l.label} →
+                </Link>
               ))}
-            </ul>
-            <p className={body}>{steel.cover.paragraphs[1]}</p>
+            </div>
           </div>
           <FramedImage
             section="steel"
             slotId="cover-plans"
-            brief="Structural framing plans with beam and column marks for a steel takeoff"
+            brief="Structural framing plan sheets with piece marks and steel schedules for takeoff"
             ratio="4 / 3"
             sizes="(min-width: 1024px) 520px, 100vw"
           />
         </div>
+        <DataTable caption={steel.overview.title} columns={steel.overview.columns} rows={steel.overview.rows} />
       </Section>
 
       <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
-          <div>
-            <h2 className={heading}>{steel.method.title}</h2>
-            <p className={body}>{steel.method.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{steel.method.note}</p>
-            <DataTable caption={steel.method.title} columns={steel.method.columns} rows={steel.method.rows} />
-          </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{steel.method.example}</p>
-          </aside>
-        </div>
-      </Section>
-
-      <section className="bg-surface px-4 py-2 min-[480px]:px-6">
-        <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {steel.method.prompt}
-          </p>
-          <Button href="#upload" variant="onYellow">
-            {steel.method.cta}
-          </Button>
-        </div>
-      </section>
-
-      <Section tint>
-        <h2 className={heading}>{steel.services.title}</h2>
-        <p className={body}>{steel.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{steel.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {steel.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
+        <h2 className={heading}>{steel.members.title}</h2>
+        <p className={body}>{steel.members.intro}</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {steel.members.subsections.map((sub) => (
+            <article key={sub.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{sub.heading}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{sub.body}</p>
             </article>
           ))}
         </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{steel.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {steel.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{steel.connections.title}</h2>
+        <p className={body}>{steel.connections.intro}</p>
+        <div className="mt-8 grid gap-6 lg:grid-cols-3">
+          {steel.connections.cards.map((card) => (
+            <article key={card.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{card.title}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{card.body}</p>
             </article>
           ))}
         </div>
       </Section>
 
       <Section>
-        <h2 className={heading}>{steel.steps.title}</h2>
-        <p className={body}>{steel.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {steel.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{steel.steps.prompt}</p>
-          <Button href="#upload">{steel.steps.cta}</Button>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{steel.comparison.title}</h2>
-        <p className={body}>{steel.comparison.intro}</p>
-        <DataTable
-          caption={steel.comparison.title}
-          columns={steel.comparison.columns}
-          rows={steel.comparison.rows}
-        />
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{steel.scope.title}</h2>
-        <p className={body}>{steel.scope.intro}</p>
-        <DataTable caption={steel.scope.title} columns={steel.scope.columns} rows={steel.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{steel.scope.key}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{steel.pricingMethod.title}</h2>
-        <p className={body}>{steel.pricingMethod.intro}</p>
-        <DataTable
-          caption={steel.pricingMethod.title}
-          columns={steel.pricingMethod.columns}
-          rows={steel.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
-          <div>
-            <h2 className={heading}>{steel.types.title}</h2>
-            <p className={body}>{steel.types.intro}</p>
-          </div>
-          <FramedImage
-            section="steel"
-            slotId="types-main"
-            brief="Steel deck, beams, and bracing on a multi-story structural frame"
-            ratio="16 / 10"
-            sizes="(min-width: 1024px) 460px, 100vw"
-          />
-        </div>
-        <dl className="mt-10 border-t border-line">
-          {steel.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{steel.csi.title}</h2>
-        <p className={body}>{steel.csi.intro}</p>
-        <DataTable caption={steel.csi.title} columns={steel.csi.columns} rows={steel.csi.rows} />
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{steel.software.title}</h2>
-        <p className={body}>{steel.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {steel.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{steel.software.note}</p>
-      </Section>
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-2">
-          <div>
-            <h2 className={heading}>{steel.start.title}</h2>
-            <p className={body}>{steel.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{steel.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {steel.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{steel.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {steel.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className={heading}>{steel.includes.title}</h2>
-            <p className={body}>{steel.includes.intro}</p>
-            <dl className="mt-6 border-t border-line">
-              {steel.includes.items.map((item) => (
-                <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
+        <h2 className={heading}>{steel.joistsAndDeck.title}</h2>
+        <p className={body}>{steel.joistsAndDeck.intro}</p>
+        <div className="mt-8 grid gap-6 lg:grid-cols-2">
+          <article className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h3 className="font-heading text-xl font-semibold text-ink">{steel.joistsAndDeck.joistHeading}</h3>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{steel.joistsAndDeck.joistBody}</p>
+          </article>
+          <article className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h3 className="font-heading text-xl font-semibold text-ink">{steel.joistsAndDeck.deckHeading}</h3>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{steel.joistsAndDeck.deckBody}</p>
+            <p className="mt-4 text-sm">
+              <Link href={steel.joistsAndDeck.concreteHref} className="font-semibold text-brand-strong hover:underline">
+                {steel.joistsAndDeck.concreteLinkLabel} →
+              </Link>
+            </p>
+          </article>
         </div>
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{steel.why.title}</h2>
-        <p className={body}>{steel.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {steel.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
+        <h2 className={heading}>{steel.miscMetals.title}</h2>
+        <p className={body}>{steel.miscMetals.intro}</p>
+        <ul className="mt-8 grid gap-4 md:grid-cols-2">
+          {steel.miscMetals.items.map((item) => (
+            <li key={item} className="rounded-xl border border-line bg-surface px-5 py-4 text-sm font-medium text-ink shadow-[var(--shadow)]">
               {item}
             </li>
           ))}
         </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{steel.why.close}</p>
       </Section>
 
+      <section className="bg-surface px-4 py-2 min-[480px]:px-6">
+        <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
+          <p className="max-w-[38ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
+            {steel.miscMetals.prompt}
+          </p>
+          <Button href="#upload" variant="onYellow">
+            {steel.miscMetals.cta}
+          </Button>
+        </div>
+      </section>
+
       <Section>
-        <h2 className={heading}>{steel.pricing.title}</h2>
-        <p className={body}>{steel.pricing.intro}</p>
-        <DataTable
-          caption={steel.pricing.title}
-          columns={steel.pricing.columns}
-          rows={steel.pricing.items.map((item) => [item.title, item.body])}
-        />
+        <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
+          <div>
+            <h2 className={heading}>{steel.tonnageMath.title}</h2>
+            <p className={body}>{steel.tonnageMath.intro}</p>
+            <p className="mt-4 rounded-lg border border-line bg-surface-tint px-4 py-3 font-mono text-sm font-semibold text-ink">
+              {steel.tonnageMath.formula}
+            </p>
+            <DataTable
+              caption={steel.tonnageMath.title}
+              columns={steel.tonnageMath.columns}
+              rows={steel.tonnageMath.rows}
+            />
+          </div>
+          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
+            <h3 className="font-heading text-lg font-semibold text-brand-strong">{steel.tonnageMath.exampleTitle}</h3>
+            <p className="mt-3 text-sm leading-6 text-ink">{steel.tonnageMath.exampleBody}</p>
+          </aside>
+        </div>
       </Section>
 
       <Section tint>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
+        <h2 className={heading}>{steel.takeoffVsEstimate.title}</h2>
+        <p className={body}>{steel.takeoffVsEstimate.intro}</p>
+        <DataTable
+          caption={steel.takeoffVsEstimate.title}
+          columns={steel.takeoffVsEstimate.columns}
+          rows={steel.takeoffVsEstimate.rows}
+        />
+        <p className="mt-5 text-sm">
+          <Link href={steel.takeoffVsEstimate.takeoffHref} className="font-semibold text-brand-strong hover:underline">
+            {steel.takeoffVsEstimate.takeoffLinkLabel} →
+          </Link>
+        </p>
+      </Section>
+
+      <Section>
+        <h2 className={heading}>{steel.workflowAndProjects.workflowTitle}</h2>
+        <ol className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {steel.workflowAndProjects.steps.map((s) => (
+            <li key={s.step} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {s.step}</p>
+              <h3 className="mt-2 font-heading text-lg font-semibold text-ink">{s.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{s.body}</p>
+            </li>
+          ))}
+        </ol>
+
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{steel.coverage.title}</h2>
-            <p className={body}>{steel.coverage.body}</p>
-            <p className={body}>{steel.coverage.note}</p>
+            <h2 className={heading}>{steel.workflowAndProjects.projectsTitle}</h2>
+            <div className="mt-6 border-t border-line">
+              {steel.workflowAndProjects.projectGroups.map((g) => (
+                <div key={g.title} className="border-b border-line py-4">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{g.title}</h3>
+                  <p className="mt-1 text-sm leading-6 text-ink-soft">{g.body}</p>
+                  <Link href={g.href} className="mt-2 inline-block text-sm font-semibold text-brand-strong hover:underline">
+                    {g.linkLabel} →
+                  </Link>
+                </div>
+              ))}
+            </div>
           </div>
-          <UsMap />
+          <FramedImage
+            section="steel"
+            slotId="types-main"
+            brief="Multi-story commercial structural steel frame and metal floor decking"
+            ratio="16 / 10"
+            sizes="(min-width: 1024px) 460px, 100vw"
+          />
         </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{steel.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {steel.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{steel.csiAndDocs.csiTitle}</h2>
+        <p className={body}>{steel.csiAndDocs.csiIntro}</p>
+        <DataTable
+          caption={steel.csiAndDocs.csiTitle}
+          columns={["CSI MasterFormat section", "Included steel components", "Technical references on drawings"]}
+          rows={steel.csiAndDocs.csiRows}
+        />
+        <div className="mt-12 grid gap-10 lg:grid-cols-2">
+          <div>
+            <h3 className="font-heading text-2xl font-semibold text-ink">{steel.csiAndDocs.inputsTitle}</h3>
+            <ul className="mt-4 border-t border-line">
+              {steel.csiAndDocs.inputs.map((item, idx) => (
+                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3 text-sm text-ink">
+                  <span className="tabular font-semibold text-brand-strong">{String(idx + 1).padStart(2, "0")}</span>
+                  <span>{item}</span>
                 </li>
-              );
-            })}
-          </ul>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-heading text-2xl font-semibold text-ink">{steel.csiAndDocs.deliverablesTitle}</h3>
+            <ul className="mt-4 border-t border-line">
+              {steel.csiAndDocs.deliverables.map((item, idx) => (
+                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3 text-sm text-ink">
+                  <span className="tabular font-semibold text-brand-strong">{String(idx + 1).padStart(2, "0")}</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </Section>
 
       <Section>
+        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+          <div>
+            <h2 className={heading}>{steel.pricingAndCoverage.pricingTitle}</h2>
+            <p className={body}>{steel.pricingAndCoverage.pricingIntro}</p>
+            <DataTable
+              caption={steel.pricingAndCoverage.pricingTitle}
+              columns={["Quote factor", "How it affects scope & schedule"]}
+              rows={steel.pricingAndCoverage.factors}
+            />
+            <p className="mt-5 text-sm">
+              <Link href={steel.pricingAndCoverage.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {steel.pricingAndCoverage.pricingLinkLabel} →
+              </Link>
+            </p>
+          </div>
+          <div className="rounded-xl border border-line bg-surface-tint p-6">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{steel.pricingAndCoverage.coverageTitle}</h2>
+            <p className="mt-4 text-sm leading-6 text-ink-soft">{steel.pricingAndCoverage.coverageBody}</p>
+            <div className="mt-6">
+              <UsMap />
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      <Section tint>
         <h2 className={heading}>{steel.faq.title}</h2>
         <div className="mt-8">
           <SteelFaq />
@@ -392,7 +344,7 @@ export function SteelView() {
 
       <RelatedLinks cluster="commercial" excludePath="/structural-steel-estimating-services/" />
 
-      <Section tint>
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{steel.finalCta.title}</h2>

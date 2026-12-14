@@ -1,0 +1,17 @@
+PRIMARY KEYWORD:
+structural steel estimating services
+
+SUPPORTING & SEMANTIC KEYWORDS INTEGRATED:
+structural steel takeoff services
+steel estimating services
+structural steel cost estimator
+metal decking and bar joist takeoff
+miscellaneous metals takeoff (CSI 05 50 00)
+structural steel tonnage calculation
+CSI Division 05 steel estimating
+steel fabrication and erection estimate support
+
+EXCLUDED / OUT-OF-SCOPE QUERIES:
+structural steel estimator jobs (employment intent)
+tekla shop drawing detailing service (clarified boundary: estimating/takeoff only, no shop detailing, fabrication, or erection)
+rebar takeoff / bar bending schedule (routed to /rebar-estimating-services/ under Division 03)

@@ -2,341 +2,278 @@ export const steel = {
   seo: {
     title: "Structural Steel Estimating Services | Steel Takeoffs",
     description:
-      "Structural steel estimating services for beams, columns, and connections. Upload plans, get a free quote, and an itemized steel estimate in 24 to 48 hours.",
+      "Structural steel estimating services and takeoffs for beams, columns, connections, joists, and metal decking. Upload plans, get a free quote in 24 to 48 hrs.",
     path: "/structural-steel-estimating-services/",
   },
   hero: {
-    title: "Structural Steel Estimating Services for Beams, Columns, and Connections",
-    body: "Beams, columns, braces, deck, and connections are counted from your structural plans, then priced by piece and weight. Steel fabricators and erectors upload drawings, get a free quote first, and receive an itemized structural steel estimate in 24 to 48 hours.",
+    title: "Structural Steel Estimating Services for Contractors and Fabricators",
+    body: "Wide-flange beams, columns, HSS members, bracing, connections, open-web joists, metal decking, and miscellaneous metals are measured from your structural drawings into piece marks, linear lengths, pounds, and U.S. short tons. Steel fabricators, erectors, subcontractors, and general contractors can request a quantity-only steel takeoff or a priced estimate, review a free quote first, and receive Excel and PDF deliverables in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "EA + LF + TON", label: "pieces, lengths, and weight in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "EA + LF + TON", label: "pieces, lengths, and short tons" },
+      { value: "50 states", label: "remote ZIP-code pricing" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Steel Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate structural steel. We do not fabricate, detail, or erect it.",
+    note: "Free quote first. NDA on request. Construction Estimations provides estimating and quantity takeoffs from supplied plans; we do not physically fabricate, erect, weld, engineer connections, or produce fabrication shop drawings.",
   },
-  cover: {
-    title: "What Structural Steel Estimating Services Include: Members, Connections, and Deck",
+  overview: {
+    title: "What Our Structural Steel Estimating Services Cover",
     paragraphs: [
-      "Structural steel estimating services count beams, columns, braces, and connections from the structural plans, then convert lengths to weight. A steel estimator completes the takeoff by piece mark and delivers an itemized estimate you can bid from.",
-      "Need structural steel takeoff services for one bid, or steel take-off and estimating services all year? Columns, beams, joists, and deck are covered from first budget to final bid, so you can price more steel work without adding payroll.",
+      "Bidding a CSI Division 05 package requires separating primary structural framing tonnage from high-labor connections, open-web joist buyouts, metal deck square footage, and secondary miscellaneous fabrications. Our structural steel estimating services organize every member by piece mark, floor level, or grid zone so fabricators, erectors, and general contractors can review quantities clearly.",
+      "We preserve strict scope boundaries across related trades: concrete reinforcing bars belong on our Rebar Estimating page, and cold-formed light-gauge metal stud framing belongs on our Framing Estimating page. Here, every calculation focuses on structural steel framing, joists, decking, and specified metal fabrications.",
     ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "Wide-flange beams and columns",
-      "HSS and pipe members",
-      "Bracing and trusses",
-      "Base plates and caps",
-      "Bolts and welds shown",
-      "Metal deck",
-      "Stairs and miscellaneous steel",
-      "Embeds shown on the structural set",
-    ],
-  },
-  method: {
-    title: "How Steel Take-Off and Estimating Services Turn Length Into Tons",
-    intro: "Steel take-off and estimating services start with the piece on the framing plan, then convert length and shape to weight.",
-    note: "Weight is length times the weight per foot for that shape. Connections are counted each. We use the sizes on the drawings. We do not design the steel frame or produce shop drawings.",
-    columns: ["Quantity", "How it is built", "How we show it"],
+    columns: ["Steel scope category", "Components measured from drawings", "Standard units"],
     rows: [
-      ["Members", "Counted by piece mark and size", "Each, with length"],
-      ["Weight", "Length times pounds per foot", "Pounds or tons"],
-      ["Connections", "Bolts, plates, and welds from the details", "Each, listed apart from members"],
-      ["Deck", "Area from the deck plan", "Square feet"],
+      ["Primary structural framing", "Wide-flange beams, girders, columns, HSS, structural pipe, channels, angles", "EA, LF, LB, TON"],
+      ["Bracing & trusses", "Diagonal X/K/V/chevron bracing, roof trusses, chords, web members, gussets", "EA, LF, LB, TON"],
+      ["Connections & anchorage", "Base/cap/end/splice/shear plates, stiffeners, high-strength bolts, anchor rods, welds", "EA, LB (per details)"],
+      ["Steel joists", "Open-web K, LH, and DLH series joists, joist girders, bridging, seat accessories", "EA (by designation)"],
+      ["Metal decking", "Roof deck, composite floor deck, form deck, closures, pour stops, shear studs", "SF, LF, EA"],
+      ["Miscellaneous metals", "Metal stairs, handrails, guardrails, ladders, grating, bollards, lintels, embeds", "EA, LF, SF, LB"],
     ],
-    example:
-      "Illustrative example: a W12x58 beam 30 feet long weighs 58 pounds per foot, so 30 times 58 is 1,740 pounds, or 0.87 tons, before connections. A base plate and four anchor bolts for that column line are counted each and are not inside that tonnage.",
-    prompt: "Steel bid due this week? Get your free structural steel quote and see your price first.",
-    cta: "Get Steel Quote",
+    links: [
+      { label: "Need concrete reinforcing bars? See Rebar Estimating", href: "/rebar-estimating-services/" },
+      { label: "Need light-gauge stud framing? See Framing Estimating", href: "/framing-estimating-services/" },
+    ],
   },
-  services: {
-    title: "Structural Steel Takeoff Services and Structural Steel Estimating Services We Offer",
-    intro: "Pick structural steel takeoff services for quantities, or a full price for material, fabrication, and erection labor.",
-    takeoffLabel: "Structural Steel Takeoff Services",
-    takeoff: [
+  members: {
+    title: "Structural Steel Member Takeoffs: Beams, Columns, and Bracing",
+    intro:
+      "Primary framing quantities are pulled from structural framing plans, column schedules, and building elevations without applying a flat average weight across differing shapes.",
+    subsections: [
       {
-        title: "Beam and Column Takeoffs",
-        body: "Wide-flange and HSS members counted by size and length from the framing plans. Piece marks are listed as the drawings show them.",
+        heading: "1. Beams and Girders",
+        body: "Wide-flange W-shapes, I-beams, structural channels, plate girders, transfer girders, spandrel/edge beams, cantilevers, and secondary floor or roof members are logged by shape designation, individual length, piece count, published lb/ft unit weight, and framing zone.",
       },
       {
-        title: "Brace and Truss Takeoffs",
-        body: "Bracing, truss members, and special shapes counted from the structural elevations. Each mark stays on its own line.",
+        heading: "2. Structural Columns",
+        body: "Wide-flange columns, hollow structural sections (HSS), pipe columns, and built-up box columns are measured across floor-to-floor elevations and column schedules, capturing splice locations, base plates, cap plates, and specified web stiffeners.",
       },
       {
-        title: "Connection Takeoffs",
-        body: "Bolts, plates, and welds counted from typical details and schedules. Connections are not buried inside member tonnage.",
+        heading: "3. HSS and Structural Pipe Members",
+        body: "Square, rectangular, and round HSS sections along with structural steel pipe are cataloged by outside dimensions, specified wall thickness, steel grade, and exact published linear weight.",
       },
       {
-        title: "Metal Deck Takeoffs",
-        body: "Deck area measured from the deck plan, with gauge and type taken from the spec. Openings are noted when the drawings show them.",
+        heading: "4. Bracing Systems and Trusses",
+        body: "Vertical and horizontal lateral bracing (X-bracing, K-bracing, V-bracing, chevron frames) and long-span roof or transfer trusses are broken down into top/bottom chords, web members, and heavy gusset assemblies rather than lumped into floor beam totals.",
       },
       {
-        title: "Miscellaneous Steel Takeoffs",
-        body: "Stairs, rails, embeds, and lintels counted when they are on the structural set. Architectural metals stay out unless the quote adds them.",
-      },
-    ],
-    estimatingLabel: "Structural Steel Estimating and Pricing",
-    estimating: [
-      {
-        title: "Structural Steel Estimating Services",
-        body: "Material and labor priced from the takeoff, with scope, assumptions, and exclusions written out. Use the estimate to bid fabrication, erection, or both.",
-      },
-      {
-        title: "Fabrication and Erection Splits",
-        body: "Shop hours and field hours are priced apart, with your rates or stated assumptions. Material-only options are shown on separate lines.",
-      },
-      {
-        title: "Mill and Buyout Pricing",
-        body: "Member weight is priced from mill or supplier quotes when you send them. Freight is listed only when you ask for it.",
-      },
-      {
-        title: "Joist and Deck Packages",
-        body: "Joists and deck are listed apart from wide-flange framing when the drawings split them. Each package stays clear for buyout.",
-      },
-      {
-        title: "Steel Revision Pricing",
-        body: "Fast updates when a member size or connection detail changes. You get a clear list of what changed before the bid goes out.",
+        heading: "5. Plates, Angles, and Channels",
+        body: "Bearing plates, shear tabs, stiffeners, loose steel angles, structural C/MC channels, and built-up plate assemblies are calculated by plate dimensions and thickness so plate weight stays distinct from rolled member weight.",
       },
     ],
   },
-  steps: {
-    title: "How Structural Steel Estimating Services Move From Plans to a Bid",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
+  connections: {
+    title: "Steel Connections, Bolts, Welds, and Anchorages",
+    intro:
+      "Connection material and shop/field labor often drive steel bid variance more than raw beam tonnage. We quantify connections strictly from the structural details and general notes supplied.",
+    cards: [
+      {
+        title: "Bolted & Welded Connections",
+        body: "Shear tabs, moment connections, beam-to-column and beam-to-beam framing clips, high-strength structural bolts (counted by grade, diameter, and detail), and specified shop or field welds where detailed on the structural sheets.",
+      },
+      {
+        title: "Base Plates, Anchor Rods & Embeds",
+        body: "Column base plates, leveling nuts, plate washers, anchor bolts/rods, splice plates, end plates, and concrete-embedded bearing plates itemized separately from column shaft tonnage.",
+      },
+      {
+        title: "How Missing Connection Details Are Handled",
+        body: "When structural bid sets show schematic framing without full connection schedules, we never invent connection designs or silently guess hardware. Typical connection notes are applied where stated, and unspecified connections are documented clearly in the assumptions log (or carried as an agreed percentage allowance only when requested).",
+      },
+    ],
+  },
+  joistsAndDeck: {
+    title: "Steel Joist and Metal Deck Takeoff Services",
+    intro:
+      "Open-web joists and cold-formed steel decking are normally bought out from specialized manufacturers, so we keep both in dedicated tabs apart from rolled structural framing.",
+    joistHeading: "Open-Web Steel Joists & Joist Girders",
+    joistBody:
+      "K-series, LH-series, and DLH-series open-web joists plus joist girders are counted by scheduled designation, span length, bearing seat details, and horizontal/diagonal bridging lines directly from roof and floor framing plans. We follow scheduled designations without assuming unscheduled manufacturer weights.",
+    deckHeading: "Roof, Composite Floor, and Form Decking",
+    deckBody:
+      "Metal roof deck, composite floor deck, cellular deck, and form deck are measured in net coverage square feet categorized by profile depth, gauge, and finish, with side/end lap notes, pour stops, cell closures, edge angles, framed openings, and headed shear studs itemized when shown. Concrete topping and slab mesh remain separate unless concrete estimating is added to your scope.",
+    concreteLinkLabel: "Need concrete slab topping priced? See Concrete Estimating",
+    concreteHref: "/concrete-estimating-services/",
+  },
+  miscMetals: {
+    title: "Miscellaneous Metals Estimating",
+    intro:
+      "Secondary and architectural metal fabrications frequently span both structural details and architectural sheets. Inclusion follows the drawings provided and your confirmed quote scope.",
     items: [
-      {
-        title: "Upload and get your quote",
-        body: "Upload structural plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "A steel estimator counts members, connections, and deck from the structural set. Quantities are priced with ZIP-code-based material and labor rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks piece counts, lengths, and tonnage. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
+      "Steel pan and grating stairs, stringers, treads, and landings",
+      "Pipe handrails, guardrails, wall rails, and safety cages/ladders",
+      "Equipment support dunnage, rooftop mechanical frames, and catwalks/platforms",
+      "Floor grating, checker plate covers, bollards, and loading dock edge angles",
+      "Loose masonry lintels, brick shelf angles, canopy frames, and opening support steel",
     ],
-    prompt: "Ready to see your number? Upload your steel plans for a free quote.",
-    cta: "Get My Steel Estimate",
+    prompt: "Bidding primary framing, misc metals, or the full Division 05 package? Get a free quote first.",
+    cta: "Request Steel Quote",
   },
-  comparison: {
-    title: "Fabrication vs Erection: What Changes in Structural Steel Takeoff Services",
-    intro: "Structural steel takeoff services feed both the shop and the field, so fabrication and erection are priced as separate lists.",
-    columns: ["Factor", "Fabrication", "Erection"],
+  tonnageMath: {
+    title: "How Structural Steel Takeoff Converts Member Lengths Into Weight and Tonnage",
+    intro:
+      "Rolled structural shapes are converted from measured plan lengths into pounds and U.S. short tons (2,000 lb) using published AISC shape weights per linear foot.",
+    formula: "Member Weight (lb) = Member Length (ft) x Published Unit Weight (lb/ft)   |   Short Tons = Pounds / 2,000",
+    exampleTitle: "Illustrative Weight & Tonnage Example (Sample Calculation Only)",
+    exampleBody:
+      "Suppose a floor framing bay specifies one W12x58 wide-flange beam measuring 30 feet long. Multiplying 30 ft x 58 lb/ft equals 1,740 lb. Dividing 1,740 lb by 2,000 lb per U.S. short ton yields 0.87 short tons for that member. End shear plates, high-strength bolts, and column base plates are itemized on separate connection lines rather than hidden inside beam tonnage, and any mill/cutting overage allowance is listed transparently on its own row.",
+    columns: ["Component", "Takeoff data captured", "Typical units"],
     rows: [
-      ["Main drivers", "Tons, piece count, and connection complexity", "Tons, height, and piece count"],
-      ["What we count", "Members, plates, bolts, and shop welds", "Members, field bolts, and field welds"],
-      ["Labor", "Shop hours from complexity", "Field hours from access and sequencing"],
-      ["Best use", "Fabricator buyout and shop planning", "Erector bids and crane planning"],
-      ["What we do not do", "Produce shop drawings", "Erect or inspect the steel"],
+      ["Beams, girders & columns", "Piece mark, shape designation, grade, length, floor/grid zone", "EA, LF, LB, TON"],
+      ["HSS, pipe & bracing", "Section size, wall thickness, length, gusset count", "EA, LF, LB, TON"],
+      ["Plates & loose angles", "Thickness, width, length, piece count, calculated weight", "EA, LF, LB"],
+      ["Bolts & anchor rods", "Bolt specification, diameter, quantity per connection detail", "EA"],
+      ["Steel joists & bridging", "Scheduled series designation, span length, count, bridging LF", "EA, LF"],
+      ["Metal decking & studs", "Deck profile, gauge, net coverage area, pour stops, shear studs", "SF, LF, EA"],
+      ["Stairs, rails & misc metals", "Flights, stringer lengths, railing runs, embeds, bollards", "EA, LF, LB"],
     ],
   },
-  scope: {
-    title: "Structural Steel Takeoff Scope: What We Count and in Which Units",
-    intro: "Each item is counted in the unit it is bought and erected in, so material and labor line up.",
-    columns: ["Element", "What we measure", "Units"],
+  takeoffVsEstimate: {
+    title: "Structural Steel Quantity Takeoff vs. Fabrication and Erection Cost Estimating",
+    intro:
+      "Contractors can order a quantity-only steel takeoff for mill buyouts or request a priced structural steel cost estimate split between material, shop fabrication, and field erection.",
+    columns: ["Cost / scope layer", "What drives the estimate", "How we handle it"],
     rows: [
-      ["Beams and girders", "Size, length, and piece mark", "EA, LF, LB"],
-      ["Columns", "Size, length, and piece mark", "EA, LF, LB"],
-      ["Bracing", "Members and connections", "EA, LF, LB"],
-      ["HSS and pipe", "Size and length", "EA, LF, LB"],
-      ["Base plates and caps", "Plates from the details", "EA, LB"],
-      ["Bolts", "Shop and field bolts from schedules", "EA"],
-      ["Welds", "As shown on typical details", "EA, LF"],
-      ["Metal deck", "Area by type and gauge", "SF"],
-      ["Joists", "Count and designation when scheduled", "EA"],
-      ["Miscellaneous steel", "Stairs, rails, and embeds on the structural set", "EA, LF"],
+      [
+        "Quantity-only steel takeoff",
+        "Piece marks, lengths, pounds, short tons, connections, joists, deck SF, and markups",
+        "Delivered without dollar rates so fabricators can plug in live mill quotes and internal shop hours",
+      ],
+      [
+        "Material & buyout pricing",
+        "Shape grade, plate thickness, HSS wall thickness, primer/galvanizing specs, and freight",
+        "Priced using your supplied mill/distributor quotes or regional ZIP-code cost references",
+      ],
+      [
+        "Shop fabrication cost drivers",
+        "Cutting, coping, drilling, fit-up, shop welding, plate processing, and surface prep/primer",
+        "Estimated as shop labor hours based on piece count and connection complexity (we do not perform physical fabrication)",
+      ],
+      [
+        "Field erection cost drivers",
+        "Total piece count, tonnage, building height, crane/rigging allowances, field bolting/welding, site access",
+        "Estimated separately from shop hours so erectors and GCs see field labor and equipment clearly (we do not erect steel)",
+      ],
     ],
-    key: "Key: EA = each. LF = linear feet. LB = pounds. SF = square feet. TON = 2,000 pounds.",
+    takeoffLinkLabel: "Explore general Construction Takeoff Services",
+    takeoffHref: "/construction-takeoff-services/",
   },
-  pricingMethod: {
-    title: "What Goes Into Structural Steel Estimating: Our Pricing Checks",
-    intro: "A steel bid you can defend starts with piece marks and weight in the open, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Piece marks", body: "each member listed with size and length" },
-      { title: "Weight", body: "length times pounds per foot for the published shape" },
-      { title: "Connections", body: "bolts, plates, and welds counted from details" },
-      { title: "Deck and joists", body: "listed apart from wide-flange framing" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Current material costs", body: "follow mill or supplier pricing for your ZIP code" },
-      { title: "Your steel quotes", body: "used when you send them, so buyout matches the estimate" },
-      { title: "Shop and field labor", body: "split when the bid needs both" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Assumptions log", body: "missing sizes and exclusions written down" },
-      { title: "Second-estimator review", body: "piece counts, lengths, and tonnage checked before delivery" },
+  workflowAndProjects: {
+    workflowTitle: "How We Prepare a Structural Steel Estimate From Drawings",
+    steps: [
+      { step: "01", title: "Plan, Schedule & Spec Review", body: "We inspect S-series framing plans, elevations, schedules, connection details, architectural misc-metal sheets, and addenda, then issue a free fixed quote." },
+      { step: "02", title: "Piece-Mark Digital Takeoff", body: "Estimators measure beams, columns, HSS, bracing, joists, and deck on calibrated layers in Bluebeam Revu, PlanSwift, On-Screen Takeoff, and STACK." },
+      { step: "03", title: "Tonnage, Connections & Pricing", body: "Lengths convert to pounds and short tons; detailed connections and misc metals are itemized; agreed material, shop, and field rates are applied via RSMeans/CostWorks or your quotes." },
+      { step: "04", title: "Second-Estimator Audit & Delivery", body: "A second estimator verifies piece counts, unit weights, addenda revisions, and written assumptions before delivering Excel, PDF, and marked-up plans." },
     ],
-  },
-  types: {
-    title: "Structural Steel Project Types We Price From Framing Plans",
-    intro: "Every steel job has its own members and connections, so we price that sheet set.",
-    groups: [
-      { title: "Commercial buildings", body: "offices, retail, and mixed-use frames" },
-      { title: "Industrial plants", body: "process structures and heavy columns" },
-      { title: "Schools and public buildings", body: "braced frames and deck packages" },
-      { title: "Parking structures", body: "beams, columns, and deck" },
-      { title: "Canopies and mezzanines", body: "lighter frames and miscellaneous steel" },
-      { title: "Renovations", body: "new members tied to existing steel" },
+    projectsTitle: "Structural Steel Estimating for Commercial and Industrial Projects",
+    projectGroups: [
+      { title: "Commercial offices, retail & multi-story frames", body: "Composite floor beams, wide-flange columns, moment/braced frames, and composite metal deck packages.", href: "/commercial-estimating-service/", linkLabel: "Commercial Estimating" },
+      { title: "Warehouses, plants & industrial structures", body: "Long-span roof joists, joist girders, heavy crane-bay columns, equipment mezzanines, and access platforms.", href: "/industrial-estimating-services/", linkLabel: "Industrial Estimating" },
+      { title: "Schools, healthcare, canopies & parking decks", body: "Institutional structural frames, architectural canopy HSS framing, monumental stairs, and seismic/wind bracing.", href: "/quantity-surveyor-services/", linkLabel: "Quantity Surveyor Services" },
+      { title: "Structural renovations, tie-ins & additions", body: "New transfer beams, reinforcing columns, lintel openings, and tie-in plates added inside existing buildings.", href: "/renovation-estimating-services/", linkLabel: "Renovation Estimating" },
     ],
   },
-  csi: {
-    title: "Structural Steel CSI Divisions and Codes We Organize By",
-    intro: "Every steel scope is organized by MasterFormat section and tied to the codes your plans reference.",
-    columns: ["Framing", "Deck and misc", "Codes and standards"],
-    rows: [
-      ["Structural Steel Framing (05 12 00)", "Metal Deck (05 30 00)", "AISC specifications named in the set"],
-      ["Structural Steel for Buildings", "Metal Stairs (05 51 00)", "IBC structural notes"],
-      ["Metal Fabrications (05 50 00)", "Railings when on the structural set", "Project specifications"],
-      ["Joists when scheduled", "Embeds and anchors", "Steel shapes from the framing plans"],
+  csiAndDocs: {
+    csiTitle: "CSI MasterFormat Division 05 and Technical References",
+    csiIntro:
+      "Workbooks align with CSI MasterFormat Division 05 sections and follow the AISC, ASTM, AWS, and IBC requirements specified on your structural general notes.",
+    csiRows: [
+      ["05 12 00: Structural Steel Framing", "Rolled wide-flange shapes, HSS, pipe, built-up girders, bracing, base plates, bolts", "AISC specifications & ASTM grades (e.g., A992, A500, A36) cited on plans"],
+      ["05 21 00: Steel Joist Framing", "Open-web K, LH, and DLH joists, joist girders, bridging, bearing seats", "SJI (Steel Joist Institute) designations shown on schedules"],
+      ["05 31 00: Steel Decking", "Roof deck, composite floor deck, form deck, closures, pour stops", "SDI profiles, gauges, and attachment notes on structural sheets"],
+      ["05 50 00 & 05 51 00: Metal Fabrications & Stairs", "Metal stairs, landings, handrails, guardrails, ladders, lintels, bollards, embeds", "AWS welding symbols & IBC / architectural detail sheets"],
+    ],
+    inputsTitle: "Drawings Required for a Steel Estimate",
+    inputs: [
+      "Structural foundation, floor framing, and roof framing plans (PDF or DWG)",
+      "Structural elevations, bracing diagrams, and column/beam schedules",
+      "Typical and specific steel connection details, joist schedules, and deck plans",
+      "Structural general notes, Division 05 specifications, architectural misc-metal details, and addenda",
+      "Project ZIP code, bid deadline, scope choice (takeoff-only vs. material/fab/erection pricing), and any mill quotes",
+    ],
+    deliverablesTitle: "What You Receive",
+    deliverables: [
+      "Unlocked Excel workbook with piece marks, sizes, lengths, pounds, and U.S. short tons",
+      "Separated tabs for primary framing, connections, joists, metal decking, and misc metals",
+      "Color-coded marked-up PDF framing plans for fast visual verification",
+      "Shop fabrication, field erection, material, and separate O&P lines when pricing is requested",
+      "Written assumptions and exclusions log flagging any unspecified connections or addenda notes",
     ],
   },
-  software: {
-    title: "Takeoff Tools We Use for Structural Steel Quantities",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
-    rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your mill quotes, shop rates, and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
+  pricingAndCoverage: {
+    pricingTitle: "Structural Steel Estimating Pricing and Turnaround",
+    pricingIntro:
+      "You receive a free fixed quote before work begins. Most structural steel takeoffs and estimates are delivered in 24 to 48 hours, while complex multi-tower or heavy industrial plant frames are scheduled transparently around your bid date.",
+    factors: [
+      ["Total piece count & framing zones", "High member counts, sloped roofs, and multi-story grids require more piece-mark tracking"],
+      ["Connection & misc-metal detail", "Counting intricate moment connections, stairs, and architectural rails adds detail review time"],
+      ["Takeoff-only vs. fab/erection pricing", "Quantity-and-tonnage takeoffs finish faster than full shop-and-field cost breakdowns"],
+      ["Drawing completeness & addenda", "Clear beam/column schedules and typical connection sheets accelerate turnaround"],
     ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Structural Steel Takeoff",
-    intro: "Send what you have, and your quote confirms what can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Structural framing plans, elevations, and details (PDF or DWG)",
-      "Beam and column schedules, connection details, and deck notes",
-      "Specs, addenda, and mill quotes, if you have them",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Material only, fabrication, erection, or the full steel package",
-      "Your shop rates or mill quotes, if you want the estimate to use them",
-    ],
-  },
-  includes: {
-    title: "What Your Structural Steel Estimate Includes",
-    intro: "An itemized package you can bid from, with pieces and tonnage accounted for.",
-    items: [
-      { title: "Member list", body: "size, length, and piece mark" },
-      { title: "Weight", body: "pounds and tons by member" },
-      { title: "Connections", body: "bolts, plates, and welds" },
-      { title: "Deck and joists", body: "when shown on the set" },
-      { title: "Miscellaneous steel", body: "stairs and embeds on the structural drawings" },
-      { title: "Labor hours", body: "shop and field split" },
-      { title: "Waste allowance", body: "shown as its own line" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was counted" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-    ],
-  },
-  why: {
-    title: "Why Fabricators Choose Structural Steel Estimating Services",
-    intro: "Speed, clear tonnage, and a written trail for every piece mark.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Piece Mark and Weight Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our structural steel takeoff services work project by project. Construction Estimations is an estimating company on call, with steel take-off & estimating services ready when your bid calendar fills up.",
-  },
-  pricing: {
-    title: "Structural Steel Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Piece count and tonnage", body: "more members and connections means more counting time" },
-      { title: "Plan completeness", body: "schedules and typical details move faster" },
-      { title: "Material, fab, or erection", body: "each scope adds its own pricing pass" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "Structural Steel Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for structural steel estimating services near me? We work online with fabricators and erectors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "structural steel estimating services California",
-      "structural steel estimating services Texas",
-      "structural steel estimating services Florida",
-      "structural steel estimating services Georgia",
-      "structural steel estimating services Arizona",
-      "structural steel estimating services Illinois",
-      "structural steel estimating services Minnesota",
-      "structural steel estimating services Colorado",
-    ],
+    pricingLinkLabel: "See our Estimating Pricing & Plans",
+    pricingHref: "/pricing/",
+    coverageTitle: "Nationwide Structural Steel Estimating Across All 50 States",
+    coverageBody:
+      "Construction Estimations supports steel fabricators, erectors, and general contractors remotely across all 50 U.S. states. When cost estimating is included, ZIP-code labor and material references, or your own supplied mill quotes and shop rates, keep regional pricing accurate without needing a local office.",
   },
   faq: {
-    title: "Structural Steel Estimating FAQs",
+    title: "Frequently Asked Questions About Structural Steel Estimating",
     items: [
       {
         question: "What do structural steel estimating services include?",
         answer:
-          "A takeoff of beams, columns, braces, connections, and deck when shown, plus material and labor pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "Our structural steel estimating services quantify wide-flange beams, girders, columns, HSS/pipe members, bracing, trusses, connections, open-web joists, metal decking, and specified miscellaneous metals from your drawings, delivering piece marks, lengths, pounds, U.S. short tons, color-coded markups, written assumptions, and optional material, fabrication, and erection pricing in Excel and PDF.",
       },
       {
-        question: "How much do structural steel estimating services cost?",
+        question: "What is the difference between a structural steel takeoff and a steel cost estimate?",
         answer:
-          "Cost depends on piece count, tonnage, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
+          "A structural steel takeoff provides measured quantities only (member designations, piece counts, lengths, weights in pounds and short tons, deck square footage, and connection counts). A structural steel cost estimate extends those quantities with material buyout costs, shop fabrication hours, field erection labor/equipment, and separate overhead and profit.",
       },
       {
-        question: "How long does a structural steel takeoff take?",
+        question: "How do you calculate structural steel weight and tonnage from framing plans?",
         answer:
-          "Most structural steel takeoff services and estimates are delivered in 24 to 48 hours. Large framing sets or missing schedules can take longer, so share your bid due date when you upload.",
+          "We multiply each member's measured length in feet by the published unit weight (lb/ft) for its exact shape designation, then divide total pounds by 2,000 to get U.S. short tons. For example, a 30-foot W12x58 beam weighs 30 x 58 = 1,740 lb, or 0.87 short tons, with plates and bolts itemized separately.",
       },
       {
-        question: "How do you convert steel length into tons?",
+        question: "How are steel connections, bolts, welds, and missing connection details handled?",
         answer:
-          "We multiply member length by the published pounds per foot for that shape, then divide by 2,000. A 30-foot W12x58 is 1,740 pounds, or 0.87 tons, before connections. Connections are counted each.",
+          "Base plates, shear tabs, gussets, high-strength bolts, anchor rods, and welds are quantified from structural connection details and schedules. When bid drawings omit full connection details, we do not engineer connections or guess silently; we apply stated typical notes and document all connection assumptions or agreed allowances in writing.",
       },
       {
-        question: "What is the difference between a steel takeoff and a steel estimate?",
+        question: "Do your steel takeoffs include open-web steel joists and metal decking?",
         answer:
-          "A steel takeoff is the quantities: pieces, lengths, and tons. Steel take-off and estimating services price those quantities with material, labor, overhead, and profit so you can bid.",
+          "Yes, when included in your drawings and quote scope, K/LH/DLH open-web joists and joist girders are counted by scheduled designation, and roof, composite floor, and form decking are measured in square feet by profile and gauge, kept on separate tabs from rolled wide-flange tonnage.",
       },
       {
-        question: "Can I order structural steel takeoff services without a full estimate?",
+        question: "What is the difference between primary structural steel and miscellaneous metals?",
         answer:
-          "Yes. Structural steel takeoff services can stop at pieces and tonnage. Use them to request mill quotes or build your own price.",
+          "Primary structural steel (CSI 05 12 00) forms the load-bearing building skeleton of columns, girders, beams, and lateral bracing. Miscellaneous metals (CSI 05 50 00 / 05 51 00) cover secondary fabrications such as stairs, handrails, guardrails, ladders, bollards, loose lintels, and equipment supports shown across structural and architectural details.",
       },
       {
-        question: "Do you fabricate, detail, or erect structural steel?",
+        question: "Can you estimate shop fabrication and field erection costs separately?",
         answer:
-          "No. We estimate from plans. We do not fabricate, produce shop drawings, detail connections, or erect steel. We count and price what the drawings show.",
+          "Yes, when priced estimating is requested, we separate shop fabrication labor drivers (cutting, drilling, fit-up, shop welding, priming) from field erection cost drivers (piece count, building height, crane/rigging allowances, field bolting/welding). Construction Estimations estimates these costs only; we do not physically fabricate or erect steel.",
       },
       {
-        question: "Can I hire steel take-off and estimating services for one project or for the year?",
+        question: "Do you produce fabrication shop drawings, structural engineering, or rebar takeoffs?",
         answer:
-          "Either. Send one framing set, or keep steel take-off and estimating services on call when bids stack up. Each job still starts with a free quote.",
+          "No, we do not provide structural engineering, connection design, or Tekla/SDS2 fabrication detailing and shop drawings. Concrete reinforcing steel is also kept separate, visit our dedicated Rebar Estimating Services page for bar bending and mesh takeoffs.",
       },
       {
-        question: "Do you include rebar in the structural steel estimate?",
+        question: "How much do structural steel estimating services cost and how long do they take?",
         answer:
-          "No. Reinforcing steel is a separate trade. Use the rebar estimating page for bars and mesh. This page covers structural steel members, connections, and deck.",
+          "Pricing depends on total piece count, drawing sheet count, connection and misc-metal complexity, your deadline, and whether you choose takeoff-only or full cost pricing. You receive a free fixed quote upfront, and most steel takeoffs and estimates arrive within 24 to 48 hours.",
       },
     ],
   },
   finalCta: {
-    title: "Get Your Steel Pieces and Tons Counted Before Bid Day",
-    body: "Upload your structural plans to Construction Estimations for structural steel estimating services with a free quote before work starts.",
+    title: "Request a Free Structural Steel Estimating Quote",
+    body: "Upload your structural framing plans, schedules, connection details, and specifications. Specify whether you need primary framing, joists and deck, misc metals, or full fabrication and erection pricing, and get a free quote before work starts.",
     primaryCta: "Upload Steel Plans",
     secondaryCta: "Request My Free Quote",
-    note: "NDA on request. Approve only if the quote fits.",
+    note: "NDA available on request. Piece-mark Excel & PDF deliverables in 24 to 48 hours.",
   },
 } as const;

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { mep } from "@/content/mep";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
@@ -13,6 +12,8 @@ import { MepFaq } from "@/components/sections/mep/MepFaq";
 const heading = "font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[40px]";
 const body = "mt-4 max-w-[68ch] text-base leading-[1.6] text-ink-soft lg:text-[17px]";
 
+type Cell = string | { readonly label: string; readonly href: string };
+
 function DataTable({
   caption,
   columns,
@@ -20,7 +21,7 @@ function DataTable({
 }: {
   caption: string;
   columns: readonly string[];
-  rows: readonly (readonly string[])[];
+  rows: readonly (readonly Cell[])[];
 }) {
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
@@ -37,14 +38,26 @@ function DataTable({
             </tr>
           </thead>
           <tbody>
-            {rows.map((row) => (
-              <tr key={row.join("|")} className="border-b border-line last:border-b-0">
+            {rows.map((row, rIdx) => (
+              <tr key={rIdx} className="border-b border-line last:border-b-0">
                 <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
-                  {row[0]}
+                  {typeof row[0] === "string" ? (
+                    row[0]
+                  ) : (
+                    <Link href={row[0].href} className="text-brand-strong hover:underline">
+                      {row[0].label}
+                    </Link>
+                  )}
                 </th>
                 {row.slice(1).map((cell, index) => (
-                  <td key={`${row[0]}-${index}`} className="px-4 py-3 align-top text-ink-soft">
-                    {cell}
+                  <td key={index} className="px-4 py-3 align-top text-ink-soft">
+                    {typeof cell === "string" ? (
+                      cell
+                    ) : (
+                      <Link href={cell.href} className="font-semibold text-brand-strong hover:underline">
+                        {cell.label}
+                      </Link>
+                    )}
                   </td>
                 ))}
               </tr>
@@ -83,7 +96,7 @@ export function MepView() {
                 {mep.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{mep.hero.note}</p>
+            <p className="mt-3 max-w-[54ch] text-sm text-ink-soft">{mep.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {mep.hero.stats.map((stat) => (
                 <div
@@ -109,237 +122,210 @@ export function MepView() {
         </div>
       </section>
 
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
-
-      <Section>
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{mep.cover.title}</h2>
-            <p className={body}>{mep.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{mep.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {mep.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-8 font-heading text-lg font-semibold">Trade pages</h3>
-            <ul className="mt-3 border-t border-line">
-              {mep.related.map((item) => (
-                <li key={item.href} className="border-b border-line">
-                  <Link href={item.href} className="block py-2 text-sm font-semibold text-brand-strong hover:underline">
-                    {item.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <p className={body}>{mep.cover.paragraphs[1]}</p>
+            <h2 className={heading}>{mep.overview.title}</h2>
+            <p className={body}>{mep.overview.paragraphs[0]}</p>
+            <p className={body}>{mep.overview.paragraphs[1]}</p>
           </div>
           <FramedImage
             section="mep"
             slotId="cover-plans"
-            brief="MEP plan sheets marked by trade for a coordinated quantity takeoff"
+            brief="Mechanical, electrical, and plumbing floor plans and schedules organized by discipline"
             ratio="4 / 3"
             sizes="(min-width: 1024px) 520px, 100vw"
           />
         </div>
+        <DataTable caption={mep.overview.title} columns={mep.overview.columns} rows={mep.overview.rows} />
       </Section>
 
       <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
-          <div>
-            <h2 className={heading}>{mep.method.title}</h2>
-            <p className={body}>{mep.method.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{mep.method.note}</p>
-            <DataTable caption={mep.method.title} columns={mep.method.columns} rows={mep.method.rows} />
-          </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{mep.method.example}</p>
-          </aside>
+        <h2 className={heading}>{mep.mechanical.title}</h2>
+        <p className={body}>{mep.mechanical.intro}</p>
+        <div className="mt-8 grid gap-6 lg:grid-cols-3">
+          {mep.mechanical.subsections.map((sub) => (
+            <article key={sub.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{sub.heading}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{sub.body}</p>
+            </article>
+          ))}
+        </div>
+        <div className="mt-6 flex flex-wrap gap-6 text-sm">
+          {mep.mechanical.links.map((l) => (
+            <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
+              {l.label} →
+            </Link>
+          ))}
+        </div>
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{mep.electrical.title}</h2>
+        <p className={body}>{mep.electrical.intro}</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
+          {mep.electrical.subsections.map((sub) => (
+            <article key={sub.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{sub.heading}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{sub.body}</p>
+            </article>
+          ))}
+        </div>
+        <p className="mt-6 text-sm">
+          <Link href={mep.electrical.linkHref} className="font-semibold text-brand-strong hover:underline">
+            {mep.electrical.linkLabel} →
+          </Link>
+        </p>
+      </Section>
+
+      <Section>
+        <h2 className={heading}>{mep.plumbing.title}</h2>
+        <p className={body}>{mep.plumbing.intro}</p>
+        <div className="mt-8 grid gap-6 lg:grid-cols-3">
+          {mep.plumbing.subsections.map((sub) => (
+            <article key={sub.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{sub.heading}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{sub.body}</p>
+            </article>
+          ))}
+        </div>
+        <p className="mt-6 text-sm">
+          <Link href={mep.plumbing.linkHref} className="font-semibold text-brand-strong hover:underline">
+            {mep.plumbing.linkLabel} →
+          </Link>
+        </p>
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{mep.relatedSystems.title}</h2>
+        <p className={body}>{mep.relatedSystems.intro}</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
+          {mep.relatedSystems.cards.map((card) => (
+            <article key={card.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{card.title}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{card.body}</p>
+              {"href" in card && card.href ? (
+                <p className="mt-3 text-sm">
+                  <Link href={card.href} className="font-semibold text-brand-strong hover:underline">
+                    {card.linkLabel} →
+                  </Link>
+                </p>
+              ) : null}
+            </article>
+          ))}
         </div>
       </Section>
 
       <section className="bg-surface px-4 py-2 min-[480px]:px-6">
         <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {mep.method.prompt}
+          <p className="max-w-[38ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
+            {mep.relatedSystems.prompt}
           </p>
           <Button href="#upload" variant="onYellow">
-            {mep.method.cta}
+            {mep.relatedSystems.cta}
           </Button>
         </div>
       </section>
 
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
-
       <Section>
-        <h2 className={heading}>{mep.services.title}</h2>
-        <p className={body}>{mep.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{mep.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {mep.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{mep.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {mep.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
+        <h2 className={heading}>{mep.takeoffVsEstimate.title}</h2>
+        <p className={body}>{mep.takeoffVsEstimate.intro}</p>
+        <DataTable
+          caption={mep.takeoffVsEstimate.title}
+          columns={mep.takeoffVsEstimate.columns}
+          rows={mep.takeoffVsEstimate.rows}
+        />
+        <p className="mt-5 text-sm">
+          <Link href={mep.takeoffVsEstimate.takeoffHref} className="font-semibold text-brand-strong hover:underline">
+            {mep.takeoffVsEstimate.takeoffLinkLabel} →
+          </Link>
+        </p>
       </Section>
 
-      <Section>
-        <h2 className={heading}>{mep.steps.title}</h2>
-        <p className={body}>{mep.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {mep.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
+      <Section tint>
+        <h2 className={heading}>{mep.measurementAndCoordination.title}</h2>
+        <p className={body}>{mep.measurementAndCoordination.intro}</p>
+        <DataTable
+          caption={mep.measurementAndCoordination.title}
+          columns={["Discipline", "Standard measurement units & takeoff outputs"]}
+          rows={mep.measurementAndCoordination.measurementRows}
+        />
+        <ul className="mt-8 grid gap-4 md:grid-cols-2">
+          {mep.measurementAndCoordination.coordinationPoints.map((pt) => (
+            <li key={pt} className="rounded-xl border border-line bg-surface p-5 text-sm leading-6 text-ink-soft shadow-[var(--shadow)]">
+              {pt}
             </li>
           ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{mep.steps.prompt}</p>
-          <Button href="#upload">{mep.steps.cta}</Button>
-        </div>
+        </ul>
       </Section>
-
-      <Section>
-        <h2 className={heading}>{mep.comparison.title}</h2>
-        <p className={body}>{mep.comparison.intro}</p>
-        <DataTable
-          caption={mep.comparison.title}
-          columns={mep.comparison.columns}
-          rows={mep.comparison.rows}
-        />
-      </Section>
-
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{mep.scope.title}</h2>
-        <p className={body}>{mep.scope.intro}</p>
-        <DataTable caption={mep.scope.title} columns={mep.scope.columns} rows={mep.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{mep.scope.key}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{mep.pricingMethod.title}</h2>
-        <p className={body}>{mep.pricingMethod.intro}</p>
-        <DataTable
-          caption={mep.pricingMethod.title}
-          columns={mep.pricingMethod.columns}
-          rows={mep.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
 
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{mep.types.title}</h2>
-            <p className={body}>{mep.types.intro}</p>
+            <h2 className={heading}>{mep.projectTypes.title}</h2>
+            <p className={body}>{mep.projectTypes.intro}</p>
           </div>
           <FramedImage
             section="mep"
             slotId="types-main"
-            brief="Rooftop HVAC units, electrical conduit, and plumbing risers on a commercial building"
+            brief="Commercial mechanical room piping, ductwork, and electrical distribution panels"
             ratio="16 / 10"
             sizes="(min-width: 1024px) 460px, 100vw"
           />
         </div>
-        <dl className="mt-10 border-t border-line">
-          {mep.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
+        <div className="mt-10 border-t border-line">
+          {mep.projectTypes.groups.map((group) => (
+            <div key={group.title} className="grid gap-3 border-b border-line py-5 lg:grid-cols-[18rem_1fr_auto] lg:items-baseline lg:gap-8">
+              <h3 className="font-heading text-lg font-semibold text-ink">{group.title}</h3>
+              <p className="text-sm leading-6 text-ink-soft">{group.body}</p>
+              <Link href={group.href} className="text-sm font-semibold text-brand-strong hover:underline">
+                {group.linkLabel} →
+              </Link>
             </div>
           ))}
-        </dl>
+        </div>
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{mep.csiAndCodes.title}</h2>
+        <p className={body}>{mep.csiAndCodes.intro}</p>
+        <DataTable caption={mep.csiAndCodes.title} columns={mep.csiAndCodes.columns} rows={mep.csiAndCodes.rows} />
+        <p className="mt-6 max-w-[72ch] text-sm text-ink-soft">{mep.csiAndCodes.note}</p>
       </Section>
 
       <Section>
-        <h2 className={heading}>{mep.csi.title}</h2>
-        <p className={body}>{mep.csi.intro}</p>
-        <DataTable caption={mep.csi.title} columns={mep.csi.columns} rows={mep.csi.rows} />
-      </Section>
-
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{mep.software.title}</h2>
-        <p className={body}>{mep.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {mep.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
+        <h2 className={heading}>{mep.processAndTools.processTitle}</h2>
+        <ol className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {mep.processAndTools.steps.map((s) => (
+            <li key={s.step} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {s.step}</p>
+              <h3 className="mt-2 font-heading text-lg font-semibold text-ink">{s.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{s.body}</p>
+            </li>
           ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{mep.software.note}</p>
+        </ol>
       </Section>
 
-      <Section>
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{mep.start.title}</h2>
-            <p className={body}>{mep.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{mep.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {mep.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
+            <h2 className={heading}>{mep.deliverablesAndInputs.deliverablesTitle}</h2>
+            <dl className="mt-6 border-t border-line">
+              {mep.deliverablesAndInputs.deliverables.map((item) => (
+                <div key={item.title} className="border-b border-line py-3">
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="text-sm text-ink-soft">{item.body}</dd>
+                </div>
               ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{mep.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {mep.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+            </dl>
           </div>
           <div>
-            <h2 className={heading}>{mep.includes.title}</h2>
-            <p className={body}>{mep.includes.intro}</p>
+            <h2 className={heading}>{mep.deliverablesAndInputs.inputsTitle}</h2>
             <dl className="mt-6 border-t border-line">
-              {mep.includes.items.map((item) => (
-                <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
+              {mep.deliverablesAndInputs.inputGroups.map((g) => (
+                <div key={g.label} className="border-b border-line py-3">
+                  <dt className="font-semibold text-ink">{g.label}</dt>
+                  <dd className="text-sm text-ink-soft">{g.items}</dd>
                 </div>
               ))}
             </dl>
@@ -347,67 +333,33 @@ export function MepView() {
         </div>
       </Section>
 
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
-
       <Section>
-        <h2 className={heading}>{mep.why.title}</h2>
-        <p className={body}>{mep.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {mep.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{mep.why.close}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{mep.pricing.title}</h2>
-        <p className={body}>{mep.pricing.intro}</p>
-        <DataTable
-          caption={mep.pricing.title}
-          columns={mep.pricing.columns}
-          rows={mep.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
-
-      <Section>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
+        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{mep.coverage.title}</h2>
-            <p className={body}>{mep.coverage.body}</p>
-            <p className={body}>{mep.coverage.note}</p>
+            <h2 className={heading}>{mep.pricingAndCoverage.pricingTitle}</h2>
+            <p className={body}>{mep.pricingAndCoverage.pricingIntro}</p>
+            <DataTable
+              caption={mep.pricingAndCoverage.pricingTitle}
+              columns={["Quote factor", "Why it matters"]}
+              rows={mep.pricingAndCoverage.factors}
+            />
+            <p className="mt-5 text-sm">
+              <Link href={mep.pricingAndCoverage.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {mep.pricingAndCoverage.pricingLinkLabel} →
+              </Link>
+            </p>
           </div>
-          <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{mep.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {mep.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
+          <div className="rounded-xl border border-line bg-surface-tint p-6">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{mep.pricingAndCoverage.coverageTitle}</h2>
+            <p className="mt-4 text-sm leading-6 text-ink-soft">{mep.pricingAndCoverage.coverageBody}</p>
+            <div className="mt-6">
+              <UsMap />
+            </div>
+          </div>
         </div>
       </Section>
 
-      <Section>
+      <Section tint>
         <h2 className={heading}>{mep.faq.title}</h2>
         <div className="mt-8">
           <MepFaq />
@@ -416,9 +368,7 @@ export function MepView() {
 
       <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" />
 
-      <RelatedLinks cluster="mep" excludePath="/mep-estimating-services/" tint />
-
-      <Section>
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{mep.finalCta.title}</h2>

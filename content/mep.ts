@@ -1,348 +1,338 @@
 export const mep = {
   seo: {
-    title: "MEP Estimating Services | MEP Takeoff Services",
+    title: "MEP Estimating Services | Mechanical, Electrical & Plumbing",
     description:
-      "MEP estimating services for mechanical, electrical, and plumbing scopes. Upload plans, get a free quote, and an itemized MEP estimate in 24 to 48 hours.",
+      "MEP estimating services and takeoffs for mechanical, electrical, HVAC, and plumbing systems. Upload plans for a free quote and 24 to 48 hour remote delivery.",
     path: "/mep-estimating-services/",
   },
   hero: {
-    title: "MEP Estimating Services for Mechanical, Electrical, and Plumbing",
-    body: "Mechanical, electrical, and plumbing (MEP) quantities are counted from one plan set, then priced by system. Contractors upload drawings, get a free quote first, and receive an itemized MEP estimate in 24 to 48 hours.",
+    title: "MEP Estimating Services for Mechanical, Electrical & Plumbing",
+    body: "Mechanical, electrical, and plumbing systems are measured from your drawing set into strictly separated trade workbooks covering HVAC equipment, ductwork, hydronic and domestic piping, power distribution, lighting, and fixtures. General contractors and MEP trade subcontractors can order a single discipline or a combined MEP package, review a free fixed quote first, and receive Excel and PDF deliverables with color-coded markups in 24 to 48 hours.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "EA + LF + SF", label: "fixtures, runs, and equipment in one set" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "Div 21 to 28", label: "separated by CSI discipline" },
+      { value: "50 states", label: "remote ZIP-code pricing" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload MEP Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate MEP. We do not design, install, or commission it.",
+    note: "Free quote first. NDA on request. Construction Estimations provides estimating and quantity takeoffs from supplied documents; we do not design, engineer, run load calculations, model BIM clashes, install, or commission MEP systems.",
   },
-  cover: {
-    title: "What MEP Estimating Services Include: Three Trades, One Plan Set",
+  overview: {
+    title: "What MEP Estimating Covers Across Building Systems",
     paragraphs: [
-      "MEP estimating services count mechanical, electrical, and plumbing scope from the same drawings, with each trade kept in its own list. An MEP estimator completes the takeoff by system and delivers an itemized estimate you can bid from.",
-      "Need MEP takeoff services for one bid, or an MEP estimator on call all year? MEP estimating covers equipment, fixtures, and distribution from first budget to final bid, so your trades stay aligned without adding payroll.",
+      "In construction preconstruction, MEP stands for Mechanical, Electrical, and Plumbing: the core building systems that govern indoor climate, power, lighting, water supply, and drainage. Because these three disciplines share mechanical rooms, ceiling plenums, utility trenches, and equipment connections, general contractors frequently review them together while trade contractors bid each scope independently.",
+      "Our MEP estimating services review your mechanical, electrical, and plumbing sheets against the same architectural backgrounds while keeping every quantity and cost line segregated by trade. You never receive a blended lump sum where hydronic piping is mixed into domestic water or electrical disconnects are buried inside HVAC equipment totals.",
     ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "HVAC equipment and duct",
-      "Piping on the mechanical plans",
-      "Power, lighting, and devices",
-      "Plumbing fixtures and pipe",
-      "Fire sprinkler when the drawings include it",
-      "Equipment connections",
-      "Low-voltage shown on the electrical plans",
-      "Controls shown on the mechanical plans",
-    ],
-  },
-  related: [
-    { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
-    { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
-    { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
-    { title: "Fireproofing Estimating", href: "/fireproofing-estimating-services/" },
-  ],
-  method: {
-    title: "How an MEP Takeoff Keeps Each Trade in Its Own List",
-    intro: "An MEP takeoff is three quantity lists from one plan set, not one blended total.",
-    note: "Devices, fixtures, and equipment are counted each. Pipe, duct, and conduit are measured in linear feet. A number from one trade is never buried inside another.",
-    columns: ["List", "What goes in it", "How we show it"],
+    columns: ["MEP discipline", "Core systems measured", "Typical takeoff items & units", "Dedicated trade page"],
     rows: [
-      ["Mechanical", "Equipment, duct, and mechanical piping", "Each and linear feet"],
-      ["Electrical", "Fixtures, devices, conduit, and wire", "Each and linear feet"],
-      ["Plumbing", "Fixtures, water, waste, and vent", "Each and linear feet"],
-      ["Fire sprinkler", "Heads, pipe, and risers, only when drawn", "Each and linear feet"],
-    ],
-    example:
-      "Illustrative example: 10 offices with 4 electrical devices each is 40 devices. That count stays on the electrical list. Plumbing fixtures and mechanical equipment on the same floor are separate lists, so each trade can be priced on its own.",
-    prompt: "MEP bid due this week? Get your free MEP quote and see your price first.",
-    cta: "Get MEP Quote",
-  },
-  services: {
-    title: "MEP Takeoff Services and MEP Estimating Services We Offer",
-    intro: "Pick an MEP takeoff for quantities, or MEP estimation with material and labor priced by trade.",
-    takeoffLabel: "MEP Takeoff Services",
-    takeoff: [
-      {
-        title: "Mechanical Takeoffs",
-        body: "Equipment, duct, and piping counted from the mechanical plans. Each system stays on its own lines so the HVAC scope is clear.",
-      },
-      {
-        title: "Electrical Takeoffs",
-        body: "Lighting, devices, panels, conduit, and wire counted from the electrical plans. Low-voltage is included only where those sheets show it.",
-      },
-      {
-        title: "Plumbing Takeoffs",
-        body: "Fixtures, water, waste, and vent counted from the plumbing plans. Domestic plumbing is not mixed with mechanical hydronic pipe.",
-      },
-      {
-        title: "Fire Sprinkler Takeoffs",
-        body: "Heads, branch pipe, and risers counted when the fire-protection drawings are in the set. Spray-applied fireproofing is a separate trade.",
-      },
-      {
-        title: "Coordinated Plan Review",
-        body: "The same backgrounds are used for each trade so clashes in the count are easier to see. We measure the drawings. We do not redesign them.",
-      },
-    ],
-    estimatingLabel: "MEP Estimating and Pricing",
-    estimating: [
-      {
-        title: "MEP Estimating Services",
-        body: "Material and labor priced from each trade takeoff, with scope, assumptions, and exclusions written out. Use one file or split it by trade.",
-      },
-      {
-        title: "Trade-by-Trade Pricing",
-        body: "Mechanical, electrical, and plumbing prices stay apart. You can bid one trade or the full MEP package from the same quantities.",
-      },
-      {
-        title: "Labor and Material Splits",
-        body: "Crew hours are built from fixtures, runs, and equipment, with your rates or stated assumptions. Material-only options are shown on separate lines.",
-      },
-      {
-        title: "Single-Trade or Full Set",
-        body: "Send the full MEP set or only the sheets for one trade. The quote says which systems will be measured before work starts.",
-      },
-      {
-        title: "MEP Revision Pricing",
-        body: "Fast updates when an addendum changes equipment, fixtures, or routes. You get a clear list of what changed before the bid goes out.",
-      },
+      [
+        "Mechanical (HVAC & Piping)",
+        "Heating, cooling, ventilation, sheet-metal duct, hydronic & refrigerant piping",
+        "AHUs/RTUs (EA), duct runs (LF, SF, LB), fittings (EA), hydronic pipe (LF), insulation",
+        { label: "Mechanical Estimating", href: "/mechanical-estimating-services/" },
+      ],
+      [
+        "Electrical (Power & Lighting)",
+        "Service gear, panelboards, feeders, branch raceways, lighting, devices",
+        "Switchgear & panels (EA), conduit & wire (LF), fixtures (EA), receptacles & switches (EA)",
+        { label: "Electrical Estimating", href: "/electrical-estimating-services/" },
+      ],
+      [
+        "Plumbing (Water & Drainage)",
+        "Domestic hot/cold water, sanitary waste & vent, roof storm leaders, fixtures",
+        "Piping by material/size (LF), fittings & valves (EA), fixtures & carriers (EA), heaters (EA)",
+        { label: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+      ],
     ],
   },
-  steps: {
-    title: "How MEP Estimating Moves From One Plan Set to a Bid",
-    intro: "Three steps take you from plan upload to trade-by-trade numbers, with your free quote first.",
-    items: [
+  mechanical: {
+    title: "Mechanical Estimating for HVAC, Ductwork, and Piping",
+    intro:
+      "Mechanical scope spans central heating and cooling equipment, air distribution networks, and closed-loop or condensate piping shown on the M-series drawings and schedules.",
+    subsections: [
       {
-        title: "Upload and get your quote",
-        body: "Upload MEP plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
+        heading: "1. HVAC Equipment and Air Terminal Units",
+        body: "We count scheduled air handling units (AHUs), rooftop units (RTUs), packaged and split systems, heat pumps, chillers, boilers, cooling towers, furnaces, VRF/VRV condensers and fan coils, VAV boxes, fan-powered terminals, exhaust/supply fans, unit heaters, humidifiers, louvers, dampers, registers, grilles, diffusers, and thermostats directly from mechanical schedules and floor plans.",
       },
       {
-        title: "Takeoff and pricing",
-        body: "An MEP estimator measures each trade from its own sheets. Quantities are priced with ZIP-code-based material and labor rates.",
+        heading: "2. Sheet-Metal and Flexible Ductwork Takeoffs",
+        body: "Supply, return, exhaust, and outside-air runs are measured by size and pressure class across rectangular, round, spiral, and flexible ductwork. Elbows, transitions, reducers, tees, offsets, volume/fire dampers, access doors, acoustic duct liner, external thermal wrap, and hangers are itemized in linear feet, surface square feet, or sheet-metal poundage following SMACNA gauge conventions.",
       },
       {
-        title: "Check and deliver",
-        body: "A second estimator checks counts, lengths, and totals. You receive Excel and PDF files, ready for your bid day.",
+        heading: "3. Mechanical and Hydronic Piping Systems",
+        body: "Chilled-water, heating-water, condenser-water, refrigerant, and equipment condensate piping are measured by pipe diameter, material, and fitting count, including flanges, valves, strainers, expansion joints, air separators, expansion tanks, pumps, vibration isolators, and pipe insulation. Mechanical hydronic piping is always kept separate from domestic plumbing water lines.",
       },
     ],
-    prompt: "Ready to see your number? Upload your MEP plans for a free quote.",
-    cta: "Get My MEP Estimate",
+    links: [
+      { label: "Explore HVAC Estimating Services", href: "/hvac-estimating-services/" },
+      { label: "Explore Duct Takeoff Services", href: "/duct-takeoff-services/" },
+      { label: "Explore Mechanical Estimating Services", href: "/mechanical-estimating-services/" },
+    ],
   },
-  comparison: {
-    title: "One MEP Bid vs Trade-by-Trade Takeoffs: What Changes",
-    intro: "MEP estimation can arrive as one coordinated package or as separate trade files. The quantities are the same.",
-    columns: ["Factor", "Full MEP package", "One trade at a time"],
+  electrical: {
+    title: "Electrical Estimating for Power, Lighting, and Low Voltage",
+    intro:
+      "Electrical takeoffs reconcile one-line riser diagrams and panel schedules with floor-plan power, lighting, and technology sheets so gear, raceways, and branch devices align.",
+    subsections: [
+      {
+        heading: "1. Power Distribution and Service Gear",
+        body: "Main switchgear, switchboards, distribution panels, branch panelboards, dry-type transformers, circuit breakers, safety disconnects, motor control centers (MCCs), starters, automatic transfer switches, busways, metering gear, and grounding/bonding assemblies are itemized from one-line diagrams and electrical equipment schedules.",
+      },
+      {
+        heading: "2. Conduit, Raceways, and Conductors",
+        body: "Feeder and branch runs are measured in linear feet across EMT, rigid metal (RMC), PVC, and flexible conduit, wireways, cable trays, junction/pull boxes, fittings, and hangers, paired with conductor sizes and wire counts. Where branch home-run routing is schematic rather than drawn to scale, pathway lengths are derived using documented routing assumptions rather than undocumented guesses.",
+      },
+      {
+        heading: "3. Interior, Exterior, and Life-Safety Lighting",
+        body: "Recessed troffers, downlights, linear pendants, surface-mounted industrial fixtures, exterior site poles, wall packs, emergency battery units, and exit signs are counted by fixture type tag alongside occupancy sensors, daylight harvesting photo-controls, dimmers, and lighting control panels.",
+      },
+      {
+        heading: "4. Wiring Devices, Low-Voltage, and Fire Alarm",
+        body: "Duplex receptacles, GFCI/weather-resistant outlets, floor boxes, dedicated appliance circuits, and mechanical motor power connections are counted per sheet. Structured data/communications cabling, security/CCTV, access control, audio-visual rough-ins, and fire alarm control panels, smoke/heat detectors, pull stations, and horn/strobes are included when drawn on the supplied sheets and specified in your approved quote.",
+      },
+    ],
+    linkLabel: "Explore dedicated Electrical Estimating Services",
+    linkHref: "/electrical-estimating-services/",
+  },
+  plumbing: {
+    title: "Plumbing Estimating for Water, Drainage, and Fixtures",
+    intro:
+      "Plumbing takeoffs trace horizontal floor-plan runs and vertical isometric riser diagrams to capture above-slab and under-slab piping, fittings, valves, and terminal fixtures.",
+    subsections: [
+      {
+        heading: "1. Domestic Water Supply and Recirculation",
+        body: "Cold-water, hot-water, and hot-water return piping are measured by pipe material (copper, PEX, CPVC, ductile iron) and diameter, including water service entry assemblies, meters, backflow preventers, pressure-reducing valves (PRVs), isolation shutoffs, fittings, domestic pipe insulation, and clevis or trapeze hangers.",
+      },
+      {
+        heading: "2. Sanitary Waste, Vent, and Building Storm Drainage",
+        body: "Underground and above-grade soil, waste, and vent piping, sanitary stacks, floor drains, trench drains, cleanouts, P-traps, and duplex sewage/sump ejectors are measured separately from internal roof drains, overflow drains, and storm leaders. Building storm plumbing inside the footprint is kept distinct from exterior civil stormwater utilities.",
+      },
+      {
+        heading: "3. Plumbing Fixtures, Heaters, and Specialty Piping",
+        body: "Water closets, urinals, lavatories, sinks, faucets, flush valves, wall carriers, showers, drinking fountains, commercial water heaters, storage tanks, recirculation pumps, and grease or oil interceptors are counted against fixture schedules. Natural gas, medical gas, compressed air, and lab/process piping are quantified when detailed on the plumbing drawings and included in scope.",
+      },
+    ],
+    linkLabel: "Explore dedicated Plumbing Estimating Services",
+    linkHref: "/plumbing-estimating-services/",
+  },
+  relatedSystems: {
+    title: "Fire Protection, Controls, and Other Related Building Systems",
+    intro:
+      "Adjacent building systems often overlap with MEP drawings. Separating and qualifying them upfront prevents double-counting or missed subcontractor packages.",
+    cards: [
+      {
+        title: "Fire Sprinkler vs. Fire Alarm",
+        body: "Wet and dry fire sprinkler heads, branch lines, risers, and fire department connections (Division 21) are hydraulic piping scopes estimated when fire-protection sheets are provided. Fire alarm panels, detectors, and strobes (Division 28) are electrical life-safety systems, never blended together.",
+      },
+      {
+        title: "Building Automation & Controls",
+        body: "Thermostats, sensors, actuators, control panels, and BAS/BMS interface wiring shown on mechanical or Div 25 control sheets are quantified to the extent detailed on the drawings, with proprietary programming noted in assumptions.",
+      },
+      {
+        title: "Mechanical Insulation vs. Fireproofing",
+        body: "Duct wrap, acoustic duct liner, and chilled/hot pipe insulation belong to mechanical/plumbing scopes. Architectural wall batt insulation and structural spray-applied fireproofing are separate building trades.",
+        linkLabel: "See Fireproofing Estimating",
+        href: "/fireproofing-estimating-services/",
+      },
+      {
+        title: "Five Distinct Piping Categories",
+        body: "We separate mechanical hydronic piping, domestic water piping, sanitary waste/vent, internal roof storm piping, and specialty gas/process piping into independent tabs so material specs and labor crafts never collide.",
+      },
+    ],
+    prompt: "Need one MEP trade or all three priced from your plan set? Request a free quote first.",
+    cta: "Get My MEP Quote",
+  },
+  takeoffVsEstimate: {
+    title: "MEP Quantity Takeoffs vs. Complete MEP Cost Estimates",
+    intro:
+      "Measured quantities and priced cost estimates are two distinct deliverables. Your quote specifies exactly which level of detail you want.",
+    columns: ["Deliverable option", "What is included", "Who typically orders it"],
     rows: [
-      ["Sheets we need", "Mechanical, electrical, and plumbing", "Only the trade you are bidding"],
-      ["How it is delivered", "One file with trade sections", "A file for that trade only"],
-      ["Best use", "A general contractor aligning subs", "A mechanical, electrical, or plumbing bidder"],
-      ["Pricing", "Each trade still has its own lines", "Only that trade is priced"],
-      ["What we do not do", "Design or commission the systems", "Install the work"],
+      [
+        "Quantity-Only / Material Takeoff",
+        "Itemized equipment counts, fixture schedules, pipe/duct/conduit lengths, fittings, and marked-up plans without dollar pricing",
+        "MEP subcontractors who apply their own vendor discounts and internal crew labor factors",
+      ],
+      [
+        "Single-Trade Cost Estimate",
+        "Complete takeoff plus ZIP-code material costs, labor hours, equipment rentals, and separate O&P for Mechanical, Electrical, or Plumbing alone",
+        "Specialty contractors bidding their specific CSI division on commercial or industrial tenders",
+      ],
+      [
+        "Combined Multi-Trade MEP Estimate",
+        "Coordinated workbook containing separated Mechanical, Electrical, and Plumbing quantity and cost tabs from one drawing set",
+        "General contractors, design-build teams, and developers validating sub bids and MEP budgets",
+      ],
+    ],
+    takeoffLinkLabel: "Learn more on our Construction Takeoff Services page",
+    takeoffHref: "/construction-takeoff-services/",
+  },
+  measurementAndCoordination: {
+    title: "How MEP Quantities Are Measured and Coordinated Across Drawings",
+    intro:
+      "Accurate MEP estimating requires cross-checking floor plans against schedules, riser diagrams, and inter-trade connections.",
+    measurementRows: [
+      ["Mechanical units", "Equipment & terminals in EA; duct runs in LF, surface SF, and sheet-metal LB; hydronic piping in LF with fitting counts in EA"],
+      ["Electrical units", "Switchgear, panels, lighting, and devices in EA; conduit, cable tray, feeders, and branch conductors in LF"],
+      ["Plumbing units", "Fixtures, carriers, valves, interceptors, and heaters in EA; water, sanitary, vent, storm, and gas piping in LF by size"],
+    ],
+    coordinationPoints: [
+      "Equipment cross-checks: Mechanical chillers, RTUs, pumps, and electric water heaters are checked against electrical power plans to verify disconnects and feeder connections are captured.",
+      "Schedule vs. plan reconciliation: When a fixture or panel appears on the floor plan without a matching schedule row (or vice versa), we flag the discrepancy in your assumptions log.",
+      "Riser and one-line verification: Vertical shaft drops between floors are measured from plumbing isometrics, mechanical risers, and electrical one-line diagrams rather than flat plan views alone.",
+      "Scope boundary honesty: Our document review flags quantity gaps and overlaps visible in the supplied plans for estimating accuracy; it does not replace licensed MEP engineering or 3D BIM clash detection.",
     ],
   },
-  scope: {
-    title: "MEP Takeoff Scope: What We Count and in Which Units",
-    intro: "Each system is counted in the unit it is bought and installed in, and each trade stays separate.",
-    columns: ["Element", "What we measure", "Units"],
-    rows: [
-      ["HVAC equipment", "Units from the equipment schedule", "EA"],
-      ["Duct", "Straight duct and fittings", "LF, SF, LB"],
-      ["Mechanical piping", "Hydronic and condensate pipe", "LF"],
-      ["Lighting and devices", "Fixtures, receptacles, and switches", "EA"],
-      ["Conduit and wire", "Runs shown on the electrical plans", "LF"],
-      ["Plumbing fixtures", "Fixtures from the plumbing schedule", "EA"],
-      ["Domestic pipe", "Water, waste, and vent", "LF"],
-      ["Fire sprinkler", "Heads, pipe, and risers when drawn", "EA, LF"],
-      ["Equipment connections", "Connections shown for each trade", "EA"],
-      ["Controls", "Devices shown on the mechanical or electrical plans", "EA"],
-    ],
-    key: "Key: EA = each. LF = linear feet. SF = square feet. LB = pounds. MEP = mechanical, electrical, and plumbing.",
-  },
-  pricingMethod: {
-    title: "What Goes Into MEP Estimating: Our Pricing Checks",
-    intro: "A coordinated bid you can defend starts with separate trade lists, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Trade split", body: "mechanical, electrical, and plumbing never share a quantity line" },
-      { title: "Schedules", body: "equipment and fixtures taken from the schedules" },
-      { title: "Distribution", body: "duct, pipe, conduit, and wire measured by size" },
-      { title: "Fire sprinkler", body: "included only when those drawings are in the set" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Current material costs", body: "follow supplier pricing for your ZIP code" },
-      { title: "Your quotes", body: "used for major equipment when you send them" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Addenda", body: "revised sheets checked against each trade list" },
-      { title: "Assumptions log", body: "missing sizes and exclusions written down" },
-      { title: "Second-estimator review", body: "counts, lengths, and totals checked before delivery" },
-    ],
-  },
-  types: {
-    title: "MEP Project Types We Price From Coordinated Plan Sets",
-    intro: "Every building has its own systems, so we price the sheets in that set.",
+  projectTypes: {
+    title: "MEP Estimating for Residential, Commercial, and Industrial Projects",
+    intro:
+      "System density and specification requirements shift dramatically depending on occupancy and building function.",
     groups: [
-      { title: "Offices and retail", body: "packaged HVAC, lighting, and restroom plumbing" },
-      { title: "Multifamily", body: "unit HVAC, electrical, and plumbing stacks" },
-      { title: "Healthcare and schools", body: "larger equipment schedules and more fixtures" },
-      { title: "Tenant improvements", body: "new devices, fixtures, and duct tied to existing mains" },
-      { title: "Warehouses", body: "rooftop units, lighting, and limited plumbing" },
-      { title: "Core and shell", body: "mains, risers, and rough-in points shown on the drawings" },
+      {
+        title: "Multifamily, Apartments & Custom Residential",
+        body: "Repeating unit HVAC splits or heat pumps, stacked sanitary/water risers, multi-meter electrical banks, and corridor ventilation broken out per unit type and building level.",
+        linkLabel: "Residential Cost Estimating",
+        href: "/residential-estimating-services/",
+      },
+      {
+        title: "Offices, Retail, Restaurants & Hospitality",
+        body: "Packaged rooftop units, VAV zoning, commercial kitchen grease interceptors and hood make-up air, architectural lighting controls, and three-phase power panels.",
+        linkLabel: "Commercial Estimating Services",
+        href: "/commercial-estimating-service/",
+      },
+      {
+        title: "Healthcare, Labs & Educational Facilities",
+        body: "High-air-change AHU systems, hydronic four-pipe loops, emergency generator transfer switches, hospital-grade receptacles, and specialized medical or lab piping where drawn.",
+        linkLabel: "Industrial Estimating Services",
+        href: "/industrial-estimating-services/",
+      },
+      {
+        title: "Tenant Improvements, Remodels & Core-and-Shell",
+        body: "Relocating diffusers and sprinkler heads, tying new restroom groups into existing base-building wet columns, and extending branch circuits from existing landlord panels.",
+        linkLabel: "Renovation Estimating Services",
+        href: "/renovation-estimating-services/",
+      },
     ],
   },
-  csi: {
-    title: "MEP CSI Divisions We Use to Keep the Trades Apart",
-    intro: "Every MEP scope is organized by MasterFormat division so each trade matches the spec section.",
-    columns: ["Mechanical", "Electrical and plumbing", "Also when drawn"],
+  csiAndCodes: {
+    title: "CSI MasterFormat Divisions and Reference Codes for MEP",
+    intro:
+      "Estimates follow CSI MasterFormat numbering and follow the code editions cited in your project specifications.",
+    columns: ["CSI MasterFormat division", "Typical scope organized under division", "Authoritative codes & standards referenced on plans"],
     rows: [
-      ["HVAC (23 00 00)", "Electrical (26 00 00)", "Fire Suppression (21 00 00)"],
-      ["HVAC Ducts (23 31 00)", "Plumbing (22 00 00)", "Communications shown on the electrical set"],
-      ["Hydronic Piping (23 21 00)", "Plumbing Fixtures (22 40 00)", "Controls shown on the mechanical set"],
-      ["Equipment schedules", "Lighting and device schedules", "Project specifications"],
+      ["Division 21: Fire Suppression", "Wet/dry sprinkler heads, mains, branch lines, risers, valves (when drawn)", "NFPA 13 / NFPA 13R sprinkler installation standards"],
+      ["Division 22: Plumbing", "Domestic water, sanitary waste/vent, internal storm drains, fixtures, heaters", "International Plumbing Code (IPC) & Uniform Plumbing Code (UPC)"],
+      ["Division 23: HVAC", "Heating, cooling, ventilation equipment, ductwork, hydronic piping, insulation", "International Mechanical Code (IMC), SMACNA, & ASHRAE guidance"],
+      ["Division 25: Integrated Automation", "Building automation controls, sensors, actuators (when specified in scope)", "Project BAS sequences of operation and control schedules"],
+      ["Division 26: Electrical", "Service distribution, switchgear, conduit, wire, interior/site lighting, devices", "National Electrical Code (NEC / NFPA 70)"],
+      ["Divisions 27 & 28: Comms & Safety", "Structured cabling, data rough-ins, security, and fire alarm systems (when drawn)", "NFPA 72 (National Fire Alarm and Signaling Code) & TIA specs"],
+    ],
+    note: "Estimates reflect the drawings and specifications supplied. System design, load sizing, and code compliance certification remain the responsibility of the licensed engineer of record and authority having jurisdiction (AHJ).",
+  },
+  processAndTools: {
+    processTitle: "Our MEP Estimating Process From Plans to Final Deliverables",
+    steps: [
+      { step: "01", title: "Drawing & Spec Review", body: "We inspect M, E, P, FP, and architectural sheets, schedules, and addenda to confirm included trades and send a free fixed quote." },
+      { step: "02", title: "Calibrated Trade Takeoffs", body: "Dedicated estimators measure Mechanical, Electrical, and Plumbing on separated layers using Bluebeam Revu, PlanSwift, On-Screen Takeoff, and STACK." },
+      { step: "03", title: "ZIP-Code Costing & Quotes", body: "When pricing is requested, quantities are extended using RSMeans data, CostWorks, regional labor rates, and any vendor equipment quotes you supply." },
+      { step: "04", title: "Second-Estimator Check", body: "A senior estimator audits fixture/panel counts against schedules, verifies riser drops, reviews written assumptions, and delivers Excel + PDF files." },
     ],
   },
-  software: {
-    title: "Takeoff Tools We Use for MEP Quantities",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
-    rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your supplier quotes and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
+  deliverablesAndInputs: {
+    deliverablesTitle: "What You Receive With an MEP Estimate",
+    deliverables: [
+      { title: "Segregated Excel workbook", body: "separate Mechanical, Electrical, and Plumbing tabs with live formulas" },
+      { title: "PDF summary & bid reports", body: "clean division totals ready for internal review or bid submission" },
+      { title: "Color-coded marked-up plans", body: "visual PDF overlays showing counted fixtures, gear, duct, pipe, and conduit" },
+      { title: "Material & labor splits", body: "unit material prices and installation crew hours when pricing is in scope" },
+      { title: "Assumptions & exclusions log", body: "transparent notes on unscheduled gear, routing assumptions, and addenda" },
+      { title: "Separate overhead & profit", body: "isolated markup lines so you control final margin adjustments" },
     ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your MEP Takeoff",
-    intro: "Send what you have, and your quote confirms which trades can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Mechanical, electrical, and plumbing plans (PDF or DWG)",
-      "Schedules, risers, and specifications",
-      "Fire-protection drawings and addenda, if that scope is included",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Full MEP set, or only the trades you want priced",
-      "Your labor rates or equipment quotes, if you want the estimate to use them",
+    inputsTitle: "Drawings and Information Needed for MEP Estimating",
+    inputGroups: [
+      { label: "Mechanical sheets", items: "HVAC floor plans, ductwork & hydronic piping layouts, equipment schedules, control diagrams" },
+      { label: "Electrical sheets", items: "Power & lighting floor plans, one-line riser diagrams, panelboards, fixture & gear schedules" },
+      { label: "Plumbing sheets", items: "Under-slab & above-grade plumbing plans, water/sanitary isometric risers, fixture schedules" },
+      { label: "Project details", items: "Architectural backgrounds, specifications, addenda, ZIP code, bid deadline, and required trades" },
     ],
   },
-  includes: {
-    title: "What Your MEP Estimate Includes",
-    intro: "An itemized package you can bid from, with each trade accounted for.",
-    items: [
-      { title: "Mechanical list", body: "equipment, duct, and piping" },
-      { title: "Electrical list", body: "fixtures, devices, and runs" },
-      { title: "Plumbing list", body: "fixtures and pipe" },
-      { title: "Fire sprinkler", body: "only when the drawings include it" },
-      { title: "Trade split", body: "so scopes are not blended" },
-      { title: "Labor hours", body: "by trade" },
-      { title: "Waste allowance", body: "shown as its own line" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was counted" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by trade or your cost codes" },
+  pricingAndCoverage: {
+    pricingTitle: "MEP Estimating Pricing and Turnaround",
+    pricingIntro:
+      "Every upload begins with a free quote before work starts. Most single-trade and standard MEP packages are completed in 24 to 48 hours, while large hospital, industrial, or multi-tower sets are scheduled upfront based on your deadline.",
+    factors: [
+      ["Trades included", "Ordering one discipline (e.g., Electrical only) costs less than a full Div 21-28 package"],
+      ["Sheet count & system density", "High-density healthcare, laboratory, or plant drawings require more takeoff hours than open retail shells"],
+      ["Quantity-only vs. priced estimate", "Material/quantity takeoffs finish faster than full labor-and-material cost estimates"],
+      ["Schedule & riser completeness", "Complete equipment schedules and one-line diagrams streamline verification"],
     ],
-  },
-  why: {
-    title: "Why Contractors Choose MEP Estimating Services for Bid Day",
-    intro: "Speed, separate trade lists, and a written trail for every count.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Mechanical, Electrical, and Plumbing",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our MEP takeoff services work project by project. Construction Estimations is an estimating company on call, with an MEP estimator for hire when your bid calendar fills up.",
-  },
-  pricing: {
-    title: "MEP Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Number of trades", body: "mechanical, electrical, and plumbing each add measuring time" },
-      { title: "Plan completeness", body: "schedules and risers move faster than sheets with no sizes" },
-      { title: "Fire sprinkler included or not", body: "those drawings add a fourth list" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "MEP Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for MEP estimating services near me? We work online with contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "MEP estimating services California",
-      "MEP estimating services Texas",
-      "MEP estimating services Florida",
-      "MEP estimating services Georgia",
-      "MEP estimating services Arizona",
-      "MEP estimating services Illinois",
-      "MEP estimating services Minnesota",
-      "MEP estimating services Colorado",
-    ],
+    pricingLinkLabel: "Review our Estimating Pricing & Plans",
+    pricingHref: "/pricing/",
+    coverageTitle: "Nationwide MEP Estimating Services Across the United States",
+    coverageBody:
+      "Construction Estimations works remotely with MEP subcontractors, mechanical and electrical contractors, plumbing firms, and general contractors in all 50 U.S. states. When cost estimating is part of your scope, ZIP-code pricing adjusts material and labor rates to the project location without requiring a local office or site visit.",
   },
   faq: {
-    title: "MEP Estimating FAQs",
+    title: "Frequently Asked Questions About MEP Estimating Services",
     items: [
       {
-        question: "What do MEP estimating services include?",
+        question: "What are MEP estimating services?",
         answer:
-          "Takeoffs for mechanical, electrical, and plumbing from one plan set, plus material and labor pricing, overhead and profit, and written assumptions and exclusions. Fire sprinkler is included when those drawings are in the set. You receive Excel and PDF files.",
+          "MEP estimating services measure and price a building's Mechanical (HVAC, ductwork, hydronic piping), Electrical (power distribution, conduit, wiring, lighting), and Plumbing (domestic water, sanitary waste/vent, storm, fixtures) systems from construction drawings into separated trade workbooks.",
       },
       {
-        question: "How much does MEP estimation cost?",
+        question: "Can I request mechanical, electrical, or plumbing estimates separately?",
         answer:
-          "Cost depends on how many trades are in the set, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
-      },
-      {
-        question: "How long does an MEP takeoff take?",
-        answer:
-          "Most MEP takeoff services and estimates are delivered in 24 to 48 hours. Large plan sets or missing schedules can take longer, so share your bid due date when you upload.",
-      },
-      {
-        question: "How do you keep MEP trades from being mixed together?",
-        answer:
-          "Each fixture, device, and run is tagged to mechanical, electrical, or plumbing. A count of 10 offices with 4 devices each stays on the electrical list. Plumbing and mechanical quantities are separate lists.",
+          "Yes, you can order a single trade, such as HVAC only, electrical only, or plumbing only, or request a combined multi-trade MEP estimate from the full drawing set. Your free quote confirms the exact disciplines included before work starts.",
       },
       {
         question: "What is the difference between an MEP takeoff and an MEP estimate?",
         answer:
-          "An MEP takeoff is the quantities by trade. An MEP estimate prices those quantities with material, labor, overhead, and profit so you can bid.",
+          "An MEP takeoff delivers measured item counts and linear/surface quantities (EA, LF, SF, LB) plus color-coded plan markups without dollar pricing. An MEP cost estimate extends those quantities with local ZIP-code material prices, installation labor hours, equipment costs, and separate overhead and profit lines.",
       },
       {
-        question: "Can I order MEP takeoff services for only one trade?",
+        question: "Does MEP estimating include HVAC, ductwork, and mechanical piping?",
         answer:
-          "Yes. MEP takeoff services can cover mechanical, electrical, or plumbing alone, or all three. Say which trades you want when you upload.",
+          "Yes, HVAC equipment, sheet-metal and flexible ductwork, air terminals, and mechanical hydronic or refrigerant piping make up the core mechanical portion (CSI Division 23) of an MEP estimate, kept distinct from domestic plumbing piping.",
       },
       {
-        question: "Do you sell MEP estimating software or design the systems?",
+        question: "Are fire sprinkler and fire alarm systems included in an MEP estimate?",
         answer:
-          "No. We do not sell MEP estimating software. We also do not design, install, or commission mechanical, electrical, or plumbing systems. We measure the plans you upload.",
+          "When fire-protection drawings or life-safety electrical sheets are supplied and included in your approved quote, we quantify both, keeping hydraulic fire sprinkler piping and heads (Division 21) strictly separated from electrical fire alarm panels, detectors, and notification devices (Division 28).",
       },
       {
-        question: "Can I hire an MEP estimator for one project or for the year?",
+        question: "Are low-voltage, data, and building automation controls automatically included?",
         answer:
-          "Either. Send one plan set, or keep an MEP estimator on call when bids stack up. Each job still starts with a free quote.",
+          "Low-voltage structured cabling, security, audio-visual rough-ins, and BAS controls are included when they are detailed on the supplied drawings and confirmed in your quote scope, rather than assumed automatically on every base MEP bid.",
       },
       {
-        question: "Is fireproofing part of MEP estimating?",
+        question: "Do you perform MEP system design, electrical load calculations, or BIM clash detection?",
         answer:
-          "No. Spray-applied fireproofing is a separate trade. Fire sprinkler pipe and heads are included only when the fire-protection drawings are part of the upload.",
+          "No, Construction Estimations provides quantity takeoff and cost estimating services only. We measure and price specified systems from your supplied plans and schedules; we do not engineer systems, perform load sizing, run 3D BIM clash detection, install work, or certify code compliance.",
+      },
+      {
+        question: "How much do MEP estimating services cost and how fast is turnaround?",
+        answer:
+          "Fees depend on the number of trades selected, drawing sheet count, system complexity, and whether you choose takeoff-only or full pricing. You receive a free fixed quote upfront, and most MEP takeoffs and estimates are delivered in 24 to 48 hours.",
+      },
+      {
+        question: "What happens if the MEP drawings are schematic or missing schedules?",
+        answer:
+          "When plans are preliminary or lack complete schedules and routing sizes, we label the deliverable preliminary and document every assumption, exclusion, and clarification item in writing so your team knows exactly where allowances apply.",
+      },
+      {
+        question: "What drawings do I need to upload for an MEP estimate?",
+        answer:
+          "Upload your Mechanical, Electrical, and Plumbing floor plans (PDF or DWG), equipment and fixture schedules, electrical one-line diagrams, plumbing riser diagrams, project specifications, any issued addenda, your project ZIP code, and your bid due date.",
       },
     ],
   },
   finalCta: {
-    title: "Get Mechanical, Electrical, and Plumbing Counted From One Plan Set",
-    body: "Upload your plans to Construction Estimations for MEP estimating services with a free quote before work starts.",
+    title: "Request a Free Quote for Your MEP Project",
+    body: "Upload your M, E, and P plans along with schedules and specifications. Let us know whether you need one trade or a full MEP package, and receive a free fixed quote before work begins.",
     primaryCta: "Upload MEP Plans",
     secondaryCta: "Request My Free Quote",
-    note: "NDA on request. Approve only if the quote fits.",
+    note: "NDA on request. Segregated Excel & PDF trade deliverables in 24 to 48 hours.",
   },
 } as const;
