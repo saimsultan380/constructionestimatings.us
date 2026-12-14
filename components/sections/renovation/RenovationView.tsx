@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { renovation } from "@/content/renovation";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
@@ -20,7 +19,7 @@ function DataTable({
 }: {
   caption: string;
   columns: readonly string[];
-  rows: readonly (readonly string[])[];
+  rows: readonly (readonly (string | { readonly label: string; readonly href: string })[])[];
 }) {
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
@@ -37,14 +36,26 @@ function DataTable({
             </tr>
           </thead>
           <tbody>
-            {rows.map((row) => (
-              <tr key={row.join("|")} className="border-b border-line last:border-b-0">
+            {rows.map((row, rIdx) => (
+              <tr key={rIdx} className="border-b border-line last:border-b-0">
                 <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
-                  {row[0]}
+                  {typeof row[0] === "string" ? (
+                    row[0]
+                  ) : (
+                    <Link href={row[0].href} className="text-brand-strong hover:underline">
+                      {row[0].label}
+                    </Link>
+                  )}
                 </th>
                 {row.slice(1).map((cell, index) => (
-                  <td key={`${row[0]}-${index}`} className="px-4 py-3 align-top text-ink-soft">
-                    {cell}
+                  <td key={index} className="px-4 py-3 align-top text-ink-soft">
+                    {typeof cell === "string" ? (
+                      cell
+                    ) : (
+                      <Link href={cell.href} className="font-medium text-brand-strong hover:underline">
+                        {cell.label}
+                      </Link>
+                    )}
                   </td>
                 ))}
               </tr>
@@ -83,7 +94,7 @@ export function RenovationView() {
                 {renovation.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{renovation.hero.note}</p>
+            <p className="mt-3 max-w-[54ch] text-sm text-ink-soft">{renovation.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {renovation.hero.stats.map((stat) => (
                 <div
@@ -126,6 +137,21 @@ export function RenovationView() {
               ))}
             </ul>
             <p className={body}>{renovation.cover.paragraphs[1]}</p>
+            <p className="mt-4 text-sm text-ink-soft">
+              Looking for ground-up builds instead? Explore{" "}
+              <Link href="/residential-estimating-services/" className="font-medium text-brand-strong hover:underline">
+                Residential Cost Estimating
+              </Link>{" "}
+              or{" "}
+              <Link href="/commercial-estimating-service/" className="font-medium text-brand-strong hover:underline">
+                Commercial Construction Estimating
+              </Link>
+              , or order quantities only via{" "}
+              <Link href="/construction-takeoff-services/" className="font-medium text-brand-strong hover:underline">
+                Construction Takeoff Services
+              </Link>
+              .
+            </p>
           </div>
           <FramedImage
             section="renovation"
@@ -192,13 +218,12 @@ export function RenovationView() {
         <h2 className={heading}>{renovation.steps.title}</h2>
         <p className={body}>{renovation.steps.intro}</p>
         <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {renovation.steps.items.map((item, index) => (
+          {renovation.steps.items.map((item) => (
             <li
               key={item.title}
               className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
             >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
+              <h3 className="font-heading text-xl font-semibold text-ink">{item.title}</h3>
               <p className="mt-3 text-ink-soft">{item.body}</p>
             </li>
           ))}
@@ -210,38 +235,65 @@ export function RenovationView() {
       </Section>
 
       <Section tint>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+        <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
           <div>
-            <h2 className={heading}>{renovation.contingency.title}</h2>
-            <p className={body}>{renovation.contingency.intro}</p>
+            <h2 className={heading}>{renovation.costComponents.title}</h2>
+            <p className={body}>{renovation.costComponents.intro}</p>
             <DataTable
-              caption={renovation.contingency.title}
-              columns={renovation.contingency.columns}
-              rows={renovation.contingency.rows}
+              caption={renovation.costComponents.title}
+              columns={renovation.costComponents.columns}
+              rows={renovation.costComponents.rows}
             />
           </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{renovation.contingency.example}</p>
+          <aside className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
+            <h3 className="font-heading text-lg font-semibold text-brand-strong">
+              {renovation.costComponents.exampleTitle}
+            </h3>
+            <p className="mt-2 text-sm leading-6 text-ink-soft">{renovation.costComponents.exampleIntro}</p>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full border-collapse text-left text-xs sm:text-sm">
+                <thead>
+                  <tr className="border-b border-line text-ink">
+                    <th className="py-2 pr-2 font-semibold">Item</th>
+                    <th className="py-2 px-2 font-semibold">Qty</th>
+                    <th className="py-2 px-2 font-semibold">Rate</th>
+                    <th className="py-2 pl-2 text-right font-semibold">Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {renovation.costComponents.exampleRows.map((r) => (
+                    <tr key={r[0]} className="border-b border-line last:border-b-0">
+                      <td className="py-2 pr-2 text-ink">{r[0]}</td>
+                      <td className="py-2 px-2 tabular text-ink-soft">{r[1]}</td>
+                      <td className="py-2 px-2 tabular text-ink-soft">{r[2]}</td>
+                      <td className="py-2 pl-2 text-right tabular font-semibold text-ink">{r[3]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 border-t border-line pt-3 text-sm font-semibold text-ink">
+              {renovation.costComponents.exampleTotal}
+            </p>
           </aside>
         </div>
       </Section>
 
       <Section>
+        <h2 className={heading}>{renovation.contingency.title}</h2>
+        <p className={body}>{renovation.contingency.intro}</p>
+        <DataTable
+          caption={renovation.contingency.title}
+          columns={renovation.contingency.columns}
+          rows={renovation.contingency.rows}
+        />
+      </Section>
+
+      <Section tint>
         <h2 className={heading}>{renovation.scope.title}</h2>
         <p className={body}>{renovation.scope.intro}</p>
         <DataTable caption={renovation.scope.title} columns={renovation.scope.columns} rows={renovation.scope.rows} />
         <p className="mt-4 text-sm text-ink-soft">{renovation.scope.key}</p>
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{renovation.pricingMethod.title}</h2>
-        <p className={body}>{renovation.pricingMethod.intro}</p>
-        <DataTable
-          caption={renovation.pricingMethod.title}
-          columns={renovation.pricingMethod.columns}
-          rows={renovation.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
       </Section>
 
       <Section>
@@ -322,39 +374,18 @@ export function RenovationView() {
             <dl className="mt-6 border-t border-line">
               {renovation.includes.items.map((item) => (
                 <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
+                  <dt className="font-semibold text-ink">{item.title}</dt>
                   <dd className="text-ink-soft">{item.body}</dd>
                 </div>
               ))}
             </dl>
+            <p className="mt-5 text-sm">
+              <Link href={renovation.includes.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {renovation.includes.pricingLinkLabel} →
+              </Link>
+            </p>
           </div>
         </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{renovation.why.title}</h2>
-        <p className={body}>{renovation.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {renovation.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{renovation.why.close}</p>
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{renovation.pricing.title}</h2>
-        <p className={body}>{renovation.pricing.intro}</p>
-        <DataTable
-          caption={renovation.pricing.title}
-          columns={renovation.pricing.columns}
-          rows={renovation.pricing.items.map((item) => [item.title, item.body])}
-        />
       </Section>
 
       <Section>
@@ -365,25 +396,6 @@ export function RenovationView() {
             <p className={body}>{renovation.coverage.note}</p>
           </div>
           <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{renovation.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {renovation.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
         </div>
       </Section>
 
@@ -396,7 +408,7 @@ export function RenovationView() {
 
       <RelatedLinks cluster="residential" excludePath="/renovation-estimating-services/" />
 
-      <Section>
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{renovation.finalCta.title}</h2>
