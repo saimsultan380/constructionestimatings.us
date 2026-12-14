@@ -1,15 +1,15 @@
 import { homepage } from "@/content/homepage";
 
-/** About page copy is composed only from homepage content — no invented claims. */
+/** About page copy is composed only from homepage content, no invented claims. */
 export const about = {
   seo: {
-    title: "About Construction Estimatings",
+    title: "About Construction Estimations",
     description: homepage.footer.description,
     path: "/about/",
   },
   hero: {
     eyebrow: "About",
-    title: "About Construction Estimatings",
+    title: "About Construction Estimations",
     body: homepage.hero.body,
     note: homepage.hero.note,
     trust: homepage.hero.trust,

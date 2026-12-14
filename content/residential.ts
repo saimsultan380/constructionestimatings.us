@@ -7,7 +7,7 @@ export const residential = {
   },
   hero: {
     title: "Residential Estimating Services for Builders and Remodelers Who Quote Fast",
-    body: "Construction Estimatings prices custom homes, additions, and remodels line by line, so you can quote clients with confidence. Home builders, remodelers, and general contractors use our residential takeoff and estimating services to win more jobs without adding payroll.",
+    body: "Construction Estimations prices custom homes, additions, and remodels line by line, so you can quote clients with confidence. Home builders, remodelers, and general contractors use our residential takeoff and estimating services to win more jobs without adding payroll.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
       { value: "50 states", label: "covered remotely" },
@@ -22,7 +22,7 @@ export const residential = {
     title: "What Our Residential Estimating Services Cover",
     paragraphs: [
       "Residential estimating services turn your home plans and finish selections into measured quantities and a priced, itemized estimate. A residential construction estimator reviews the drawings, runs the takeoff for every trade, applies local labor and material costs, and delivers numbers you can quote, order from, and build to.",
-      "Construction Estimatings supports home builders, remodelers, and contractors who need residential construction estimating on a deadline. Our home estimating services cover home building estimating from site work to finishes, so you take on more projects without hiring another estimator.",
+      "Construction Estimations supports home builders, remodelers, and contractors who need residential construction estimating on a deadline. Our home estimating services cover home building estimating from site work to finishes, so you take on more projects without hiring another estimator.",
     ],
   },
   failures: {
@@ -303,7 +303,7 @@ export const residential = {
       {
         question: "How much do residential estimating services cost?",
         answer:
-          "Cost depends on home size, number of trades, plan completeness, and your quote deadline. Construction Estimatings gives you a free quote before any work starts, so you see the price first.",
+          "Cost depends on home size, number of trades, plan completeness, and your quote deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first.",
       },
       {
         question: "How long does a residential construction estimate take?",

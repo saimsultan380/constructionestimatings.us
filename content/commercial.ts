@@ -7,7 +7,7 @@ export const commercial = {
   },
   hero: {
     title: "Commercial Estimating Services That Get You Bid-Ready in 24 to 48 Hours",
-    body: "Construction Estimatings prices commercial projects by CSI division, with a second estimator checking every estimate. Upload your plans, see your free quote first, and bid with numbers you can defend.",
+    body: "Construction Estimations prices commercial projects by CSI division, with a second estimator checking every estimate. Upload your plans, see your free quote first, and bid with numbers you can defend.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
       { value: "50 states", label: "covered remotely" },
@@ -22,7 +22,7 @@ export const commercial = {
     title: "What Our Commercial Estimating Services Cover",
     paragraphs: [
       "Commercial estimating services measure and price every scope in a commercial building, from site and structure to interiors and MEP. A commercial estimator reviews drawings and specs, completes the takeoff by CSI division, and delivers an itemized estimate your team can bid from.",
-      "Construction Estimatings supports general contractors, subcontractors, and developers who want commercial construction estimates without adding payroll. Our commercial takeoff services and bid estimates are built for deadlines, so you can say yes to more commercial bids.",
+      "Construction Estimations supports general contractors, subcontractors, and developers who want commercial construction estimates without adding payroll. Our commercial takeoff services and bid estimates are built for deadlines, so you can say yes to more commercial bids.",
     ],
   },
   failures: {
@@ -295,7 +295,7 @@ export const commercial = {
       {
         question: "How much do commercial estimating services cost?",
         answer:
-          "Cost depends on building size, number of trades, drawing completeness, and your deadline. Construction Estimatings gives you a free quote before any work starts, so you see the price first.",
+          "Cost depends on building size, number of trades, drawing completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first.",
       },
       {
         question: "How long does a commercial construction estimate take?",
@@ -326,7 +326,7 @@ export const commercial = {
   },
   finalCta: {
     title: "Price Your Next Commercial Bid With Confidence",
-    body: "Upload your plans to Construction Estimatings for commercial estimating services with a free quote before work starts.",
+    body: "Upload your plans to Construction Estimations for commercial estimating services with a free quote before work starts.",
     primaryCta: "Upload Commercial Plans",
     secondaryCta: "Request My Free Quote",
     note: "NDA on request. Approve only if the quote fits.",

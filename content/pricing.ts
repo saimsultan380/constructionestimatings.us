@@ -11,7 +11,7 @@ export const pricing = {
     stats: [
       { value: "$0", label: "free quote before work starts" },
       { value: "24 to 48 hrs", label: "standard estimate delivery" },
-      { value: "100%", label: "money-back accuracy guarantee" },
+      { value: "2-Step", label: "senior estimator review" },
       { value: "50 States", label: "ZIP-code localized rates" },
     ],
     primaryCta: "Upload Plans for Free Quote",
@@ -101,7 +101,7 @@ export const pricing = {
     intro: "Why modern contractors outsource estimating rather than carrying permanent overhead.",
     columns: ["Comparison criteria", "Full-time in-house estimator", "Construction Estimations on-demand"],
     rows: [
-      ["Annual base compensation", "$85,000 to $130,000+ base salary", "$0 base salary — pay only when you bid"],
+      ["Annual base compensation", "$85,000 to $130,000+ base salary", "$0 base salary, pay only when you bid"],
       ["Benefits, taxes, and 401(k)", "$20,000 to $35,000 annual overhead", "$0 benefits or employment tax burden"],
       ["Software licenses & workstations", "$3,000 to $6,000/yr per seat (Bluebeam, PlanSwift, RSMeans)", "Included free in our per-project fee"],
       ["Slow winter & downtime cost", "Full salary paid during seasonal bid slowdowns", "Zero cost when you are not bidding"],

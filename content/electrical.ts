@@ -1,6 +1,6 @@
 export const electrical = {
   seo: {
-    title: "Electrical Estimating Services | Electrical Takeoff Service in USA",
+    title: "Electrical Estimating Services | Electrical Takeoff USA",
     description:
       "Electrical estimating services and electrical takeoff services for contractors. Upload plans, get a free quote, and an itemized estimate in 24 to 48 hours.",
     path: "/electrical-estimating-services/",
