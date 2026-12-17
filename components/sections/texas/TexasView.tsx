@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { statePageHref } from "@/lib/internal-links";
 import { texas } from "@/content/texas";
-import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
@@ -25,7 +24,7 @@ function DataTable({
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-surface-tint">
             <tr>
@@ -83,7 +82,7 @@ export function TexasView() {
                 {texas.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{texas.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{texas.hero.note}</p>
             <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {texas.hero.stats.map((stat) => (
                 <div key={stat.label} className="border-t border-line pt-3">
@@ -111,58 +110,83 @@ export function TexasView() {
       </Section>
 
       <Section tint>
+        <h2 className={heading}>{texas.locationPricing.title}</h2>
+        <p className={body}>{texas.locationPricing.intro}</p>
+        <DataTable
+          caption={texas.locationPricing.title}
+          columns={texas.locationPricing.columns}
+          rows={texas.locationPricing.rows}
+        />
+      </Section>
+
+      <Section>
+        <h2 className={heading}>{texas.serviceTypes.title}</h2>
+        <p className={body}>{texas.serviceTypes.intro}</p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {texas.serviceTypes.cards.map((card) => (
+            <Link
+              key={card.href}
+              href={card.href}
+              className="group rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)] transition hover:border-brand"
+            >
+              <h3 className="font-heading text-base font-semibold text-ink group-hover:text-brand-strong">
+                {card.title}
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{card.body}</p>
+            </Link>
+          ))}
+        </div>
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{texas.trades.title}</h2>
+        <p className={body}>{texas.trades.intro}</p>
+        <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-3 lg:grid-cols-4">
+          {texas.trades.items.map((trade) => (
+            <li key={trade.href} className="border-b border-line py-2.5 text-sm">
+              <Link href={trade.href} className="font-medium text-ink hover:text-brand-strong hover:underline">
+                {trade.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section>
         <h2 className={heading}>{texas.snapshot.title}</h2>
         <p className={body}>{texas.snapshot.intro}</p>
         <DataTable caption={texas.snapshot.title} columns={texas.snapshot.columns} rows={texas.snapshot.rows} />
       </Section>
 
-      <Section>
-        <h2 className={heading}>{texas.localImpact.title}</h2>
-        <p className={body}>{texas.localImpact.intro}</p>
-        <DataTable caption={texas.localImpact.title} columns={texas.localImpact.columns} rows={texas.localImpact.rows} />
-      </Section>
-
       <Section tint>
-        <h2 className={heading}>{texas.services.title}</h2>
-        <p className={body}>{texas.services.intro}</p>
-        <div className="mt-10 grid gap-10 md:grid-cols-3">
-          {texas.services.groups.map((group) => (
-            <div key={group.label}>
-              <h3 className="font-heading text-lg font-semibold">{group.label}</h3>
-              <ul className="mt-4 space-y-2">
-                {group.links.map((link) => (
-                  <li key={link.href}>
-                    <Link href={link.href} className="text-sm text-ink hover:text-brand-strong hover:underline">
-                      {link.title}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+        <h2 className={heading}>{texas.projects.title}</h2>
+        <p className={body}>{texas.projects.intro}</p>
+        <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {texas.projects.groups.map((group) => (
+            <li key={group.title} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-base font-semibold text-ink">{group.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{group.body}</p>
+            </li>
           ))}
-        </div>
+        </ul>
       </Section>
-
-      <AreaBriefs {...texas.briefs} />
 
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
             <h2 className={heading}>{texas.cities.title}</h2>
             <p className={body}>{texas.cities.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
+            <ul className="mt-8 grid gap-4 sm:grid-cols-2">
               {texas.cities.items.map((city) => (
-                <li key={city.name} className="border-b border-line py-2 text-sm text-ink">
-                  {"href" in city && city.href ? (
-                    <Link href={city.href} className="font-semibold hover:text-brand-strong hover:underline">
-                      {city.name}
-                    </Link>
-                  ) : (
-                    city.name
-                  )}
+                <li key={city.href} className="rounded-xl border border-line bg-surface p-4 shadow-[var(--shadow)]">
+                  <Link href={city.href} className="font-heading text-base font-semibold text-brand-strong hover:underline">
+                    {city.name} →
+                  </Link>
+                  <p className="mt-1 text-sm text-ink-soft">{city.note}</p>
                 </li>
               ))}
             </ul>
+            <p className="mt-6 text-sm leading-6 text-ink-soft">{texas.cities.otherRegionsNote}</p>
           </div>
           <FramedImage
             section="texas"
@@ -175,102 +199,105 @@ export function TexasView() {
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{texas.projects.title}</h2>
-        <p className={body}>{texas.projects.intro}</p>
-        <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {texas.projects.groups.map((group) => (
-            <li key={group.title} className="border-t border-line pt-4">
-              <p className="font-heading text-base font-semibold text-ink">{group.title}</p>
-              <p className="mt-2 text-sm text-ink-soft">{group.body}</p>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
-      <Section>
         <h2 className={heading}>{texas.steps.title}</h2>
         <p className={body}>{texas.steps.intro}</p>
         <ol className="mt-8 grid gap-6 md:grid-cols-3">
-          {texas.steps.items.map((item, index) => (
-            <li key={item.title} className="border-t border-line pt-4">
-              <p className="text-sm font-semibold text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-lg font-semibold">{item.title}</h3>
+          {texas.steps.items.map((item) => (
+            <li key={item.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{item.title}</h3>
               <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
             </li>
           ))}
         </ol>
         <div className="mt-10 flex flex-wrap items-center gap-4">
-          <p className="font-heading text-lg font-semibold">{texas.steps.prompt}</p>
+          <p className="font-heading text-lg font-semibold text-ink">{texas.steps.prompt}</p>
           <Button href="#upload">{texas.steps.cta}</Button>
         </div>
       </Section>
 
-      <Section tint>
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <h2 className={heading}>{texas.start.title}</h2>
-            <p className={body}>{texas.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{texas.start.drawingsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {texas.start.drawings.map((item) => (
+            <h2 className={heading}>{texas.documentsAndDeliverables.startTitle}</h2>
+            <p className={body}>{texas.documentsAndDeliverables.startIntro}</p>
+            <h3 className="mt-6 font-heading text-lg font-semibold">{texas.documentsAndDeliverables.drawingsLabel}</h3>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-soft">
+              {texas.documentsAndDeliverables.drawings.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{texas.start.detailsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {texas.start.details.map((item) => (
+            <h3 className="mt-6 font-heading text-lg font-semibold">{texas.documentsAndDeliverables.detailsLabel}</h3>
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-ink-soft">
+              {texas.documentsAndDeliverables.details.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
           </div>
           <div>
-            <h2 className={heading}>{texas.pricing.title}</h2>
-            <p className={body}>{texas.pricing.intro}</p>
-            <DataTable
-              caption={texas.pricing.title}
-              columns={texas.pricing.columns}
-              rows={texas.pricing.items.map((item) => [item.title, item.body])}
-            />
+            <h2 className={heading}>{texas.documentsAndDeliverables.deliverablesTitle}</h2>
+            <p className={body}>{texas.documentsAndDeliverables.deliverablesIntro}</p>
+            <dl className="mt-6 border-t border-line">
+              {texas.documentsAndDeliverables.deliverables.map((item) => (
+                <div key={item.title} className="border-b border-line py-3">
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="mt-1 text-sm text-ink-soft">{item.body}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
       </Section>
 
-      <Section>
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{texas.nearby.title}</h2>
-            <p className={body}>{texas.nearby.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3">
-              {texas.nearby.items.map((item) => {
-                const href = statePageHref(item);
+            <h2 className={heading}>{texas.pricingAndNearby.pricingTitle}</h2>
+            <p className={body}>{texas.pricingAndNearby.pricingIntro}</p>
+            <DataTable
+              caption={texas.pricingAndNearby.pricingTitle}
+              columns={texas.pricingAndNearby.columns}
+              rows={texas.pricingAndNearby.rows}
+            />
+            <p className="mt-5 text-sm">
+              <Link href={texas.pricingAndNearby.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {texas.pricingAndNearby.pricingLinkLabel} →
+              </Link>
+            </p>
+          </div>
+          <div className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{texas.pricingAndNearby.nearbyTitle}</h2>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{texas.pricingAndNearby.nearbyIntro}</p>
+            <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-2">
+              {texas.pricingAndNearby.nearbyStates.map((st) => {
+                const href = statePageHref(st);
                 return (
-                  <li key={item} className="border-b border-line py-2 text-sm text-ink">
+                  <li key={st} className="border-b border-line py-2 text-sm text-ink">
                     {href ? (
                       <Link href={href} className="font-medium text-brand-strong hover:underline">
-                        {item}
+                        {st}
                       </Link>
                     ) : (
-                      item
+                      st
                     )}
                   </li>
                 );
               })}
             </ul>
-          </div>
-          <div className="mx-auto w-full max-w-[420px] lg:mx-0 lg:ml-auto">
-            <UsMap />
+            <div className="mt-6">
+              <UsMap />
+            </div>
           </div>
         </div>
       </Section>
 
-      <Section tint>
+      <Section>
         <h2 className={heading}>{texas.faq.title}</h2>
         <div className="mt-6">
           <TexasFaq />
         </div>
       </Section>
 
-      <Section id="upload">
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14">
           <div>
             <h2 className={heading}>{texas.finalCta.title}</h2>

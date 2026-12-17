@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { statePageHref } from "@/lib/internal-links";
 import { ohio } from "@/content/ohio";
-import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
@@ -25,7 +24,7 @@ function DataTable({
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-surface-tint">
             <tr>
@@ -83,7 +82,7 @@ export function OhioView() {
                 {ohio.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{ohio.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{ohio.hero.note}</p>
             <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {ohio.hero.stats.map((stat) => (
                 <div key={stat.label} className="border-t border-line pt-3">
@@ -106,33 +105,81 @@ export function OhioView() {
       </section>
 
       <Section>
-        <h2 className={heading}>{ohio.answer.title}</h2>
-        <p className={body}>{ohio.answer.body}</p>
+        <h2 className={heading}>{ohio.includes.title}</h2>
+        <p className={body}>{ohio.includes.answer}</p>
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{ohio.snapshot.title}</h2>
-        <p className={body}>{ohio.snapshot.intro}</p>
-        <DataTable caption={ohio.snapshot.title} columns={ohio.snapshot.columns} rows={ohio.snapshot.rows} />
+        <h2 className={heading}>{ohio.locationFactors.title}</h2>
+        <p className={body}>{ohio.locationFactors.intro}</p>
+        <DataTable
+          caption={ohio.locationFactors.title}
+          columns={ohio.locationFactors.columns}
+          rows={ohio.locationFactors.rows}
+        />
       </Section>
 
       <Section>
-        <h2 className={heading}>{ohio.localImpact.title}</h2>
-        <p className={body}>{ohio.localImpact.intro}</p>
-        <DataTable caption={ohio.localImpact.title} columns={ohio.localImpact.columns} rows={ohio.localImpact.rows} />
+        <h2 className={heading}>{ohio.codesAndWages.title}</h2>
+        <p className={body}>{ohio.codesAndWages.intro}</p>
+        <DataTable
+          caption={ohio.codesAndWages.title}
+          columns={ohio.codesAndWages.columns}
+          rows={ohio.codesAndWages.rows}
+        />
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{ohio.services.title}</h2>
-        <p className={body}>{ohio.services.intro}</p>
+        <h2 className={heading}>{ohio.icfSection.title}</h2>
+        <p className={body}>{ohio.icfSection.intro}</p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {ohio.icfSection.items.map((item) => (
+            <div key={item.label} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-base font-semibold text-ink">{item.label}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{item.detail}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-5 text-sm text-ink-soft">{ohio.icfSection.note}</p>
+        <div className="mt-4 flex flex-wrap gap-6 text-sm">
+          {ohio.icfSection.links.map((l) => (
+            <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
+              {l.label} →
+            </Link>
+          ))}
+        </div>
+      </Section>
+
+      <Section>
+        <h2 className={heading}>{ohio.projectTypes.title}</h2>
+        <p className={body}>{ohio.projectTypes.intro}</p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {ohio.projectTypes.cards.map((card) => (
+            <Link
+              key={card.href}
+              href={card.href}
+              className="group rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)] transition hover:border-brand"
+            >
+              <h3 className="font-heading text-lg font-semibold text-ink group-hover:text-brand-strong">
+                {card.title}
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{card.body}</p>
+            </Link>
+          ))}
+        </div>
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{ohio.trades.title}</h2>
+        <p className={body}>{ohio.trades.intro}</p>
         <div className="mt-10 grid gap-10 md:grid-cols-3">
-          {ohio.services.groups.map((group) => (
+          {ohio.trades.groups.map((group) => (
             <div key={group.label}>
-              <h3 className="font-heading text-lg font-semibold">{group.label}</h3>
+              <h3 className="font-heading text-lg font-semibold text-ink">{group.label}</h3>
               <ul className="mt-4 space-y-2">
                 {group.links.map((link) => (
-                  <li key={link.href}>
-                    <Link href={link.href} className="text-sm text-ink hover:text-brand-strong hover:underline">
+                  <li key={link.href} className="border-b border-line pb-2">
+                    <Link href={link.href} className="text-sm font-medium text-ink hover:text-brand-strong hover:underline">
                       {link.title}
                     </Link>
                   </li>
@@ -143,20 +190,25 @@ export function OhioView() {
         </div>
       </Section>
 
-      <AreaBriefs {...ohio.briefs} />
-
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{ohio.cities.title}</h2>
-            <p className={body}>{ohio.cities.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
-              {ohio.cities.items.map((city) => (
-                <li key={city} className="border-b border-line py-2 text-sm text-ink">
-                  {city}
-                </li>
+            <h2 className={heading}>{ohio.regions.title}</h2>
+            <p className={body}>{ohio.regions.intro}</p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-3">
+              {ohio.regions.groups.map((group) => (
+                <div key={group.region} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+                  <h3 className="font-heading text-base font-semibold text-ink">{group.region}</h3>
+                  <ul className="mt-3 space-y-1.5 border-t border-line pt-3">
+                    {group.cities.map((city) => (
+                      <li key={city} className="text-sm text-ink-soft">
+                        {city}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
           <FramedImage
             section="ohio"
@@ -169,62 +221,35 @@ export function OhioView() {
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{ohio.projects.title}</h2>
-        <p className={body}>{ohio.projects.intro}</p>
-        <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {ohio.projects.groups.map((group) => (
-            <li key={group.title} className="border-t border-line pt-4">
-              <p className="font-heading text-base font-semibold text-ink">{group.title}</p>
-              <p className="mt-2 text-sm text-ink-soft">{group.body}</p>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{ohio.steps.title}</h2>
-        <p className={body}>{ohio.steps.intro}</p>
+        <h2 className={heading}>{ohio.deliverablesAndProcess.processTitle}</h2>
         <ol className="mt-8 grid gap-6 md:grid-cols-3">
-          {ohio.steps.items.map((item, index) => (
-            <li key={item.title} className="border-t border-line pt-4">
-              <p className="text-sm font-semibold text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-lg font-semibold">{item.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
+          {ohio.deliverablesAndProcess.steps.map((step) => (
+            <li key={step.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{step.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{step.body}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-10 flex flex-wrap items-center gap-4">
-          <p className="font-heading text-lg font-semibold">{ohio.steps.prompt}</p>
-          <Button href="#upload">{ohio.steps.cta}</Button>
-        </div>
-      </Section>
 
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <h2 className={heading}>{ohio.start.title}</h2>
-            <p className={body}>{ohio.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{ohio.start.drawingsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {ohio.start.drawings.map((item) => (
-                <li key={item}>{item}</li>
+            <h2 className={heading}>{ohio.deliverablesAndProcess.receiveTitle}</h2>
+            <dl className="mt-6 border-t border-line">
+              {ohio.deliverablesAndProcess.deliverables.map((item) => (
+                <div key={item.title} className="border-b border-line py-3">
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="mt-1 text-sm text-ink-soft">{item.body}</dd>
+                </div>
               ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{ohio.start.detailsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {ohio.start.details.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+            </dl>
           </div>
           <div>
-            <h2 className={heading}>{ohio.pricing.title}</h2>
-            <p className={body}>{ohio.pricing.intro}</p>
-            <DataTable
-              caption={ohio.pricing.title}
-              columns={ohio.pricing.columns}
-              rows={ohio.pricing.items.map((item) => [item.title, item.body])}
-            />
+            <h2 className={heading}>{ohio.deliverablesAndProcess.sendTitle}</h2>
+            <ul className="mt-6 list-disc space-y-3 pl-5 text-sm leading-6 text-ink-soft">
+              {ohio.deliverablesAndProcess.sendItems.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
           </div>
         </div>
       </Section>
@@ -232,27 +257,41 @@ export function OhioView() {
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{ohio.nearby.title}</h2>
-            <p className={body}>{ohio.nearby.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3">
-              {ohio.nearby.items.map((item) => {
-                const href = statePageHref(item);
+            <h2 className={heading}>{ohio.pricingAndNearby.pricingTitle}</h2>
+            <p className={body}>{ohio.pricingAndNearby.pricingIntro}</p>
+            <DataTable
+              caption={ohio.pricingAndNearby.pricingTitle}
+              columns={ohio.pricingAndNearby.columns}
+              rows={ohio.pricingAndNearby.rows}
+            />
+            <p className="mt-5 text-sm">
+              <Link href={ohio.pricingAndNearby.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {ohio.pricingAndNearby.pricingLinkLabel} →
+              </Link>
+            </p>
+          </div>
+          <div className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{ohio.pricingAndNearby.nearbyTitle}</h2>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{ohio.pricingAndNearby.nearbyIntro}</p>
+            <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-2">
+              {ohio.pricingAndNearby.nearbyStates.map((st) => {
+                const href = statePageHref(st);
                 return (
-                  <li key={item} className="border-b border-line py-2 text-sm text-ink">
+                  <li key={st} className="border-b border-line py-2 text-sm text-ink">
                     {href ? (
                       <Link href={href} className="font-medium text-brand-strong hover:underline">
-                        {item}
+                        {st}
                       </Link>
                     ) : (
-                      item
+                      st
                     )}
                   </li>
                 );
               })}
             </ul>
-          </div>
-          <div className="mx-auto w-full max-w-[420px] lg:mx-0 lg:ml-auto">
-            <UsMap />
+            <div className="mt-6">
+              <UsMap />
+            </div>
           </div>
         </div>
       </Section>

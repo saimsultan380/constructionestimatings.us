@@ -1,0 +1,15 @@
+PRIMARY KEYWORD:
+pennsylvania construction estimating services
+
+INCLUDED MAIN & SUPPORTING KEYWORDS:
+construction estimating services pennsylvania
+construction estimator pennsylvania
+pennsylvania construction takeoff services
+commercial takeoff services
+professional takeoff services
+commercial construction takeoff services
+contractor estimating services
+
+EXCLUDED KEYWORDS:
+compiles accurate estimates for associated construction works (awkward / mismatched informational query)
+philadelphia / pittsburgh / allentown city clusters (kept separate for city ownership)

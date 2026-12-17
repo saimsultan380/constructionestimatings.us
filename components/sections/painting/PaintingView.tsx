@@ -5,7 +5,6 @@ import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
-import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PaintingFaq } from "@/components/sections/painting/PaintingFaq";
 
@@ -112,15 +111,24 @@ export function PaintingView() {
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <h2 className={heading}>{painting.overview.title}</h2>
-            <p className={body}>{painting.overview.paragraphs[0]}</p>
-            <p className={body}>{painting.overview.paragraphs[1]}</p>
-            <div className="mt-6 flex flex-wrap gap-5 text-sm">
-              {painting.overview.links.map((l) => (
-                <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
-                  {l.label} →
-                </Link>
-              ))}
-            </div>
+            <p className={body}>
+              Bidding paint jobs from gross floor-area rules of thumb hides the exact variables that make or break margin: 18-foot lobby ceilings, porous split-face CMU requiring heavy block filler, exposed open-web joists and fluted metal deck, multi-color accent walls, and hollow-metal door frames. Our commercial painting estimators cross-reference architectural floor plans, reflected ceiling plans, interior and exterior elevations, door schedules, and{" "}
+              <Link href="/drywall-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                drywall and room finish schedules
+              </Link>{" "}
+              so every paintable surface is tied to its specified coating system.
+            </p>
+            <p className={body}>
+              Whether you need a fast quantity-only paint takeoff service for new builds or full cost estimating for{" "}
+              <Link href="/renovation-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                interior and exterior renovation scopes
+              </Link>{" "}
+              with prep hours, lift access,{" "}
+              <Link href="/waterproofing-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                waterproofing sealers
+              </Link>
+              , and ZIP-code material pricing, every spreadsheet keeps net measured areas separate from waste, touch-up, and surface-prep allowances.
+            </p>
           </div>
           <FramedImage
             section="painting"
@@ -139,15 +147,22 @@ export function PaintingView() {
           {painting.scopes.groups.map((g) => (
             <article key={g.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
               <h3 className="font-heading text-lg font-semibold text-ink">{g.heading}</h3>
-              <p className="mt-3 text-sm leading-6 text-ink-soft">{g.body}</p>
+              {g.heading === "Primers, Architectural Finishes & Protective Coatings" ? (
+                <p className="mt-3 text-sm leading-6 text-ink-soft">
+                  PVA drywall primers, masonry block fillers, stain-blockers, rust-inhibitive primers, acrylic/latex finishes (flat to gloss), alkyd/waterborne enamels, direct-to-metal (DTM), high-build elastomerics, two-part epoxies, aliphatic polyurethanes, zinc-rich primers, anti-graffiti coatings, concrete floor sealers (distinct from{" "}
+                  <Link href="/flooring-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                    flooring takeoffs
+                  </Link>
+                  ), and specified intumescent coatings (separate from{" "}
+                  <Link href="/fireproofing-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                    structural fireproofing
+                  </Link>
+                  ).
+                </p>
+              ) : (
+                <p className="mt-3 text-sm leading-6 text-ink-soft">{g.body}</p>
+              )}
             </article>
-          ))}
-        </div>
-        <div className="mt-6 flex flex-wrap gap-6 text-sm">
-          {painting.scopes.specialtyLinks.map((l) => (
-            <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
-              {l.label} →
-            </Link>
           ))}
         </div>
       </Section>
@@ -193,19 +208,18 @@ export function PaintingView() {
 
       <Section tint>
         <h2 className={heading}>{painting.takeoffVsEstimate.title}</h2>
-        <p className={body}>{painting.takeoffVsEstimate.intro}</p>
+        <p className={body}>
+          Order a quantity-only{" "}
+          <Link href="/construction-takeoff-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+            construction takeoff service
+          </Link>{" "}
+          when your estimating team wants to apply internal production rates and paint-store contract pricing, or choose a full painting cost estimate for complete material, labor, and equipment pricing.
+        </p>
         <DataTable
           caption={painting.takeoffVsEstimate.title}
           columns={painting.takeoffVsEstimate.columns}
           rows={painting.takeoffVsEstimate.rows}
         />
-        <div className="mt-6 flex flex-wrap gap-6 text-sm">
-          {painting.takeoffVsEstimate.links.map((l) => (
-            <Link key={l.href} href={l.href} className="font-semibold text-brand-strong hover:underline">
-              {l.label} →
-            </Link>
-          ))}
-        </div>
       </Section>
 
       <Section>
@@ -272,17 +286,18 @@ export function PaintingView() {
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{painting.pricingAndCoverage.pricingTitle}</h2>
-            <p className={body}>{painting.pricingAndCoverage.pricingIntro}</p>
+            <p className={body}>
+              Every submission receives a free quote before work starts. Fees follow our{" "}
+              <Link href="/pricing/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                transparent per-project and monthly pricing
+              </Link>{" "}
+              based on drawing volume and finish complexity rather than a percentage of your painting bid.
+            </p>
             <DataTable
               caption={painting.pricingAndCoverage.pricingTitle}
               columns={["Quote factor", "How it affects turnaround & fee"]}
               rows={painting.pricingAndCoverage.factors}
             />
-            <p className="mt-5 text-sm">
-              <Link href={painting.pricingAndCoverage.pricingHref} className="font-semibold text-brand-strong hover:underline">
-                {painting.pricingAndCoverage.pricingLinkLabel} →
-              </Link>
-            </p>
           </div>
           <div className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
             <h2 className="font-heading text-2xl font-semibold text-ink">{painting.pricingAndCoverage.coverageTitle}</h2>
@@ -301,9 +316,7 @@ export function PaintingView() {
         </div>
       </Section>
 
-      <RelatedLinks cluster="envelope" excludePath="/painting-estimating-services/" />
-
-      <Section tint id="upload">
+      <Section id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{painting.finalCta.title}</h2>

@@ -1,0 +1,14 @@
+PRIMARY KEYWORD:
+ohio construction estimating services
+
+INCLUDED MAIN & SUPPORTING KEYWORDS:
+construction estimating services ohio
+estimating service
+icf construction quote ohio
+commercial estimating services
+residential estimating services
+construction takeoff services
+
+EXCLUDED KEYWORDS:
+international estimating (irrelevant to Ohio statewide intent)
+cost estimating firms / near me (handled via Cleveland city ownership & remote ZIP-code model)

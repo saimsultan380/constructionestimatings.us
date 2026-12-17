@@ -1,140 +1,272 @@
-import { stateBriefs } from "@/content/area-shared";
-
 export const illinois = {
   seo: {
-    title: "Construction Estimating Services Illinois | Free Quote",
+    title: "Illinois Construction Estimating Services | Free Quote",
     description:
-      "Construction estimating services Illinois contractors use for takeoffs and bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
+      "Illinois construction estimating services for Chicago and statewide bids. Upload your PDF plans for ZIP-code pricing and a free quote before any work starts.",
     path: "/illinois-construction-estimating-services/",
   },
   hero: {
-    title: "Construction Estimating Services Illinois Contractors Use for Bid Day",
-    body: "We measure your drawings and price labor and material to the Illinois ZIP code on the bid. Contractors across Chicago, the suburbs, Rockford, Peoria, and Springfield upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    title: "Illinois Construction Estimating Services for Contractor Bids",
+    body: "Send your plans, project ZIP code, and bid date. We measure your scope and prepare itemized labor and material estimates using your project details and local pricing inputs. Get a free quote before work starts.",
     stats: [
-      { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "ZIP rates", label: "priced to your Illinois market" },
-      { value: "All metros", label: "served remotely statewide" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "24 to 48 hrs", label: "most complete plan sets" },
+      { value: "50 states", label: "remote estimating coverage" },
+      { value: "ZIP-code pricing", label: "local project cost basis" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Illinois Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate from plans. We do not pull permits, hold an Illinois trade license, or claim an Illinois office.",
+    note: "Free quote before work starts. NDA on request. Approve only if the quote fits. We estimate from plans and do not pull permits or hold Illinois trade licenses.",
   },
-  answer: {
-    title: "Quick Answer: How Construction Estimating Services Illinois Bids Get Priced",
-    body: "Construction estimating services Illinois contractors order start with a digital takeoff, then apply local rates for the project ZIP code. Chicago code notes and public wage schedules are used when the documents require them. You get a free quote first, then Excel and PDF files.",
+  includes: {
+    title: "What Illinois Construction Estimating Services Include",
+    answer:
+      "Illinois construction estimating services from Construction Estimations give general contractors, builders, and trade subcontractors measured material takeoffs, localized labor and material cost breakdowns, marked-up PDF plan sheets, and written scope assumptions. You approve a free upfront quote before we begin, and a second estimator verifies every file.",
   },
-  snapshot: {
-    title: "Illinois Estimating Snapshot: Energy Code, Chicago Rules, and Wages",
-    intro: "Illinois energy rules, Chicago amendments, and prevailing wage change the estimate.",
-    columns: ["Factor", "What applies in Illinois", "Why it matters for estimates"],
+  regionalCost: {
+    title: "Chicago vs. Rockford: Why Illinois Project Costs Need Local Inputs",
+    intro:
+      "A Loop commercial fit-out and a Rockford or downstate industrial shell do not price identically. Rather than inventing a static cost-index percentage, we adjust your estimate for the concrete cost drivers tied to your project ZIP code and bid documents.",
+    columns: ["Cost driver", "Chicago & Collar Metro considerations", "Rockford & Downstate considerations"],
     rows: [
-      ["Energy code", "The Illinois Energy Conservation Code is based on the 2021 IECC and took effect January 1, 2024. Locals may not set a weaker or stronger residential energy standard than the state code.", "Insulation and HVAC lines follow the 2021-based state energy rules unless the set says otherwise"],
-      ["Climate zones", "Illinois spans IECC zones 4 and 5. Northern Illinois, including Chicago, is generally zone 5.", "Envelope quantities follow the zone on the energy notes"],
-      ["Chicago building code", "The City of Chicago adopts its own building code amendments. Suburban codes follow other editions.", "City of Chicago sheets need the Chicago notes, not a generic IBC assumption"],
-      ["Frost and wind", "Frost depth is significant. Lake-effect wind and snow show up on Chicago and North Shore roofs.", "Footing depth and roof structure follow the structural notes"],
-      ["Licensing", "Illinois does not license general contractors statewide. Plumbers and roofers do need state licenses. Chicago and other cities register contractors locally.", "We estimate from drawings. Licenses stay with the contractor"],
-      ["Prevailing wage", "The Illinois Prevailing Wage Act requires prevailing wage on public works. Rates are set by locality and trade.", "Send the wage schedule with public bids"],
-      ["Permitting", "Chicago uses its own permit process. Other cities and counties administer their adopted codes.", "Missing city amendments slow the takeoff"],
-      ["Common project types", "High-rise and mid-rise, healthcare, schools, logistics, data centers, and industrial work.", "Union wage and city rules show up often on Chicago sets"],
+      [
+        "Labor & wage schedules",
+        "Union or project-labor agreements and Cook/collar county prevailing wage schedules frequently govern bid labor",
+        "County-specific Illinois Prevailing Wage schedules or open-shop crew rates apply per bid documents",
+      ],
+      [
+        "Site access & logistics",
+        "Tight urban footprints, alley staging, hoisting windows, and off-hours delivery add handling time",
+        "Open-site staging and highway access support different equipment and mobilization assumptions",
+      ],
+      [
+        "Material sourcing",
+        "Metro distributor density and urban delivery minimums affect quoted material pricing",
+        "Regional hauling distances and local supplier quotes shape delivered material rates",
+      ],
+      [
+        "Code & envelope details",
+        "City of Chicago Construction Codes and local amendments govern projects inside city limits",
+        "Municipal ordinances and state-mandated 2024 IECC energy rules govern assemblies outside Chicago",
+      ],
     ],
   },
-  localImpact: {
-    title: "How Illinois Conditions Change a Construction Estimate",
-    intro: "A Loop high-rise and a downstate warehouse do not share the same labor assumptions.",
-    columns: ["Local factor", "What we adjust"],
+  codesAndWages: {
+    title: "Illinois Building Codes, 2024 IECC Energy Code, and Prevailing Wage",
+    intro:
+      "Illinois pairs statewide statutory standards with local municipal code adoption. We price the exact assemblies and labor classifications documented in your plans and bid package.",
+    columns: ["Illinois requirement", "Verified basis to check", "Estimating impact"],
     rows: [
-      ["ZIP-code labor", "Crew rates follow the city and region, not a national average"],
-      ["Chicago amendments", "City-specific assemblies are used only when the sheets show them"],
-      ["Energy zone", "Insulation and HVAC follow zone 4 or 5 as shown"],
-      ["Frost depth", "Foundation scope follows the structural notes"],
-      ["Public wage schedules", "Illinois prevailing wage is used when the bid requires it"],
-      ["Material quotes", "Supplier pricing for the metro when you send quotes"],
+      [
+        "State & municipal building codes",
+        "Illinois Capital Development Board (CDB) rules set state facility baselines while municipalities adopt local codes and amendments",
+        "Always note the city or county jurisdiction so assemblies match local permit drawings",
+      ],
+      [
+        "Chicago Construction Codes",
+        "The City of Chicago enforces its own building, electrical, mechanical, plumbing, and rehabilitation code framework (separate from Cook County suburbs)",
+        "Chicago jobs are priced strictly from the Chicago permit sheets rather than generic IBC defaults",
+      ],
+      [
+        "Illinois Energy Conservation Code",
+        "Based on the 2024 IECC with Illinois amendments, effective November 30, 2025",
+        "Updates insulation R-values, air-barrier continuity, fenestration, and HVAC/lighting scope where governed by the 2024 cycle",
+      ],
+      [
+        "Winter frost & snow loads",
+        "Northern and Central Illinois projects carry significant frost depth and roof snow/wind criteria on structural drawings",
+        "Captures deeper footings, frost walls, snow-drift framing, and roof structural ties shown on plans",
+      ],
+      [
+        "Illinois Prevailing Wage Act",
+        "Illinois Department of Labor sets prevailing wage schedules by county and worker craft for covered public works",
+        "Send the county wage schedule or bid determination so we apply exact public-works labor rates",
+      ],
+      [
+        "Trade & city licensing",
+        "Illinois licenses plumbers and roofers statewide; Chicago and other cities require local contractor registration",
+        "We estimate remotely from drawings only and do not hold contractor licenses or pull permits",
+      ],
     ],
   },
-  services: {
-    title: "Construction Estimating Services Available for Illinois Projects",
-    intro: "Pick the service or trade page that matches the package you are bidding.",
+  projectTypes: {
+    title: "Commercial, Residential, and Industrial Estimating in Illinois",
+    intro: "Open the service hub that fits your Illinois project type or deliverable need.",
+    cards: [
+      {
+        title: "Commercial Estimating Services",
+        body: "Chicago high-rise and mid-rise interiors, suburban retail, schools, clinics, and municipal bids.",
+        href: "/commercial-estimating-service/",
+      },
+      {
+        title: "Residential & Home Estimating",
+        body: "Custom homes, suburban subdivisions, townhomes, and multifamily residential framing and finishes.",
+        href: "/residential-estimating-services/",
+      },
+      {
+        title: "Industrial & Data Center Estimating",
+        body: "Intermodal logistics warehouses, manufacturing plants, cold storage, and heavy concrete shells.",
+        href: "/industrial-estimating-services/",
+      },
+      {
+        title: "Renovation & Rehab Estimating",
+        body: "Historic masonry rehabs, office-to-residential conversions, and selective interior demolition scopes.",
+        href: "/renovation-estimating-services/",
+      },
+      {
+        title: "Construction Takeoff Services",
+        body: "Quantity-only material takeoffs in Excel and PDF ready for your supplier and sub quotes.",
+        href: "/construction-takeoff-services/",
+      },
+      {
+        title: "MEP Estimating Services",
+        body: "Mechanical piping, HVAC ductwork, electrical power/lighting, and plumbing riser takeoffs.",
+        href: "/mep-estimating-services/",
+      },
+    ],
+  },
+  trades: {
+    title: "Construction Trades and Quantity Takeoffs for Illinois Bids",
+    intro: "Order an estimate for a single division or select multiple trades organized cleanly by CSI MasterFormat.",
     groups: [
-      { label: "Project types", links: [{ title: "Commercial Estimating", href: "/commercial-estimating-service/" }, { title: "Residential Estimating", href: "/residential-estimating-services/" }, { title: "Industrial Estimating", href: "/industrial-estimating-services/" }, { title: "Renovation Estimating", href: "/renovation-estimating-services/" }] },
-      { label: "Takeoff and specialty", links: [{ title: "Construction Takeoff", href: "/construction-takeoff-services/" }, { title: "Blueprint Estimating", href: "/blueprint-estimating-services/" }, { title: "MEP Estimating", href: "/mep-estimating-services/" }, { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" }] },
-      { label: "Trades often bid in Illinois", links: [{ title: "Concrete Estimating", href: "/concrete-estimating-services/" }, { title: "Electrical Estimating", href: "/electrical-estimating-services/" }, { title: "HVAC Estimating", href: "/hvac-estimating-services/" }, { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" }, { title: "Roofing Estimating", href: "/roofing-estimating-services/" }, { title: "Sitework Estimating", href: "/sitework-estimating-services/" }] },
+      {
+        label: "Structure & Concrete",
+        links: [
+          { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
+          { title: "Rebar Estimating", href: "/rebar-estimating-services/" },
+          { title: "Masonry Estimating", href: "/masonry-estimating-services/" },
+          { title: "Framing Estimating", href: "/framing-estimating-services/" },
+          { title: "Lumber Takeoff Services", href: "/lumber-takeoff-services/" },
+          { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/" },
+        ],
+      },
+      {
+        label: "Envelope & Finishes",
+        links: [
+          { title: "Roofing Estimating", href: "/roofing-estimating-services/" },
+          { title: "Drywall Estimating", href: "/drywall-estimating-services/" },
+          { title: "Painting Estimating", href: "/painting-estimating-services/" },
+          { title: "Insulation Estimating", href: "/insulation-estimating-services/" },
+          { title: "Waterproofing Estimating", href: "/waterproofing-estimating-services/" },
+          { title: "Flooring Estimating", href: "/flooring-estimating-services/" },
+        ],
+      },
+      {
+        label: "MEP & Sitework",
+        links: [
+          { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
+          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Mechanical Estimating", href: "/mechanical-estimating-services/" },
+          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Sitework Estimating", href: "/sitework-estimating-services/" },
+        ],
+      },
     ],
   },
-  briefs: stateBriefs("Illinois", [
-    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Chicago and suburban bids" },
-    { title: "MEP Estimating", href: "/mep-estimating-services/", note: "High-rise and plant systems" },
-    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Power, lighting, and gear" },
-    { title: "Plumbing Estimating", href: "/plumbing-estimating-services/", note: "Fixtures and piping" },
-    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Foundations and decks" },
-  ]),
-  cities: {
-    title: "Illinois Cities and Regions We Price Remotely",
-    intro: "Construction estimating services Illinois metros use the same remote workflow. City pages will link here as they publish.",
-    items: ["Chicago", "Aurora", "Naperville", "Joliet", "Rockford", "Springfield", "Elgin", "Peoria", "Champaign", "Waukegan", "Cicero", "Bloomington"],
-  },
-  projects: {
-    title: "Project Types Common on Illinois Bid Lists",
-    intro: "Chicago density and downstate industrial work need different sheets.",
+  regions: {
+    title: "Illinois Cities and Regions We Serve Remotely",
+    intro:
+      "We price projects across every Illinois ZIP code remotely without a local office. Submit plans from Chicago, collar counties, or downstate markets using the same streamlined workflow.",
     groups: [
-      { title: "High-rise and mid-rise", body: "Chicago cores, podiums, and renovations" },
-      { title: "Healthcare and labs", body: "hospitals, clinics, and research fit-outs" },
-      { title: "Schools and civic", body: "public packages with prevailing wage" },
-      { title: "Logistics", body: "intermodal and warehouse shells" },
-      { title: "Industrial", body: "plants and process support spaces" },
-      { title: "Suburban multifamily", body: "garden and mid-rise apartments" },
+      {
+        region: "Chicagoland & Collar Counties",
+        cities: ["Chicago", "Aurora", "Naperville", "Joliet", "Elgin", "Waukegan", "Cicero"],
+      },
+      {
+        region: "Northern & Central Illinois",
+        cities: ["Rockford", "Peoria", "Springfield", "Bloomington", "Champaign"],
+      },
+      {
+        region: "Metro East & Southern Illinois",
+        cities: ["Belleville", "Edwardsville", "O'Fallon", "Carbondale"],
+      },
     ],
   },
-  steps: {
-    title: "How Remote Estimating Works for Illinois Contractors",
-    intro: "Three steps take an Illinois plan set from upload to a bid-ready number.",
-    items: [
-      { title: "Upload and get your quote", body: "Send PDF or DWG plans with the project ZIP code and bid date. You get a free quote before work starts." },
-      { title: "Takeoff and Illinois pricing", body: "We measure the drawings and price material and labor with ZIP-code rates. Prevailing wage is used when your documents require it." },
-      { title: "Check and deliver", body: "A second estimator checks quantities and totals. You receive Excel and PDF files ready for bid day." },
+  deliverablesAndProcess: {
+    receiveTitle: "What Your Illinois Estimate Includes",
+    deliverables: [
+      { title: "Itemized Excel & PDF estimate", body: "Editable unit rates, quantities, crew hours, and separate overhead and profit lines." },
+      { title: "Marked-up plan sheets", body: "Color-coded PDF overlays confirming every wall, slab, fixture, and linear run measured." },
+      { title: "Assumptions & exclusions log", body: "Clear notes documenting energy-code assumptions, wage basis, and open RFIs." },
     ],
-    prompt: "Ready for an Illinois number? Upload your plans for a free quote.",
-    cta: "Get My Illinois Estimate",
-  },
-  start: {
-    title: "What We Need to Start an Illinois Estimate",
-    intro: "Send what you have. The quote confirms what can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: ["Plan set for the trades you want priced (PDF or DWG)", "Specifications, schedules, and addenda", "Chicago amendments or wage schedules when they apply"],
-    detailsLabel: "Project details",
-    details: ["Illinois ZIP code and bid due date", "Private or public work, and any wage schedule", "Your material quotes or labor rates, if you want them used"],
-  },
-  pricing: {
-    title: "Illinois Pricing and Turnaround",
-    intro: "You see the price first. Most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Sheet count and trades", body: "more scope means more measuring time" },
-      { title: "Plan completeness", body: "city amendments move faster when included" },
-      { title: "Public wage requirements", body: "Illinois prevailing wage adds pricing checks when required" },
-      { title: "Bid due date", body: "tell us when you upload" },
+    sendTitle: "How to Prepare Plans for an Illinois Estimate",
+    sendItems: [
+      "PDF or DWG architectural, structural, MEP, and civil drawings",
+      "Division specs, finish schedules, and issued addenda",
+      "Illinois ZIP code, bid date, and county prevailing-wage schedule when public work",
+    ],
+    processTitle: "How Our Remote Estimating Process Works",
+    steps: [
+      { title: "1. Submit plans for a free quote", body: "Upload drawings, ZIP code, and due date. We confirm fixed fee and schedule upfront." },
+      { title: "2. Measure scope & apply ZIP pricing", body: "We perform digital takeoffs and apply local Illinois pricing inputs or your quotes." },
+      { title: "3. Second-estimator check & delivery", body: "A senior estimator verifies quantities and totals before sending Excel, PDF, and markups." },
     ],
   },
-  nearby: {
-    title: "Nearby States Contractors Also Search",
-    intro: "Working across state lines? These markets often share crews and suppliers with Illinois.",
-    items: ["Indiana", "Wisconsin", "Missouri", "Iowa", "Northwest Indiana work", "St. Louis metro work"],
+  pricingAndNearby: {
+    pricingTitle: "Illinois Estimating Pricing and Turnaround",
+    pricingIntro:
+      "You approve a free fixed quote before estimating begins. Most estimates arrive in 24 to 48 hours; large Chicago high-rise sets or incomplete wage schedules take longer.",
+    columns: ["Quote factor", "Why it matters"],
+    rows: [
+      ["Sheet count & trade selection", "Single-trade takeoffs cost less than multi-division commercial bids"],
+      ["Plan & amendment clarity", "Complete Chicago or municipal schedules reduce clarification delays"],
+      ["Prevailing wage & union rules", "County wage tables add craft-by-craft labor verification"],
+      ["Bid due date", "Share your deadline on upload so we confirm capacity upfront"],
+    ],
+    pricingHref: "/pricing/",
+    pricingLinkLabel: "View Pricing & Monthly Plans",
+    nearbyTitle: "Nearby Midwest & National Markets",
+    nearbyIntro: "Working across state lines? We price projects remotely in all 50 states.",
+    nearbyStates: ["Ohio", "Pennsylvania", "Minnesota", "Indiana", "Wisconsin", "Missouri"],
   },
   faq: {
-    title: "Illinois Construction Estimating FAQs",
+    title: "Frequently Asked Questions About Illinois Estimating",
     items: [
-      { question: "Do you have an Illinois office for construction estimating services?", answer: "No. Construction estimating services Illinois contractors order are delivered online. ZIP-code pricing builds in local labor and material rates, so you do not need a local office." },
-      { question: "How much do construction estimating services cost in Illinois?", answer: "Cost depends on sheet count, trades, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts. The quote is free. The estimate is priced." },
-      { question: "How long does an Illinois takeoff take?", answer: "Most Illinois estimates are delivered in 24 to 48 hours. Large Chicago sets or incomplete wage schedules can take longer, so share your bid due date when you upload." },
-      { question: "Do you price Illinois prevailing wage?", answer: "Yes, when the bid documents require it. The Illinois Prevailing Wage Act applies to public works. Send the schedule, and those rates are used on the labor lines." },
-      { question: "Can Chicago and downstate contractors use the same workflow?", answer: "Yes. Upload the plan set with the project ZIP code. Chicago amendments are followed when they are on the drawings." },
-      { question: "Do you hold Illinois trade licenses or pull permits?", answer: "No. We estimate from documents. We do not pull permits or hold plumber, roofer, or city registrations for you." },
-      { question: "What file types can Illinois contractors upload?", answer: "PDF is most common. DWG and image plans are accepted when they are readable. Include specs and addenda when you have them." },
+      {
+        question: "What do Illinois construction estimating services include?",
+        answer:
+          "You receive digital quantity takeoffs, ZIP-code-based labor and material pricing, marked-up PDF plan sheets, an editable Excel estimate, a PDF summary, and an assumptions and exclusions log checked by a second estimator.",
+      },
+      {
+        question: "Do you provide construction estimating services in Chicago and downstate Illinois?",
+        answer:
+          "Yes, we serve Chicago, collar counties, Rockford, Peoria, Springfield, Champaign, and every Illinois ZIP code remotely. You upload plans and your ZIP code, and we apply local pricing inputs without needing a physical Illinois office.",
+      },
+      {
+        question: "How do Chicago building codes affect construction estimates?",
+        answer:
+          "Projects inside Chicago city limits follow the City of Chicago Construction Codes rather than standard suburban IBC editions. When you upload Chicago permit drawings, we itemize the exact assemblies and MEP details specified on those sheets.",
+      },
+      {
+        question: "Does your energy-code takeoff reflect the 2024 IECC Illinois update?",
+        answer:
+          "Yes, we note the Illinois Energy Conservation Code based on the 2024 IECC with Illinois amendments (effective November 30, 2025) and match insulation, glazing, and HVAC quantities to the energy forms on your drawing set.",
+      },
+      {
+        question: "Can you include Illinois prevailing wage in a public-works estimate?",
+        answer:
+          "Yes, send the applicable county Illinois Prevailing Wage Act schedule with your public-works bid package, and we apply those exact craft labor rates to your estimate.",
+      },
+      {
+        question: "What is the difference between a construction takeoff and a priced estimate?",
+        answer:
+          "A construction takeoff delivers measured quantities (SF, LF, CY, EA, tons) so you can apply your own rates. A priced estimate extends those quantities with ZIP-code material pricing, crew labor hours, and overhead and profit lines.",
+      },
+      {
+        question: "Do you provide free construction estimates in Illinois?",
+        answer:
+          "No, the upfront scope quote is free before work starts, while the completed takeoff or cost estimate is a paid service. You approve the fixed fee before we begin.",
+      },
+      {
+        question: "How long does an Illinois construction takeoff take, and do you hold Illinois licenses?",
+        answer:
+          "Most estimates deliver within 24 to 48 hours after quote approval, though large or incomplete sets take longer. We estimate from documents only and do not pull permits or hold Illinois roofing, plumbing, or municipal licenses.",
+      },
     ],
   },
   finalCta: {
-    title: "Get Your Illinois Bid Numbers Before the Deadline",
-    body: "Upload your plans to Construction Estimations for construction estimating services Illinois teams use with a free quote before work starts.",
+    title: "Get an Illinois Construction Estimate Ready for Your Bid",
+    body: "Upload your Illinois plans, specifications, and project ZIP code to Construction Estimations. Approve your free quote before work starts.",
     primaryCta: "Upload Illinois Plans",
     secondaryCta: "Request My Free Quote",
     note: "NDA on request. Approve only if the quote fits.",

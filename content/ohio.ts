@@ -1,180 +1,283 @@
-import { stateBriefs } from "@/content/area-shared";
-
 export const ohio = {
   seo: {
-    title: "Construction Estimating Services Ohio | Free Quote",
+    title: "Ohio Construction Estimating Services | Free Quote",
     description:
-      "Construction estimating services Ohio contractors use for takeoffs and bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
+      "Ohio construction estimating services for commercial, residential, and ICF takeoffs. Upload plans for ZIP-code pricing, a free quote, and 24 to 48h delivery.",
     path: "/ohio-construction-estimating-services/",
   },
   hero: {
-    title: "Construction Estimating Services Ohio Contractors Use for Bid Day",
-    body: "We measure your drawings and price labor and material to the Ohio ZIP code on the bid. General contractors, trade contractors, and commercial builders across Columbus, Cleveland, Cincinnati, Toledo, Akron, and Dayton upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    title: "Ohio Construction Estimating Services for Contractor Bids",
+    body: "Send your plans, project ZIP code, and bid date. We measure your scope and prepare itemized labor and material estimates using your drawings, specifications, and project requirements. Get a free quote before work starts.",
     stats: [
-      { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "ZIP rates", label: "priced to your Ohio market" },
-      { value: "All metros", label: "served remotely statewide" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "24 to 48 hrs", label: "most complete plan sets" },
+      { value: "50 states", label: "remote statewide coverage" },
+      { value: "ZIP-code pricing", label: "local project cost basis" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Ohio Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate from plans. We do not pull permits, hold an Ohio trade license, or claim an Ohio office.",
+    note: "Free quote before work starts. NDA on request. Approve only if the quote fits. We estimate from plans and do not pull permits or hold an Ohio trade license.",
   },
-  answer: {
-    title: "Quick Answer: How Construction Estimating Services Ohio Bids Get Priced",
-    body: "Construction estimating services Ohio contractors order start with a digital takeoff, then apply local rates for the project ZIP code. Ohio Building Code standards, lake-effect snow loads, and prevailing wage schedules are followed when the documents require them. You get a free quote first, then Excel and PDF files.",
+  includes: {
+    title: "What Ohio Construction Estimating Services Include",
+    answer:
+      "Ohio construction estimating services from Construction Estimations deliver digital quantity takeoffs, ZIP-code-based labor and material pricing, marked-up plan sheets, and written scope assumptions. Choose a quantity-only takeoff or a complete priced estimate, approved via a free upfront quote and verified by a second estimator.",
   },
-  snapshot: {
-    title: "Ohio Estimating Snapshot: State Building Code, Snow, and Trade Licensing",
-    intro: "Ohio Board of Building Standards rules, regional climate variations between Lake Erie and the Ohio River, and municipal contractor guidelines govern the estimate.",
-    columns: ["Factor", "What applies in Ohio", "Why it matters for estimates"],
+  locationFactors: {
+    title: "How Ohio Project Location Changes Construction Estimate Inputs",
+    intro:
+      "A bid in Cleveland, Columbus, Cincinnati, or a rural Ohio township relies on different local inputs. Rather than guessing a fixed regional percentage, we align your estimate with documented project conditions.",
+    columns: ["Estimating input", "What we check", "Why it matters on bid day"],
     rows: [
-      ["Building code", "The Ohio Board of Building Standards (BBS) enforces the Ohio Building Code (OBC), Ohio Mechanical Code (OMC), and Ohio Plumbing Code (OPC), based on 2021 model codes with Ohio specific amendments.", "Commercial structural, fire protection, and accessibility assemblies follow Ohio BBS provisions"],
-      ["Residential code", "One, two, and three-family dwellings fall under the Residential Code of Ohio (RCO), based on the 2021 IRC with state amendments.", "Residential framing, insulation, and egress specifications follow state RCO requirements"],
-      ["Energy code", "Commercial and residential energy provisions follow the 2021 IECC with Ohio BBS modifications.", "Continuous exterior insulation R-values, roof insulation thickness, and mechanical equipment efficiencies follow Ohio energy tables"],
-      ["Climate zones", "Ohio spans IECC climate zones 4A (southern Ohio along the Ohio River and Cincinnati) and 5A (central and northern Ohio including Columbus, Cleveland, Akron, and Toledo).", "Thermal envelope specifications and heating load requirements increase significantly from south to north"],
-      ["Snow and frost", "Design frost line ranges from 32 inches in the south to 36 to 42 inches in northern counties. Lake-effect snow belts in northeast Ohio require elevated roof snow load calculations.", "Footing excavation depths, stem walls, and structural steel or timber roof framing match local design notes"],
-      ["Licensing", "The Ohio Construction Industry Licensing Board (OCILB) licenses commercial electrical, HVAC, hydronics, plumbing, and refrigeration contractors statewide. General contracting registration is managed locally by cities.", "We estimate quantities from drawings. Trade licenses, municipal registrations, and bonds stay with the contractor"],
-      ["Prevailing wage", "Ohio Prevailing Wage Law (ORC Chapter 4115) applies to public improvement contracts meeting state threshold amounts, enforced by the Division of Industrial Compliance.", "Public bid documents require official Ohio prevailing wage schedules applied to labor lines"],
-      ["Common project types", "Healthcare networks, mega-scale semiconductor fabrication facilities, industrial manufacturing plants, logistics distribution hubs along I-70 and I-71, university campus expansions, and ICF construction projects.", "Heavy power distribution, precision clean rooms, and insulated concrete form assemblies appear regularly"],
+      [
+        "Project ZIP code",
+        "City, county, and regional market entered on your upload",
+        "Selects the localized labor and material benchmark basis",
+      ],
+      [
+        "Subcontractor & vendor quotes",
+        "Any local supplier or sub quotes you attach with plans",
+        "Keeps material pricing grounded in your actual purchasing channels",
+      ],
+      [
+        "Public-works wage schedules",
+        "Ohio Revised Code Chapter 4115 determinations when supplied",
+        "Matches craft classifications and fringe rates on covered public bids",
+      ],
+      [
+        "Winter, frost & snow notes",
+        "Structural snow loads, footing frost depths, and geotech sheets",
+        "Measures the exact excavation depth, concrete volume, and roof framing drawn",
+      ],
+      [
+        "Site access & mobilization",
+        "Urban downtown staging vs. open-site logistics in civil/site plans",
+        "Clarifies equipment, crane, and material handling assumptions",
+      ],
     ],
   },
-  localImpact: {
-    title: "How Ohio Conditions Change a Construction Estimate",
-    intro: "A Cleveland downtown commercial redevelopment and a Columbus logistics park do not share the same labor or snow assumptions.",
-    columns: ["Local factor", "What we adjust"],
+  codesAndWages: {
+    title: "Ohio Building Codes, Prevailing Wage, and Regional Conditions",
+    intro:
+      "Ohio separates commercial building standards from residential codes, and local jurisdictions enforce permit rules within their boundaries. We price the exact code edition and wage basis shown in your documents.",
+    columns: ["Ohio framework", "Verified rule / source basis", "Estimating impact"],
     rows: [
-      ["ZIP-code labor", "Crew rates follow the city and region, not a national average"],
-      ["Lake Erie snow loads", "Roof trusses and decking gauges in northeast Ohio match lake-effect criteria"],
-      ["Frost depth 32 to 42 in", "Footing depths and foundation excavations reflect local frost design notes"],
-      ["Climate zone 4A vs 5A", "Insulation quantities and mechanical HVAC capacities match the project zone"],
-      ["Ohio prevailing wage", "Applied to public improvement contracts above state thresholds when specified"],
-      ["ICF & advanced masonry", "Insulated concrete form walls and reinforcement quantities priced per manufacturer details"],
+      [
+        "Commercial OBC, OMC & OPC",
+        "The 2024 Ohio Building, Mechanical, and Plumbing Codes took effect March 1, 2024 (incorporating 2021 I-Codes with Ohio amendments), with further adopted amendments effective October 15, 2025",
+        "Commercial structural, mechanical, plumbing, and fire assemblies follow the adopted edition on the permit set (distinct from proposed future rules)",
+      ],
+      [
+        "Residential Code of Ohio (RCO)",
+        "Governs 1-, 2-, and 3-family residential construction separately from the commercial OBC",
+        "Residential framing, egress, and envelope takeoffs follow RCO permit notes rather than commercial rules",
+      ],
+      [
+        "Ohio Energy Conservation",
+        "Commercial and residential energy provisions depend on building classification and current BBS rules",
+        "We quantify insulation R-values, air-sealing, fenestration, and HVAC efficiency directly from your energy compliance forms",
+      ],
+      [
+        "Frost, snow & shoreline exposure",
+        "Design frost depths, roof snow loads, and wind exposure vary by county and Lake Erie proximity",
+        "We measure footing depths and roof framing strictly from your structural and geotechnical sheets without guessing statewide defaults",
+      ],
+      [
+        "Ohio Prevailing Wage (ORC Ch. 4115)",
+        "Applies to qualifying public-improvement contracts based on project type, funding, thresholds, and locality",
+        "Send the official Ohio Department of Commerce wage determination for your project and bid date so labor lines match",
+      ],
+      [
+        "OCILB & local registration",
+        "OCILB licenses commercial electrical, HVAC, hydronics, plumbing, and refrigeration trades; municipalities manage local registration and permits",
+        "We estimate from drawings only and do not hold OCILB licenses or pull municipal permits",
+      ],
     ],
   },
-  services: {
-    title: "Construction Estimating Services Available for Ohio Projects",
-    intro: "Pick the service or trade page that matches the package you are bidding.",
+  icfSection: {
+    title: "ICF Construction Estimating for Ohio Building Projects",
+    intro:
+      "Contractors requesting an ICF construction quote in Ohio need exact component counts rather than rough concrete-wall allowances. We quantify insulated concrete form (ICF) assemblies directly from your structural and architectural drawings.",
+    items: [
+      { label: "Wall geometry & blocks", detail: "Wall lengths, story heights, ICF block or panel counts, corners, and T-intersections" },
+      { label: "Openings & bucks", detail: "Door and window rough openings, buck framing, lintels, and bond beams" },
+      { label: "Concrete & reinforcement", detail: "Core concrete volume (CY) and vertical/horizontal rebar schedules" },
+      { label: "Bracing & accessories", detail: "Form alignment bracing, embeds, and vapor/waterproofing lines where detailed" },
+    ],
+    note: "We estimate ICF quantities and costs from your drawings only; we do not manufacture, supply, engineer, or install ICF wall systems.",
+    links: [
+      { label: "Concrete Estimating Services", href: "/concrete-estimating-services/" },
+      { label: "Rebar Estimating Services", href: "/rebar-estimating-services/" },
+    ],
+  },
+  projectTypes: {
+    title: "Commercial, Residential, and Industrial Estimating in Ohio",
+    intro: "Select the service page that matches your Ohio project sector.",
+    cards: [
+      {
+        title: "Commercial Estimating Services",
+        body: "Healthcare networks, university halls, offices, retail shells, and municipal buildings.",
+        href: "/commercial-estimating-service/",
+      },
+      {
+        title: "Residential Estimating Services",
+        body: "Custom homes, ICF residences, production subdivisions, and multifamily wood-frame projects.",
+        href: "/residential-estimating-services/",
+      },
+      {
+        title: "Industrial & Manufacturing Estimating",
+        body: "Clean-room campuses, automotive plants, and I-70/I-71 logistics distribution hubs.",
+        href: "/industrial-estimating-services/",
+      },
+      {
+        title: "Renovation Estimating Services",
+        body: "Selective demolition, adaptive reuse, historic masonry updates, and interior fit-outs.",
+        href: "/renovation-estimating-services/",
+      },
+      {
+        title: "Construction Takeoff Services",
+        body: "Quantity-only takeoffs in Excel and PDF ready for local supplier and subcontractor bids.",
+        href: "/construction-takeoff-services/",
+      },
+      {
+        title: "MEP Estimating Services",
+        body: "Mechanical hydronics, HVAC ductwork, heavy electrical power/gear, and plumbing risers.",
+        href: "/mep-estimating-services/",
+      },
+    ],
+  },
+  trades: {
+    title: "Construction Trades and Quantity Takeoffs for Ohio Contractors",
+    intro: "Order an estimate for one trade or combine CSI MasterFormat divisions for a complete bid.",
     groups: [
       {
-        label: "Project types",
-        links: [
-          { title: "Commercial Estimating", href: "/commercial-estimating-service/" },
-          { title: "Residential Estimating", href: "/residential-estimating-services/" },
-          { title: "Industrial Estimating", href: "/industrial-estimating-services/" },
-          { title: "Renovation Estimating", href: "/renovation-estimating-services/" },
-        ],
-      },
-      {
-        label: "Takeoff and specialty",
-        links: [
-          { title: "Construction Takeoff", href: "/construction-takeoff-services/" },
-          { title: "Blueprint Estimating", href: "/blueprint-estimating-services/" },
-          { title: "MEP Estimating", href: "/mep-estimating-services/" },
-          { title: "Xactimate Estimating", href: "/xactimate-estimating-services/" },
-        ],
-      },
-      {
-        label: "Trades often bid in Ohio",
+        label: "Structure, Concrete & ICF",
         links: [
           { title: "Concrete Estimating", href: "/concrete-estimating-services/" },
-          { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
-          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Rebar Estimating", href: "/rebar-estimating-services/" },
           { title: "Masonry Estimating", href: "/masonry-estimating-services/" },
-          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Framing Estimating", href: "/framing-estimating-services/" },
+          { title: "Lumber Takeoff Services", href: "/lumber-takeoff-services/" },
           { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/" },
         ],
       },
+      {
+        label: "Envelope & Interior Finishes",
+        links: [
+          { title: "Roofing Estimating", href: "/roofing-estimating-services/" },
+          { title: "Drywall Estimating", href: "/drywall-estimating-services/" },
+          { title: "Painting Estimating", href: "/painting-estimating-services/" },
+          { title: "Insulation Estimating", href: "/insulation-estimating-services/" },
+          { title: "Flooring Estimating", href: "/flooring-estimating-services/" },
+        ],
+      },
+      {
+        label: "MEP & Sitework",
+        links: [
+          { title: "Electrical Estimating", href: "/electrical-estimating-services/" },
+          { title: "HVAC Estimating", href: "/hvac-estimating-services/" },
+          { title: "Mechanical Estimating", href: "/mechanical-estimating-services/" },
+          { title: "Plumbing Estimating", href: "/plumbing-estimating-services/" },
+          { title: "Sitework Estimating", href: "/sitework-estimating-services/" },
+        ],
+      },
     ],
   },
-  briefs: stateBriefs("Ohio", [
-    { title: "Commercial Estimating", href: "/commercial-estimating-service/", note: "Columbus, Cleveland, and Cincinnati bids" },
-    { title: "Concrete Estimating", href: "/concrete-estimating-services/", note: "Industrial slabs, footings, and ICF structures" },
-    { title: "Structural Steel Estimating", href: "/structural-steel-estimating-services/", note: "Manufacturing framing, trusses, and joists" },
-    { title: "Electrical Estimating", href: "/electrical-estimating-services/", note: "Industrial power, gear, and commercial lighting" },
-    { title: "HVAC Estimating", href: "/hvac-estimating-services/", note: "Zone 5A heating systems, hydronics, and ventilation" },
-    { title: "Roofing Estimating", href: "/roofing-estimating-services/", note: "Membrane systems and snow-rated roof packages" },
-  ]),
-  cities: {
-    title: "Ohio Cities and Regions We Price Remotely",
-    intro: "Construction estimating services Ohio metros use the same remote workflow. City pages will link here as they publish.",
-    items: [
-      "Columbus",
-      "Cleveland",
-      "Cincinnati",
-      "Toledo",
-      "Akron",
-      "Dayton",
-      "Canton",
-      "Parma",
-      "Youngstown",
-      "Lorain",
-      "Hamilton",
-      "Springfield",
-    ],
-  },
-  projects: {
-    title: "Project Types Common on Ohio Bid Lists",
-    intro: "High-tech manufacturing, medical corridors, and regional distribution centers require detailed takeoff accuracy.",
+  regions: {
+    title: "Ohio Cities and Regions We Serve Remotely",
+    intro:
+      "We serve contractors across every Ohio ZIP code remotely without a local office. Submit drawings from any Ohio metro or county using the same streamlined workflow.",
     groups: [
-      { title: "Semiconductor and advanced tech", body: "mega-campus fabrication facilities, supplier plants, and clean room spaces in central Ohio" },
-      { title: "Healthcare networks and hospitals", body: "clinical towers, medical office buildings, and surgical suites in Cleveland and Columbus" },
-      { title: "Industrial manufacturing plants", body: "automotive assembly facilities, machinery plants, and heavy equipment foundations" },
-      { title: "Logistics and distribution hubs", body: "cross-dock freight terminals and fulfillment warehouses along I-70, I-71, and I-75" },
-      { title: "Higher education facilities", body: "university halls, research laboratories, and residence complexes with prevailing wage" },
-      { title: "ICF and commercial masonry", body: "insulated concrete form schools, commercial buildings, and multi-family structures" },
+      { region: "Central Ohio", cities: ["Columbus", "Newark", "Lancaster", "Delaware"] },
+      { region: "Northeast Ohio", cities: ["Cleveland", "Akron", "Canton", "Parma", "Youngstown", "Lorain"] },
+      { region: "Southwest & Northwest Ohio", cities: ["Cincinnati", "Dayton", "Toledo", "Hamilton", "Springfield"] },
     ],
   },
-  steps: {
-    title: "How Remote Estimating Works for Ohio Contractors",
-    intro: "Three steps take an Ohio plan set from upload to a bid-ready number.",
-    items: [
-      { title: "Upload and get your quote", body: "Send PDF or DWG plans with the project ZIP code and bid date. You get a free quote before work starts." },
-      { title: "Takeoff and Ohio pricing", body: "We measure the drawings and price material and labor with ZIP-code rates. Ohio BBS code notes, frost depths, and prevailing wage schedules are applied when specified." },
-      { title: "Check and deliver", body: "A second estimator checks quantities and totals. You receive Excel and PDF files ready for bid day." },
+  deliverablesAndProcess: {
+    receiveTitle: "What Your Ohio Construction Estimate Includes",
+    deliverables: [
+      { title: "Itemized Excel & PDF estimate", body: "Editable unit rates, quantities, crew hours, and separate overhead and profit lines." },
+      { title: "Marked-up plan sheets", body: "Color-coded PDF overlays verifying every area, linear run, and structural count." },
+      { title: "Assumptions & exclusions log", body: "Clear notes documenting code edition, frost/snow basis, and open RFIs." },
     ],
-    prompt: "Ready for an Ohio number? Upload your plans for a free quote.",
-    cta: "Get My Ohio Estimate",
-  },
-  start: {
-    title: "What We Need to Start an Ohio Estimate",
-    intro: "Send what you have. The quote confirms what can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: ["Plan set for the trades you want priced (PDF or DWG)", "Specifications, schedules, and addenda", "Structural snow load and geotechnical notes when they affect scope"],
-    detailsLabel: "Project details",
-    details: ["Ohio ZIP code and bid due date", "Public or private project classification and wage schedules", "Your material quotes or subcontractor rates if you want them included"],
-  },
-  pricing: {
-    title: "Ohio Pricing and Turnaround",
-    intro: "You see the price first. Most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Sheet count and trades", body: "more scope means more measuring time" },
-      { title: "Plan completeness", body: "clear MEP schedules and structural notes move faster" },
-      { title: "Ohio prevailing wage", body: "public wage schedules add pricing verification when required" },
-      { title: "Bid due date", body: "tell us when you upload" },
+    sendTitle: "What to Send for an Ohio Construction Estimate",
+    sendItems: [
+      "PDF, DWG, or clear image plan sheets (architectural, structural, MEP, civil)",
+      "Specifications, schedules, addenda, and ICF wall details if applicable",
+      "Ohio project ZIP code, bid date, and ORC Ch. 4115 wage schedule when public work",
+    ],
+    processTitle: "How Our Remote Estimating Process Works",
+    steps: [
+      { title: "1. Upload plans for a free quote", body: "Send drawings, ZIP code, and due date. Approve your fixed fee before we start." },
+      { title: "2. Measure scope & apply ZIP pricing", body: "We perform digital takeoffs and apply local Ohio labor and material pricing inputs." },
+      { title: "3. Second-estimator check & delivery", body: "A senior estimator audits quantities and totals before sending Excel, PDF, and markups." },
     ],
   },
-  nearby: {
-    title: "Nearby States Contractors Also Search",
-    intro: "Working across state lines? These markets often share crews and suppliers with Ohio.",
-    items: ["Pennsylvania", "Michigan", "Indiana", "Kentucky", "West Virginia", "Wheeling corridor work"],
+  pricingAndNearby: {
+    pricingTitle: "Ohio Estimating Pricing and Turnaround",
+    pricingIntro:
+      "You see and approve your fixed quote before estimating begins. Most estimates deliver in 24 to 48 hours; large multi-trade sets or incomplete plans can take longer.",
+    columns: ["Quote factor", "Why it matters"],
+    rows: [
+      ["Sheet count & trade selection", "Single-trade takeoffs price lower than multi-division commercial bids"],
+      ["Plan & schedule clarity", "Complete MEP schedules and structural notes speed up verification"],
+      ["ORC Ch. 4115 wage tables", "Prevailing-wage classifications add labor verification on public bids"],
+      ["Bid deadline", "Share your due date on upload so we confirm schedule capacity upfront"],
+    ],
+    pricingHref: "/pricing/",
+    pricingLinkLabel: "View Pricing & Monthly Plans",
+    nearbyTitle: "Serving Ohio and Neighboring States Remotely",
+    nearbyIntro: "Bidding across state lines? We support remote takeoffs in all 50 states.",
+    nearbyStates: ["Pennsylvania", "Illinois", "Minnesota", "Michigan", "Indiana", "Kentucky"],
   },
   faq: {
     title: "Ohio Construction Estimating FAQs",
     items: [
-      { question: "Do you have an Ohio office for construction estimating services?", answer: "No. Construction estimating services Ohio contractors order are delivered online. ZIP-code pricing builds in local labor and material rates, so you do not need a local office." },
-      { question: "How much do construction estimating services cost in Ohio?", answer: "Cost depends on sheet count, trades, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts. The quote is free. The estimate is priced." },
-      { question: "How long does an Ohio takeoff take?", answer: "Most Ohio estimates are delivered in 24 to 48 hours. Large commercial sets or multi-trade packages can take longer, so share your bid due date when you upload." },
-      { question: "Do you price Ohio prevailing wage under ORC Chapter 4115?", answer: "Yes, when the bid documents require it. Ohio Prevailing Wage Law applies to threshold public works. Send the wage determination, and those rates are used on the labor lines." },
-      { question: "Can Columbus, Cleveland, and Cincinnati contractors use the same workflow?", answer: "Yes. Upload the plan set with the project ZIP code. Central, northern, and southern Ohio contractors follow the same remote takeoff and local ZIP-code pricing steps." },
-      { question: "Do you hold an OCILB trade license or pull municipal permits?", answer: "No. We estimate from documents. We do not pull permits or hold state OCILB trade licenses for you." },
-      { question: "What file types can Ohio contractors upload?", answer: "PDF is most common. DWG and image plans are accepted when they are readable. Include specs, structural schedules, and addenda when you have them." },
+      {
+        question: "What do Ohio construction estimating services include?",
+        answer:
+          "You receive digital quantity takeoffs, ZIP-code-based labor and material pricing, marked-up PDF plan sheets, an editable Excel workbook, a PDF summary, and a written assumptions and exclusions log checked by a second estimator.",
+      },
+      {
+        question: "How do Ohio commercial and residential building codes affect an estimate?",
+        answer:
+          "Ohio separates the commercial 2024 Ohio Building, Mechanical, and Plumbing Codes (with October 15, 2025 adopted amendments) from the Residential Code of Ohio (RCO) for 1- to 3-family homes. We match assemblies strictly to the governing permit drawings you submit.",
+      },
+      {
+        question: "Do you provide ICF construction estimating in Ohio?",
+        answer:
+          "Yes, we prepare itemized ICF takeoffs and cost estimates covering wall lengths, block/panel counts, corners, openings, rebar, concrete yardage, and bracing details. We estimate from drawings only and do not supply or install ICF systems.",
+      },
+      {
+        question: "Can you include Ohio prevailing wage under ORC Chapter 4115?",
+        answer:
+          "Yes, when your public-improvement bid documents include an Ohio Department of Commerce prevailing-wage schedule, we apply those exact trade classifications and fringe rates to the labor lines.",
+      },
+      {
+        question: "Do you provide construction estimating services throughout Ohio?",
+        answer:
+          "Yes, we serve Columbus, Cleveland, Cincinnati, Toledo, Akron, Dayton, and every Ohio ZIP code remotely without a local office. ZIP-code pricing builds regional labor and material rates into your estimate.",
+      },
+      {
+        question: "Do you provide free construction estimates in Ohio?",
+        answer:
+          "No, the upfront scope quote is free before work starts, while the completed takeoff or cost estimate is a paid service. You review and approve the fixed fee before we begin.",
+      },
+      {
+        question: "How long does an Ohio construction takeoff take?",
+        answer:
+          "Most Ohio takeoffs and estimates arrive within 24 to 48 hours after quote approval. Large multi-trade sets or incomplete drawings can take longer, so note your bid date when uploading.",
+      },
+      {
+        question: "Do you hold an OCILB license or pull Ohio building permits?",
+        answer:
+          "No, Construction Estimations estimates from project documents only and does not hold OCILB trade licenses, pull municipal permits, or provide engineering or construction services.",
+      },
     ],
   },
   finalCta: {
-    title: "Get Your Ohio Bid Numbers Before the Deadline",
-    body: "Upload your plans to Construction Estimations for construction estimating services Ohio teams use with a free quote before work starts.",
+    title: "Get Your Ohio Estimate Ready for Bid Day",
+    body: "Upload your Ohio plans, specifications, and project ZIP code to Construction Estimations. Approve your free quote before work starts.",
     primaryCta: "Upload Ohio Plans",
     secondaryCta: "Request My Free Quote",
     note: "NDA on request. Approve only if the quote fits.",

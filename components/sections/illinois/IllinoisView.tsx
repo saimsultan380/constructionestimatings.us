@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { statePageHref } from "@/lib/internal-links";
 import { illinois } from "@/content/illinois";
-import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
@@ -25,7 +24,7 @@ function DataTable({
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-surface-tint">
             <tr>
@@ -83,7 +82,7 @@ export function IllinoisView() {
                 {illinois.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{illinois.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{illinois.hero.note}</p>
             <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {illinois.hero.stats.map((stat) => (
                 <div key={stat.label} className="border-t border-line pt-3">
@@ -106,33 +105,60 @@ export function IllinoisView() {
       </section>
 
       <Section>
-        <h2 className={heading}>{illinois.answer.title}</h2>
-        <p className={body}>{illinois.answer.body}</p>
+        <h2 className={heading}>{illinois.includes.title}</h2>
+        <p className={body}>{illinois.includes.answer}</p>
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{illinois.snapshot.title}</h2>
-        <p className={body}>{illinois.snapshot.intro}</p>
-        <DataTable caption={illinois.snapshot.title} columns={illinois.snapshot.columns} rows={illinois.snapshot.rows} />
+        <h2 className={heading}>{illinois.regionalCost.title}</h2>
+        <p className={body}>{illinois.regionalCost.intro}</p>
+        <DataTable
+          caption={illinois.regionalCost.title}
+          columns={illinois.regionalCost.columns}
+          rows={illinois.regionalCost.rows}
+        />
       </Section>
 
       <Section>
-        <h2 className={heading}>{illinois.localImpact.title}</h2>
-        <p className={body}>{illinois.localImpact.intro}</p>
-        <DataTable caption={illinois.localImpact.title} columns={illinois.localImpact.columns} rows={illinois.localImpact.rows} />
+        <h2 className={heading}>{illinois.codesAndWages.title}</h2>
+        <p className={body}>{illinois.codesAndWages.intro}</p>
+        <DataTable
+          caption={illinois.codesAndWages.title}
+          columns={illinois.codesAndWages.columns}
+          rows={illinois.codesAndWages.rows}
+        />
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{illinois.services.title}</h2>
-        <p className={body}>{illinois.services.intro}</p>
+        <h2 className={heading}>{illinois.projectTypes.title}</h2>
+        <p className={body}>{illinois.projectTypes.intro}</p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {illinois.projectTypes.cards.map((card) => (
+            <Link
+              key={card.href}
+              href={card.href}
+              className="group rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)] transition hover:border-brand"
+            >
+              <h3 className="font-heading text-lg font-semibold text-ink group-hover:text-brand-strong">
+                {card.title}
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{card.body}</p>
+            </Link>
+          ))}
+        </div>
+      </Section>
+
+      <Section>
+        <h2 className={heading}>{illinois.trades.title}</h2>
+        <p className={body}>{illinois.trades.intro}</p>
         <div className="mt-10 grid gap-10 md:grid-cols-3">
-          {illinois.services.groups.map((group) => (
+          {illinois.trades.groups.map((group) => (
             <div key={group.label}>
-              <h3 className="font-heading text-lg font-semibold">{group.label}</h3>
+              <h3 className="font-heading text-lg font-semibold text-ink">{group.label}</h3>
               <ul className="mt-4 space-y-2">
                 {group.links.map((link) => (
-                  <li key={link.href}>
-                    <Link href={link.href} className="text-sm text-ink hover:text-brand-strong hover:underline">
+                  <li key={link.href} className="border-b border-line pb-2">
+                    <Link href={link.href} className="text-sm font-medium text-ink hover:text-brand-strong hover:underline">
                       {link.title}
                     </Link>
                   </li>
@@ -143,20 +169,25 @@ export function IllinoisView() {
         </div>
       </Section>
 
-      <AreaBriefs {...illinois.briefs} />
-
-      <Section>
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{illinois.cities.title}</h2>
-            <p className={body}>{illinois.cities.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
-              {illinois.cities.items.map((city) => (
-                <li key={city} className="border-b border-line py-2 text-sm text-ink">
-                  {city}
-                </li>
+            <h2 className={heading}>{illinois.regions.title}</h2>
+            <p className={body}>{illinois.regions.intro}</p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-3">
+              {illinois.regions.groups.map((group) => (
+                <div key={group.region} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+                  <h3 className="font-heading text-base font-semibold text-ink">{group.region}</h3>
+                  <ul className="mt-3 space-y-1.5 border-t border-line pt-3">
+                    {group.cities.map((city) => (
+                      <li key={city} className="text-sm text-ink-soft">
+                        {city}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
           <FramedImage
             section="illinois"
@@ -168,103 +199,90 @@ export function IllinoisView() {
         </div>
       </Section>
 
-      <Section tint>
-        <h2 className={heading}>{illinois.projects.title}</h2>
-        <p className={body}>{illinois.projects.intro}</p>
-        <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {illinois.projects.groups.map((group) => (
-            <li key={group.title} className="border-t border-line pt-4">
-              <p className="font-heading text-base font-semibold text-ink">{group.title}</p>
-              <p className="mt-2 text-sm text-ink-soft">{group.body}</p>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
       <Section>
-        <h2 className={heading}>{illinois.steps.title}</h2>
-        <p className={body}>{illinois.steps.intro}</p>
+        <h2 className={heading}>{illinois.deliverablesAndProcess.processTitle}</h2>
         <ol className="mt-8 grid gap-6 md:grid-cols-3">
-          {illinois.steps.items.map((item, index) => (
-            <li key={item.title} className="border-t border-line pt-4">
-              <p className="text-sm font-semibold text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-lg font-semibold">{item.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
+          {illinois.deliverablesAndProcess.steps.map((step) => (
+            <li key={step.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{step.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{step.body}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-10 flex flex-wrap items-center gap-4">
-          <p className="font-heading text-lg font-semibold">{illinois.steps.prompt}</p>
-          <Button href="#upload">{illinois.steps.cta}</Button>
+
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
+          <div>
+            <h2 className={heading}>{illinois.deliverablesAndProcess.receiveTitle}</h2>
+            <dl className="mt-6 border-t border-line">
+              {illinois.deliverablesAndProcess.deliverables.map((item) => (
+                <div key={item.title} className="border-b border-line py-3">
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="mt-1 text-sm text-ink-soft">{item.body}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <div>
+            <h2 className={heading}>{illinois.deliverablesAndProcess.sendTitle}</h2>
+            <ul className="mt-6 list-disc space-y-3 pl-5 text-sm leading-6 text-ink-soft">
+              {illinois.deliverablesAndProcess.sendItems.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
         </div>
       </Section>
 
       <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
-          <div>
-            <h2 className={heading}>{illinois.start.title}</h2>
-            <p className={body}>{illinois.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{illinois.start.drawingsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {illinois.start.drawings.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{illinois.start.detailsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {illinois.start.details.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className={heading}>{illinois.pricing.title}</h2>
-            <p className={body}>{illinois.pricing.intro}</p>
-            <DataTable
-              caption={illinois.pricing.title}
-              columns={illinois.pricing.columns}
-              rows={illinois.pricing.items.map((item) => [item.title, item.body])}
-            />
-          </div>
-        </div>
-      </Section>
-
-      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{illinois.nearby.title}</h2>
-            <p className={body}>{illinois.nearby.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3">
-              {illinois.nearby.items.map((item) => {
-                const href = statePageHref(item);
+            <h2 className={heading}>{illinois.pricingAndNearby.pricingTitle}</h2>
+            <p className={body}>{illinois.pricingAndNearby.pricingIntro}</p>
+            <DataTable
+              caption={illinois.pricingAndNearby.pricingTitle}
+              columns={illinois.pricingAndNearby.columns}
+              rows={illinois.pricingAndNearby.rows}
+            />
+            <p className="mt-5 text-sm">
+              <Link href={illinois.pricingAndNearby.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {illinois.pricingAndNearby.pricingLinkLabel} →
+              </Link>
+            </p>
+          </div>
+          <div className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{illinois.pricingAndNearby.nearbyTitle}</h2>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{illinois.pricingAndNearby.nearbyIntro}</p>
+            <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-2">
+              {illinois.pricingAndNearby.nearbyStates.map((st) => {
+                const href = statePageHref(st);
                 return (
-                  <li key={item} className="border-b border-line py-2 text-sm text-ink">
+                  <li key={st} className="border-b border-line py-2 text-sm text-ink">
                     {href ? (
                       <Link href={href} className="font-medium text-brand-strong hover:underline">
-                        {item}
+                        {st}
                       </Link>
                     ) : (
-                      item
+                      st
                     )}
                   </li>
                 );
               })}
             </ul>
-          </div>
-          <div className="mx-auto w-full max-w-[420px] lg:mx-0 lg:ml-auto">
-            <UsMap />
+            <div className="mt-6">
+              <UsMap />
+            </div>
           </div>
         </div>
       </Section>
 
-      <Section tint>
+      <Section>
         <h2 className={heading}>{illinois.faq.title}</h2>
         <div className="mt-6">
           <IllinoisFaq />
         </div>
       </Section>
 
-      <Section id="upload">
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14">
           <div>
             <h2 className={heading}>{illinois.finalCta.title}</h2>

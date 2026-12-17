@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { statePageHref } from "@/lib/internal-links";
 import { pennsylvania } from "@/content/pennsylvania";
-import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
@@ -25,7 +24,7 @@ function DataTable({
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-surface-tint">
             <tr>
@@ -83,7 +82,7 @@ export function PennsylvaniaView() {
                 {pennsylvania.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{pennsylvania.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{pennsylvania.hero.note}</p>
             <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {pennsylvania.hero.stats.map((stat) => (
                 <div key={stat.label} className="border-t border-line pt-3">
@@ -106,33 +105,73 @@ export function PennsylvaniaView() {
       </section>
 
       <Section>
-        <h2 className={heading}>{pennsylvania.answer.title}</h2>
-        <p className={body}>{pennsylvania.answer.body}</p>
+        <h2 className={heading}>{pennsylvania.quickAnswer.title}</h2>
+        <p className={body}>{pennsylvania.quickAnswer.body}</p>
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{pennsylvania.snapshot.title}</h2>
-        <p className={body}>{pennsylvania.snapshot.intro}</p>
-        <DataTable caption={pennsylvania.snapshot.title} columns={pennsylvania.snapshot.columns} rows={pennsylvania.snapshot.rows} />
+        <h2 className={heading}>{pennsylvania.uccAndRules.title}</h2>
+        <p className={body}>{pennsylvania.uccAndRules.intro}</p>
+        <DataTable
+          caption={pennsylvania.uccAndRules.title}
+          columns={pennsylvania.uccAndRules.columns}
+          rows={pennsylvania.uccAndRules.rows}
+        />
       </Section>
 
       <Section>
-        <h2 className={heading}>{pennsylvania.localImpact.title}</h2>
-        <p className={body}>{pennsylvania.localImpact.intro}</p>
-        <DataTable caption={pennsylvania.localImpact.title} columns={pennsylvania.localImpact.columns} rows={pennsylvania.localImpact.rows} />
+        <h2 className={heading}>{pennsylvania.prevailingWage.title}</h2>
+        <p className={body}>{pennsylvania.prevailingWage.intro}</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {pennsylvania.prevailingWage.items.map((item) => (
+            <article key={item.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{item.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
+            </article>
+          ))}
+        </div>
       </Section>
 
       <Section tint>
+        <h2 className={heading}>{pennsylvania.localPricing.title}</h2>
+        <p className={body}>{pennsylvania.localPricing.intro}</p>
+        <DataTable
+          caption={pennsylvania.localPricing.title}
+          columns={pennsylvania.localPricing.columns}
+          rows={pennsylvania.localPricing.rows}
+        />
+      </Section>
+
+      <Section>
         <h2 className={heading}>{pennsylvania.services.title}</h2>
         <p className={body}>{pennsylvania.services.intro}</p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {pennsylvania.services.cards.map((card) => (
+            <Link
+              key={card.href}
+              href={card.href}
+              className="group rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)] transition hover:border-brand"
+            >
+              <h3 className="font-heading text-lg font-semibold text-ink group-hover:text-brand-strong">
+                {card.title}
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{card.body}</p>
+            </Link>
+          ))}
+        </div>
+      </Section>
+
+      <Section tint>
+        <h2 className={heading}>{pennsylvania.trades.title}</h2>
+        <p className={body}>{pennsylvania.trades.intro}</p>
         <div className="mt-10 grid gap-10 md:grid-cols-3">
-          {pennsylvania.services.groups.map((group) => (
+          {pennsylvania.trades.groups.map((group) => (
             <div key={group.label}>
-              <h3 className="font-heading text-lg font-semibold">{group.label}</h3>
+              <h3 className="font-heading text-lg font-semibold text-ink">{group.label}</h3>
               <ul className="mt-4 space-y-2">
                 {group.links.map((link) => (
-                  <li key={link.href}>
-                    <Link href={link.href} className="text-sm text-ink hover:text-brand-strong hover:underline">
+                  <li key={link.href} className="border-b border-line pb-2">
+                    <Link href={link.href} className="text-sm font-medium text-ink hover:text-brand-strong hover:underline">
                       {link.title}
                     </Link>
                   </li>
@@ -143,20 +182,25 @@ export function PennsylvaniaView() {
         </div>
       </Section>
 
-      <AreaBriefs {...pennsylvania.briefs} />
-
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{pennsylvania.cities.title}</h2>
-            <p className={body}>{pennsylvania.cities.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
-              {pennsylvania.cities.items.map((city) => (
-                <li key={city} className="border-b border-line py-2 text-sm text-ink">
-                  {city}
-                </li>
+            <h2 className={heading}>{pennsylvania.regions.title}</h2>
+            <p className={body}>{pennsylvania.regions.intro}</p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-3">
+              {pennsylvania.regions.groups.map((group) => (
+                <div key={group.region} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+                  <h3 className="font-heading text-base font-semibold text-ink">{group.region}</h3>
+                  <ul className="mt-3 space-y-1.5 border-t border-line pt-3">
+                    {group.cities.map((city) => (
+                      <li key={city} className="text-sm text-ink-soft">
+                        {city}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
           <FramedImage
             section="pennsylvania"
@@ -169,102 +213,65 @@ export function PennsylvaniaView() {
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{pennsylvania.projects.title}</h2>
-        <p className={body}>{pennsylvania.projects.intro}</p>
-        <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {pennsylvania.projects.groups.map((group) => (
-            <li key={group.title} className="border-t border-line pt-4">
-              <p className="font-heading text-base font-semibold text-ink">{group.title}</p>
-              <p className="mt-2 text-sm text-ink-soft">{group.body}</p>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{pennsylvania.steps.title}</h2>
-        <p className={body}>{pennsylvania.steps.intro}</p>
+        <h2 className={heading}>{pennsylvania.processAndInputs.processTitle}</h2>
         <ol className="mt-8 grid gap-6 md:grid-cols-3">
-          {pennsylvania.steps.items.map((item, index) => (
-            <li key={item.title} className="border-t border-line pt-4">
-              <p className="text-sm font-semibold text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-lg font-semibold">{item.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
+          {pennsylvania.processAndInputs.steps.map((step) => (
+            <li key={step.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{step.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{step.body}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-10 flex flex-wrap items-center gap-4">
-          <p className="font-heading text-lg font-semibold">{pennsylvania.steps.prompt}</p>
-          <Button href="#upload">{pennsylvania.steps.cta}</Button>
-        </div>
-      </Section>
 
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{pennsylvania.start.title}</h2>
-            <p className={body}>{pennsylvania.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{pennsylvania.start.drawingsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {pennsylvania.start.drawings.map((item) => (
+            <h2 className={heading}>{pennsylvania.processAndInputs.sendTitle}</h2>
+            <ul className="mt-6 list-disc space-y-3 pl-5 text-sm leading-6 text-ink-soft">
+              {pennsylvania.processAndInputs.sendItems.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{pennsylvania.start.detailsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {pennsylvania.start.details.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+            <h2 className="mt-10 font-heading text-2xl font-semibold text-ink">{pennsylvania.processAndInputs.pricingTitle}</h2>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{pennsylvania.processAndInputs.pricingIntro}</p>
+            <p className="mt-4 text-sm">
+              <Link href={pennsylvania.processAndInputs.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {pennsylvania.processAndInputs.pricingLinkLabel} →
+              </Link>
+            </p>
           </div>
-          <div>
-            <h2 className={heading}>{pennsylvania.pricing.title}</h2>
-            <p className={body}>{pennsylvania.pricing.intro}</p>
-            <DataTable
-              caption={pennsylvania.pricing.title}
-              columns={pennsylvania.pricing.columns}
-              rows={pennsylvania.pricing.items.map((item) => [item.title, item.body])}
-            />
-          </div>
-        </div>
-      </Section>
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
-          <div>
-            <h2 className={heading}>{pennsylvania.nearby.title}</h2>
-            <p className={body}>{pennsylvania.nearby.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3">
-              {pennsylvania.nearby.items.map((item) => {
-                const href = statePageHref(item);
+          <div className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{pennsylvania.processAndInputs.nearbyTitle}</h2>
+            <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-2">
+              {pennsylvania.processAndInputs.nearbyStates.map((st) => {
+                const href = statePageHref(st);
                 return (
-                  <li key={item} className="border-b border-line py-2 text-sm text-ink">
+                  <li key={st} className="border-b border-line py-2 text-sm text-ink">
                     {href ? (
                       <Link href={href} className="font-medium text-brand-strong hover:underline">
-                        {item}
+                        {st}
                       </Link>
                     ) : (
-                      item
+                      st
                     )}
                   </li>
                 );
               })}
             </ul>
-          </div>
-          <div className="mx-auto w-full max-w-[420px] lg:mx-0 lg:ml-auto">
-            <UsMap />
+            <div className="mt-6">
+              <UsMap />
+            </div>
           </div>
         </div>
       </Section>
 
-      <Section tint>
+      <Section>
         <h2 className={heading}>{pennsylvania.faq.title}</h2>
         <div className="mt-6">
           <PennsylvaniaFaq />
         </div>
       </Section>
 
-      <Section id="upload">
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14">
           <div>
             <h2 className={heading}>{pennsylvania.finalCta.title}</h2>

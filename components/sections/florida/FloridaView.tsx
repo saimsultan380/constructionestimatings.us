@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { statePageHref } from "@/lib/internal-links";
 import { florida } from "@/content/florida";
-import { AreaBriefs } from "@/components/sections/area/AreaBriefs";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
@@ -25,7 +24,7 @@ function DataTable({
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-surface-tint">
             <tr>
@@ -83,7 +82,7 @@ export function FloridaView() {
                 {florida.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{florida.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{florida.hero.note}</p>
             <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {florida.hero.stats.map((stat) => (
                 <div key={stat.label} className="border-t border-line pt-3">
@@ -106,33 +105,63 @@ export function FloridaView() {
       </section>
 
       <Section>
-        <h2 className={heading}>{florida.answer.title}</h2>
-        <p className={body}>{florida.answer.body}</p>
+        <h2 className={heading}>{florida.includes.title}</h2>
+        <p className={body}>{florida.includes.answer}</p>
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{florida.snapshot.title}</h2>
-        <p className={body}>{florida.snapshot.intro}</p>
-        <DataTable caption={florida.snapshot.title} columns={florida.snapshot.columns} rows={florida.snapshot.rows} />
+        <h2 className={heading}>{florida.requirements.title}</h2>
+        <p className={body}>{florida.requirements.intro}</p>
+        <DataTable
+          caption={florida.requirements.title}
+          columns={florida.requirements.columns}
+          rows={florida.requirements.rows}
+        />
       </Section>
 
       <Section>
-        <h2 className={heading}>{florida.localImpact.title}</h2>
-        <p className={body}>{florida.localImpact.intro}</p>
-        <DataTable caption={florida.localImpact.title} columns={florida.localImpact.columns} rows={florida.localImpact.rows} />
+        <h2 className={heading}>{florida.locationImpact.title}</h2>
+        <p className={body}>{florida.locationImpact.intro}</p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {florida.locationImpact.items.map((item) => (
+            <article key={item.title} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-base font-semibold text-ink">{item.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
+            </article>
+          ))}
+        </div>
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{florida.services.title}</h2>
-        <p className={body}>{florida.services.intro}</p>
+        <h2 className={heading}>{florida.projectTypes.title}</h2>
+        <p className={body}>{florida.projectTypes.intro}</p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {florida.projectTypes.cards.map((card) => (
+            <Link
+              key={card.href}
+              href={card.href}
+              className="group rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)] transition hover:border-brand"
+            >
+              <h3 className="font-heading text-lg font-semibold text-ink group-hover:text-brand-strong">
+                {card.title}
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{card.body}</p>
+            </Link>
+          ))}
+        </div>
+      </Section>
+
+      <Section>
+        <h2 className={heading}>{florida.trades.title}</h2>
+        <p className={body}>{florida.trades.intro}</p>
         <div className="mt-10 grid gap-10 md:grid-cols-3">
-          {florida.services.groups.map((group) => (
+          {florida.trades.groups.map((group) => (
             <div key={group.label}>
-              <h3 className="font-heading text-lg font-semibold">{group.label}</h3>
+              <h3 className="font-heading text-lg font-semibold text-ink">{group.label}</h3>
               <ul className="mt-4 space-y-2">
                 {group.links.map((link) => (
-                  <li key={link.href}>
-                    <Link href={link.href} className="text-sm text-ink hover:text-brand-strong hover:underline">
+                  <li key={link.href} className="border-b border-line pb-2">
+                    <Link href={link.href} className="text-sm font-medium text-ink hover:text-brand-strong hover:underline">
                       {link.title}
                     </Link>
                   </li>
@@ -143,26 +172,32 @@ export function FloridaView() {
         </div>
       </Section>
 
-      <AreaBriefs {...florida.briefs} />
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
+      <Section tint>
+        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{florida.cities.title}</h2>
-            <p className={body}>{florida.cities.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
-              {florida.cities.items.map((city) => (
-                <li key={city.name} className="border-b border-line py-2 text-sm text-ink">
-                  {"href" in city && city.href ? (
-                    <Link href={city.href} className="font-semibold hover:text-brand-strong hover:underline">
-                      {city.name}
-                    </Link>
-                  ) : (
-                    city.name
-                  )}
-                </li>
+            <h2 className={heading}>{florida.regions.title}</h2>
+            <p className={body}>{florida.regions.intro}</p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-3">
+              {florida.regions.groups.map((group) => (
+                <div key={group.region} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+                  <h3 className="font-heading text-base font-semibold text-ink">{group.region}</h3>
+                  <p className="mt-1 text-xs leading-5 text-ink-soft">{group.note}</p>
+                  <ul className="mt-3 space-y-1.5 border-t border-line pt-3">
+                    {group.cities.map((city) => (
+                      <li key={city.name} className="text-sm text-ink">
+                        {"href" in city && city.href ? (
+                          <Link href={city.href} className="font-semibold text-brand-strong hover:underline">
+                            {city.name} →
+                          </Link>
+                        ) : (
+                          city.name
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
           <FramedImage
             section="florida"
@@ -174,103 +209,90 @@ export function FloridaView() {
         </div>
       </Section>
 
-      <Section tint>
-        <h2 className={heading}>{florida.projects.title}</h2>
-        <p className={body}>{florida.projects.intro}</p>
-        <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {florida.projects.groups.map((group) => (
-            <li key={group.title} className="border-t border-line pt-4">
-              <p className="font-heading text-base font-semibold text-ink">{group.title}</p>
-              <p className="mt-2 text-sm text-ink-soft">{group.body}</p>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
       <Section>
-        <h2 className={heading}>{florida.steps.title}</h2>
-        <p className={body}>{florida.steps.intro}</p>
-        <ol className="mt-8 grid gap-6 md:grid-cols-3">
-          {florida.steps.items.map((item, index) => (
-            <li key={item.title} className="border-t border-line pt-4">
-              <p className="text-sm font-semibold text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-lg font-semibold">{item.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-ink-soft">{item.body}</p>
+        <h2 className={heading}>{florida.workflowAndDeliverables.workflowTitle}</h2>
+        <ol className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {florida.workflowAndDeliverables.steps.map((step) => (
+            <li key={step.title} className="rounded-xl border border-line bg-surface p-5 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-base font-semibold text-ink">{step.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{step.body}</p>
             </li>
           ))}
         </ol>
-        <div className="mt-10 flex flex-wrap items-center gap-4">
-          <p className="font-heading text-lg font-semibold">{florida.steps.prompt}</p>
-          <Button href="#upload">{florida.steps.cta}</Button>
+
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
+          <div>
+            <h2 className={heading}>{florida.workflowAndDeliverables.receiveTitle}</h2>
+            <dl className="mt-6 border-t border-line">
+              {florida.workflowAndDeliverables.deliverables.map((item) => (
+                <div key={item.title} className="border-b border-line py-3">
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="mt-1 text-sm text-ink-soft">{item.body}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <div>
+            <h2 className={heading}>{florida.workflowAndDeliverables.sendTitle}</h2>
+            <ul className="mt-6 list-disc space-y-3 pl-5 text-sm leading-6 text-ink-soft">
+              {florida.workflowAndDeliverables.sendItems.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
         </div>
       </Section>
 
       <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
-          <div>
-            <h2 className={heading}>{florida.start.title}</h2>
-            <p className={body}>{florida.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{florida.start.drawingsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {florida.start.drawings.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{florida.start.detailsLabel}</h3>
-            <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
-              {florida.start.details.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h2 className={heading}>{florida.pricing.title}</h2>
-            <p className={body}>{florida.pricing.intro}</p>
-            <DataTable
-              caption={florida.pricing.title}
-              columns={florida.pricing.columns}
-              rows={florida.pricing.items.map((item) => [item.title, item.body])}
-            />
-          </div>
-        </div>
-      </Section>
-
-      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <h2 className={heading}>{florida.nearby.title}</h2>
-            <p className={body}>{florida.nearby.intro}</p>
-            <ul className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3">
-              {florida.nearby.items.map((item) => {
-                const href = statePageHref(item);
+            <h2 className={heading}>{florida.pricingAndNearby.pricingTitle}</h2>
+            <p className={body}>{florida.pricingAndNearby.pricingIntro}</p>
+            <DataTable
+              caption={florida.pricingAndNearby.pricingTitle}
+              columns={florida.pricingAndNearby.columns}
+              rows={florida.pricingAndNearby.rows}
+            />
+            <p className="mt-5 text-sm">
+              <Link href={florida.pricingAndNearby.pricingHref} className="font-semibold text-brand-strong hover:underline">
+                {florida.pricingAndNearby.pricingLinkLabel} →
+              </Link>
+            </p>
+          </div>
+          <div className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{florida.pricingAndNearby.nearbyTitle}</h2>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">{florida.pricingAndNearby.nearbyIntro}</p>
+            <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-2">
+              {florida.pricingAndNearby.nearbyStates.map((st) => {
+                const href = statePageHref(st);
                 return (
-                  <li key={item} className="border-b border-line py-2 text-sm text-ink">
+                  <li key={st} className="border-b border-line py-2 text-sm text-ink">
                     {href ? (
                       <Link href={href} className="font-medium text-brand-strong hover:underline">
-                        {item}
+                        {st}
                       </Link>
                     ) : (
-                      item
+                      st
                     )}
                   </li>
                 );
               })}
             </ul>
-          </div>
-          <div className="mx-auto w-full max-w-[420px] lg:mx-0 lg:ml-auto">
-            <UsMap />
+            <div className="mt-6">
+              <UsMap />
+            </div>
           </div>
         </div>
       </Section>
 
-      <Section tint>
+      <Section>
         <h2 className={heading}>{florida.faq.title}</h2>
         <div className="mt-6">
           <FloridaFaq />
         </div>
       </Section>
 
-      <Section id="upload">
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14">
           <div>
             <h2 className={heading}>{florida.finalCta.title}</h2>
