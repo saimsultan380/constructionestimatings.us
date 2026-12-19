@@ -2,285 +2,129 @@ export const hvac = {
   seo: {
     title: "HVAC Estimating Services | HVAC Takeoff Services",
     description:
-      "HVAC estimating services for equipment, duct, and piping. Upload mechanical plans, get a free quote, and an itemized HVAC estimate in 24 to 48 hours.",
+      "HVAC estimating services and HVAC takeoff services for equipment, ductwork, piping, and controls. Upload mechanical plans for a free quote in 24 to 48 hours.",
     path: "/hvac-estimating-services/",
   },
   hero: {
     title: "HVAC Estimating Services for Equipment, Duct, and Piping",
-    body: "Heating, ventilation, and air conditioning (HVAC) equipment, duct, piping, and controls are counted from your mechanical plans, then priced for material and labor. Mechanical contractors upload plans, get a free quote first, and receive an itemized HVAC estimate in 24 to 48 hours.",
+    body: "Upload your mechanical plans, equipment schedules, duct layouts, and specifications. We quantify rooftop units, air handlers, ductwork, hydronic and refrigerant piping, air devices, and insulation, then deliver a takeoff or priced HVAC bid estimate after you approve a free upfront quote.",
     stats: [
-      { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "EA + LF + LB", label: "equipment, duct, and piping in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "24 to 48 hrs", label: "typical turnaround for most mechanical sets" },
+      { value: "EA + LF + SF", label: "equipment, duct area, piping & air devices" },
+      { value: "50 states", label: "remote estimating with ZIP-code pricing" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload HVAC Plans",
-    secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate HVAC. We do not install, balance, start up, or design it.",
+    secondaryCta: "Get a Free HVAC Quote",
+    note: "Free quote before work starts. NDA on request. We estimate from drawings only and do not design, install, start up, or balance HVAC systems.",
   },
-  cover: {
-    title: "What HVAC Estimating Services Include: Schedules, Duct, and Piping",
-    paragraphs: [
-      "HVAC estimating services count equipment, duct, piping, insulation, and controls from your drawings, then price material and labor. An HVAC estimator completes the takeoff by system and delivers an itemized estimate you can bid from.",
-      "Need HVAC takeoff services for one bid, or an HVAC estimator on call all year? Estimating for HVAC covers packaged units, air handlers, duct, and hydronic piping from first budget to final bid, so you can price more mechanical work without adding payroll.",
-    ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "Packaged rooftop units",
-      "Air handlers and fans",
-      "VAV and terminal units",
-      "Sheet metal duct",
-      "Diffusers, grilles, and dampers",
-      "Hydronic and refrigerant piping",
-      "Duct and pipe insulation",
-      "Controls and equipment connections",
-    ],
+  overview: {
+    title: "What Our HVAC Estimating Services Cover From Mechanical Plans",
+    lead: "HVAC estimating services from Construction Estimations turn mechanical floor plans, riser diagrams, and equipment schedules into organized takeoff quantities and itemized material and labor budgets. Whether you need HVAC takeoff services for one bid or an HVAC estimator on call, every scope stays clearly separated.",
   },
-  method: {
-    title: "How Duct Area Is Counted Before HVAC Estimating Turns It Into a Bid",
-    intro: "Duct estimating starts with size and length, then fittings and waste sit on their own lines.",
-    note: "Rectangular duct sheet metal is the perimeter of the duct times its length. Fittings, joints, and waste are not buried in that number.",
-    columns: ["Quantity", "How it is built", "How we show it"],
+  ductAndMath: {
+    title: "Duct Estimating, Sheet Metal Surface Area, and System Units",
+    intro:
+      "Measuring straight duct linear footage alone leaves out the fittings and surface area that drive shop fabrication and field labor. We separate straight rectangular and round duct from elbows, transitions, taps, dampers, and duct liner or wrap.",
+    columns: ["HVAC element", "How we measure it", "Unit"],
     rows: [
-      ["Duct length", "Measured by size from the duct layout", "Linear feet of each duct size"],
-      ["Sheet metal area", "Perimeter times length", "Square feet before fittings"],
-      ["Fittings", "Elbows, transitions, and taps counted from the layout", "Each, listed by size"],
-      ["Waste and overage", "A separate allowance for cuts and offal", "Shown on its own line so you can change it"],
+      ["Packaged RTUs, AHUs, splits & fans", "Counted by equipment tag, tonnage/CFM, and voltage from schedules", "EA"],
+      ["VAV & fan-powered terminal units", "Counted from plans and terminal schedules", "EA"],
+      ["Rectangular & round ductwork", "Measured by size/gauge; straight perimeter x length for sheet-metal SF/LB", "LF, SF, LB"],
+      ["Duct fittings, dampers & taps", "Elbows, transitions, reducers, volume/fire/smoke dampers counted by size", "EA"],
+      ["Diffusers, grilles, registers & louvers", "Counted by neck/face size and model tag from RCPs and schedules", "EA"],
+      ["HVAC piping & specialties", "Chilled/hot/condenser water, refrigerant, and condensate lines + valves", "LF, EA"],
+      ["Duct & pipe insulation", "Material type and thickness from specs and details", "SF, LF"],
+      ["Mechanical-plan controls", "Thermostats and sensors shown on mechanical sheets (excludes BAS programming)", "EA"],
     ],
-    example:
-      "Illustrative example: a 12 by 8 inch duct, 30 feet long, has a perimeter of 40 inches, or 3.33 feet. Sheet metal area is 3.33 times 30, which is 100 square feet, before fittings. A 10 percent waste allowance adds 10 square feet, for 110 square feet of that duct size. Elbows and taps are counted separately.",
-    prompt: "Mechanical bid due this week? Get your free HVAC quote and see your price first.",
-    cta: "Get HVAC Quote",
+    exampleTitle: "Illustrative Rectangular Duct Area Example",
+    exampleBody:
+      "Consider a 12 in x 8 in rectangular duct run measuring 30 ft long: perimeter = 2 x (12 + 8) = 40 in = 3.33 ft. Sheet-metal surface area = 3.33 ft x 30 ft = 100 SF net before fittings. Adding an illustrative 10% cut/offal allowance yields 110 SF, while elbows, transitions, and branch taps are counted separately.",
+    prompt: "Mechanical bid due soon? Send your duct layouts and equipment schedules.",
+    cta: "Get a Free HVAC Quote",
   },
-  services: {
-    title: "HVAC Takeoff Services and HVAC Estimating Services We Offer",
-    intro: "Pick the HVAC estimate that fits the job, from a duct count to full HVAC cost estimating.",
-    takeoffLabel: "HVAC Takeoff Services",
-    takeoff: [
-      {
-        title: "Equipment Takeoffs",
-        body: "Rooftop units, air handlers, fans, and terminal units counted from the equipment schedule. Tonnage, voltage, and tags are listed as the drawings show them.",
-      },
-      {
-        title: "Duct Estimating",
-        body: "Rectangular and round duct measured by size and length from the duct layout. Fittings, dampers, and hangers are counted separately from straight duct.",
-      },
-      {
-        title: "Air Device Takeoffs",
-        body: "Diffusers, grilles, registers, and louvers counted from plans and schedules. Each type and size is listed so the quote matches the spec.",
-      },
-      {
-        title: "Piping Takeoffs",
-        body: "Hydronic, condensate, and refrigerant piping measured in linear feet by size. Valves and specialties are counted from the piping drawings.",
-      },
-      {
-        title: "Insulation and Controls Takeoffs",
-        body: "Duct and pipe insulation measured from the spec and details. Control devices shown on the mechanical plans are counted by type.",
-      },
-    ],
-    estimatingLabel: "HVAC Estimating and Pricing Services",
-    estimating: [
-      {
-        title: "HVAC Estimating Services",
-        body: "Material and labor priced from the takeoff, with scope, assumptions, and exclusions written out. Use the HVAC estimate to bid and to defend the number.",
-      },
-      {
-        title: "HVAC Plumbing Estimating",
-        body: "HVAC plumbing estimating prices piping on the mechanical drawings, including hydronic and condensate lines. Domestic plumbing is a separate trade and is not mixed in.",
-      },
-      {
-        title: "HVAC Labor and Material Splits",
-        body: "Labor hours are built from system, height, and access, with your rates or stated assumptions. Material-only and labor-only options are shown on separate lines.",
-      },
-      {
-        title: "Equipment Package Pricing",
-        body: "Equipment is priced from your supplier quotes when you send them, or from stated allowances. Each unit stays on its own line.",
-      },
-      {
-        title: "HVAC Revision Pricing",
-        body: "Fast pricing when the schedule, duct size, or piping route changes. You get a clear number to approve before the bid goes out.",
-      },
-    ],
-  },
-  steps: {
-    title: "How to Estimate HVAC Jobs From Plans, Schedules, and Specs",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Upload and get your quote",
-        body: "Upload mechanical plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "An HVAC estimator runs a digital takeoff of equipment, duct, and piping. Quantities are priced with ZIP-code-based material and labor rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks counts, lengths, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your plans for a free quote.",
-    cta: "Get My HVAC Estimate",
-  },
-  comparison: {
-    title: "Equipment vs Duct and Piping: What Changes in HVAC Estimating",
-    intro: "HVAC estimating splits big equipment from the distribution that feeds it, because each one is bought and installed differently.",
-    columns: ["Factor", "Equipment", "Duct and piping"],
-    rows: [
-      ["Main unit", "Each unit from the schedule", "Linear feet, pounds, or square feet"],
-      ["Cost driver", "Supplier quote and lead time", "Sheet metal, pipe, fittings, and labor"],
-      ["What we need", "Equipment schedule and specs", "Duct layout and piping plans"],
-      ["Labor", "Set, connect, and start-up hours if shown", "Hang, fit, and insulate by size and height"],
-      ["References", "IMC and the project spec", "SMACNA duct standards and the spec"],
-    ],
-  },
-  scope: {
-    title: "HVAC Takeoff Scope by System: What We Count and in Which Units",
-    intro: "Each system is counted in the unit it is bought and installed in, so material and labor line up.",
-    columns: ["Element", "What we measure", "Units"],
-    rows: [
-      ["Packaged and split equipment", "Units from the equipment schedule", "EA"],
-      ["Air handlers and fans", "Units, with capacity as scheduled", "EA"],
-      ["Terminal units", "VAV boxes and fan-powered boxes", "EA"],
-      ["Sheet metal duct", "Straight duct by size, plus fittings", "LF, SF, LB, EA"],
-      ["Air devices", "Diffusers, grilles, registers, louvers", "EA"],
-      ["Piping", "Hydronic, condensate, and refrigerant pipe", "LF"],
-      ["Valves and specialties", "Valves, strainers, and air separators", "EA"],
-      ["Insulation", "Duct wrap and pipe insulation", "SF, LF"],
-      ["Controls on mechanical plans", "Devices shown for the HVAC scope", "EA"],
-      ["Hangers and supports", "As shown or as a stated allowance", "EA, LF"],
-    ],
-    key: "Key: EA = each. LF = linear feet. SF = square feet. LB = pounds. VAV = variable air volume.",
-  },
-  pricingMethod: {
-    title: "What Goes Into HVAC Cost Estimating: Our Pricing Checks",
-    intro: "HVAC cost estimating you can defend starts with transparent pricing, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Equipment schedule", body: "each unit listed with the tag and data the drawings show" },
-      { title: "Duct by size", body: "straight duct and fittings counted separately" },
-      { title: "Piping by size", body: "pipe, fittings, and valves taken from the piping plans" },
-      { title: "Insulation", body: "thickness and type taken from the spec" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Current material costs", body: "follow supplier pricing for your ZIP code" },
-      { title: "Your equipment quotes", body: "used when you send them, so the big units match your buyout" },
-      { title: "Height and access", body: "called out when they change labor" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Assumptions log", body: "missing sizes, alternates, and allowances written down" },
-      { title: "Second-estimator review", body: "counts, lengths, and totals checked before delivery" },
-    ],
-  },
-  types: {
-    title: "HVAC Project Types We Price, From Fit-Outs to Central Plants",
-    intro: "Every mechanical job has its own systems and cost drivers, so we price them differently.",
+  systemBreakdowns: {
+    title: "Equipment Schedules, HVAC Piping, Air Distribution, and Controls",
     groups: [
-      { title: "Tenant improvements", body: "rooftop units, VAV, and duct changes in existing buildings" },
-      { title: "Offices and retail", body: "packaged units, split systems, and air distribution" },
-      { title: "Schools and public buildings", body: "air handlers, duct, and hydronic piping" },
-      { title: "Multifamily", body: "split systems, exhaust, and common-area equipment" },
-      { title: "Warehouses", body: "rooftop units, makeup air, and simple duct runs" },
-      { title: "Central plants", body: "chillers, boilers, and piping shown on the mechanical set" },
+      {
+        heading: "Equipment Takeoff & Schedule Review (23 73 00 / 23 74 00)",
+        body: "Rooftop units, air-handling units, condensing units, furnaces, supply/exhaust fans, and pumps extracted directly from equipment schedules by tag, capacity, and electrical/curb notes without inventing unscheduled specs.",
+      },
+      {
+        heading: "HVAC Piping vs. Domestic Plumbing (23 21 00)",
+        body: "For contractors searching HVAC plumbing estimating, we measure chilled-water, hot-water, condenser-water, refrigerant, and condensate lines plus valves and strainers, keeping domestic water, sanitary, and storm piping strictly separate.",
+      },
+      {
+        heading: "Air Distribution, Insulation & Controls (23 07 00 / 23 09 00 / 23 37 00)",
+        body: "Supply diffusers, return/exhaust grilles, louvers, fire/smoke dampers, and specified duct/pipe insulation thicknesses; control devices shown on mechanical sheets are counted without assuming BAS programming, wiring, or commissioning.",
+      },
+    ],
+    csiColumns: ["CSI Division 23 section", "HVAC scope & reference standards (per project spec)"],
+    csiRows: [
+      ["23 07 00 - HVAC Insulation", "Duct wrap, board, liner, and hydronic/refrigerant pipe insulation thickness"],
+      ["23 09 00 - Instrumentation & Control", "Scheduled thermostats, sensors, and control dampers shown on mechanical plans"],
+      ["23 21 00 - Hydronic Piping and Pumps", "Heating/chilled/condenser water pipe, valves, strainers, and pumps"],
+      ["23 31 00 / 23 34 00 / 23 37 00", "HVAC ducts/casings (SMACNA), HVAC fans, and air outlets/inlets (IMC/ASHRAE)"],
+      ["23 73 00 / 23 74 00 - AHUs & Outdoor Equipment", "Central-station air handlers, packaged rooftop units, split systems & terminals"],
     ],
   },
-  csi: {
-    title: "HVAC CSI Divisions, Codes, and Standards We Organize By",
-    intro: "Every HVAC scope is organized by MasterFormat section and tied to the codes your plans reference.",
-    columns: ["Equipment and controls", "Distribution", "Codes and standards"],
+  takeoffVsCostAndChallenges: {
+    title: "HVAC Takeoff Services vs. Cost Estimating & Common Bid Checks",
+    columns: ["Bid check / comparison", "How Construction Estimations handles it"],
     rows: [
-      ["Packaged Outdoor HVAC Equipment (23 74 00)", "HVAC Ducts and Casings (23 31 00)", "International Mechanical Code"],
-      ["Air-Handling Units (23 73 00)", "Hydronic Piping and Pumps (23 21 00)", "Project specifications"],
-      ["HVAC Fans (23 34 00)", "HVAC Insulation (23 07 00)", "SMACNA duct construction standards"],
-      ["Instrumentation and Control for HVAC (23 09 00)", "Air Outlets and Inlets (23 37 00)", "ASHRAE guidance named in the spec"],
+      [
+        "HVAC takeoff vs. HVAC cost estimating",
+        "Takeoff-only stops at EA, LF, SF, and LB quantities; cost estimating adds ZIP-code material, labor hours, and your equipment quotes",
+      ],
+      [
+        "Missing fittings & mixed duct sizes",
+        "Elbows, transitions, and taps are separated from straight duct per size so fabrication and labor stay visible",
+      ],
+      [
+        "Equipment buyout & vendor quotes",
+        "Major RTUs, AHUs, and VAVs sit on distinct lines so you can plug in exact manufacturer distributor quotes",
+      ],
+      [
+        "Control & electrical boundaries",
+        "Line-voltage power wiring and BAS programming are flagged as exclusions unless specified in your scope",
+      ],
+      [
+        "Height, access & addenda revisions",
+        "High-bay rigging/access notes and addenda revisions are logged clearly in the assumptions sheet",
+      ],
     ],
   },
-  software: {
-    title: "HVAC Estimation Software and Takeoff Tools We Use",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
+  processAndDeliverables: {
+    processTitle: "How to Estimate HVAC Jobs in 3 Clear Steps",
+    steps: [
+      { title: "1. Upload mechanical plans & ZIP code", body: "Send PDF/DWG mechanical plans, equipment schedules, specs, and bid date for a free quote." },
+      { title: "2. Digital takeoff & ZIP-code pricing", body: "We measure equipment, duct, piping, and insulation in Bluebeam Revu, PlanSwift, On-Screen Takeoff, or STACK and apply RSMeans data, CostWorks, or your quotes." },
+      { title: "3. Second-estimator check & delivery", body: "A senior estimator audits schedules, duct sizes, and totals before sending Excel, PDF, and marked-up sheets." },
+    ],
+    sendTitle: "Documents Required for an HVAC Estimate",
+    sendItems: [
+      "Mechanical floor plans, duct layouts, piping plans, riser diagrams, and RCPs (PDF or DWG)",
+      "Equipment schedules, control diagrams, Division 23 specs, and issued addenda",
+      "Project ZIP code, bid date, and any equipment vendor quotes or labor rates to apply",
+    ],
+    receiveTitle: "What Contractors Receive in Excel and PDF",
+    receiveItems: [
+      { title: "Itemized Excel & PDF estimate", body: "Equipment tags, duct sizes/weights, piping LF, insulation, and labor hours with separate overhead and profit." },
+      { title: "Marked-up mechanical plans", body: "Color-coded PDF overlays confirming every duct run, terminal, diffuser, and pipe measured." },
+      { title: "Assumptions & exclusions log", body: "Written notes on control wiring, TAB/commissioning exclusions, and schedule conflicts." },
+    ],
+  },
+  pricingAndCoverage: {
+    pricingTitle: "HVAC Pricing, Turnaround & 50-State Remote Coverage",
+    columns: ["Quote factor", "Why it matters"],
     rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your supplier quotes and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
+      ["Plan volume & system count", "Central chiller/boiler plants and multi-zone VAVs take longer than simple RTU shells"],
+      ["Duct, piping, equipment, or full scope", "Order only the systems you are bidding or the complete mechanical package"],
+      ["Schedule & spec completeness", "Clear equipment schedules and riser diagrams speed up verification"],
+      ["Turnaround", "Most sets deliver in 24 to 48 hours; large or incomplete sets take longer"],
     ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your HVAC Takeoff",
-    intro: "Send what you have, and your quote confirms what can be priced.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Mechanical plans, schedules, and details (PDF or DWG)",
-      "Duct layouts, piping plans, and equipment specifications",
-      "Addenda and your equipment quotes, if you have them",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Full HVAC scope, or duct, piping, or equipment only",
-      "Your labor rates, if you want the estimate to use them",
-    ],
-  },
-  includes: {
-    title: "What Your HVAC Estimate Includes",
-    intro: "An itemized package you can bid from, with equipment, duct, and piping accounted for.",
-    items: [
-      { title: "HVAC takeoff", body: "equipment, duct, and piping quantities" },
-      { title: "Equipment list", body: "tags and data from the schedule" },
-      { title: "Duct list", body: "sizes, lengths, and fittings" },
-      { title: "Piping list", body: "sizes, lengths, and valves" },
-      { title: "Insulation", body: "duct and pipe, from the spec" },
-      { title: "Labor hours", body: "by system, height, and access" },
-      { title: "Waste allowance", body: "shown as its own line" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was counted" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-    ],
-  },
-  why: {
-    title: "Why Mechanical Contractors Choose HVAC Estimating Services",
-    intro: "Speed, clear quantities, and a written trail for every number.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Equipment, Duct, and Piping Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our HVAC takeoff services work project by project. Construction Estimations is an estimating company on call, with an HVAC estimator for hire when your bid calendar fills up.",
-  },
-  pricing: {
-    title: "HVAC Estimating Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Plan size and number of systems", body: "more equipment and duct means more counting time" },
-      { title: "Plan completeness", body: "schedules and duct layouts move faster" },
-      { title: "Duct, piping, equipment, or all three", body: "each system adds its own takeoff" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "HVAC Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for HVAC estimating services near me? We work online with mechanical contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "HVAC estimating services California",
-      "HVAC estimating services Texas",
-      "HVAC estimating services Florida",
-      "HVAC estimating services Georgia",
-      "HVAC estimating services Arizona",
-      "HVAC estimating services Illinois",
-      "HVAC estimating services Minnesota",
-      "HVAC estimating services Colorado",
-    ],
+    coverageNote:
+      "We serve mechanical and HVAC contractors remotely across all 50 states using ZIP-code-based pricing and NDA protection on request.",
   },
   faq: {
     title: "HVAC Estimating FAQs",
@@ -288,53 +132,48 @@ export const hvac = {
       {
         question: "What do HVAC estimating services include?",
         answer:
-          "A takeoff of equipment, duct, piping, insulation, and controls shown on the mechanical plans, plus material and labor pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "You receive itemized counts and measurements for HVAC equipment, rectangular and round ductwork, fittings, diffusers/grilles, hydronic and refrigerant piping, insulation, and mechanical-plan controls, plus marked-up PDF sheets, an editable Excel workbook, and written assumptions checked by a second estimator.",
       },
       {
-        question: "How much does HVAC cost estimating cost?",
+        question: "How much do HVAC estimating services cost and how long does estimation take?",
         answer:
-          "Cost depends on plan size, number of systems, completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
+          "Fees depend on sheet volume, system complexity, and whether you need a takeoff only or priced estimate. Every job starts with a free upfront quote (the completed estimate is paid), with most deliverables arriving in 24 to 48 hours.",
       },
       {
-        question: "How long does HVAC estimation take?",
+        question: "How do you estimate HVAC jobs from mechanical plans?",
         answer:
-          "Most HVAC takeoffs and estimates are delivered in 24 to 48 hours. Large plan sets or incomplete schedules can take longer, so share your bid due date when you upload.",
+          "We cross-check equipment schedules against mechanical floor plans, measure duct runs and fittings by size, take off hydronic/refrigerant piping and valves by line size, add specified insulation, and apply your labor rates or ZIP-code cost benchmarks.",
       },
       {
-        question: "How to estimate HVAC jobs?",
+        question: "What is the difference between HVAC takeoff services and HVAC cost estimating?",
         answer:
-          "Start with the equipment schedule, then measure duct and piping by size, then add fittings, insulation, labor, waste, overhead, and profit. We do that from your plans and show each input in the assumptions log.",
-      },
-      {
-        question: "What is the difference between an HVAC takeoff and an HVAC estimate?",
-        answer:
-          "An HVAC takeoff is the quantities: equipment counts, duct, and piping lengths. An HVAC estimate prices those quantities with material, labor, overhead, and profit so you can bid.",
-      },
-      {
-        question: "Can I order HVAC takeoff services without a full estimate?",
-        answer:
-          "Yes. HVAC takeoff services can stop at quantities. Use them to request supplier quotes or build your own HVAC estimate.",
-      },
-      {
-        question: "Do you design, install, or balance HVAC systems?",
-        answer:
-          "No. We estimate from plans. We do not design systems, run load calculations, install equipment, start it up, or balance airflow. We count and price what the drawings show.",
-      },
-      {
-        question: "Can I hire an HVAC estimator for one project or for the year?",
-        answer:
-          "Either. Send one job, or keep an HVAC estimator on call when bids stack up. Each job still starts with a free quote.",
+          "HVAC takeoff services provide measured quantities only (EA, LF, SF, LB) for vendor buyout quotes and internal pricing. HVAC cost estimating adds localized material pricing, crew installation hours, waste allowances, and separate overhead and profit.",
       },
       {
         question: "Do you include domestic plumbing in HVAC plumbing estimating?",
         answer:
-          "No. HVAC plumbing estimating covers piping on the mechanical plans, such as hydronic and condensate lines. Domestic water, waste, and fixtures stay out of the HVAC scope.",
+          "No, HVAC piping covers hydronic heating/chilled water, condenser water, refrigerant lines, and condensate drains on mechanical sheets; domestic water, sanitary waste, and storm drainage belong to a separate plumbing scope.",
+      },
+      {
+        question: "Do you design, install, start up, or test and balance HVAC systems?",
+        answer:
+          "No, Construction Estimations estimates from project documents remotely and does not perform mechanical engineering, load calculations, equipment supply, installation, startup, or testing and balancing (TAB).",
+      },
+      {
+        question: "Can you use our equipment distributor quotes and crew labor rates?",
+        answer:
+          "Yes, attach your vendor equipment quotes or in-house labor rates when uploading your plans so our estimator plugs those exact numbers into your bid workbook.",
+      },
+      {
+        question: "Can I order a duct-only takeoff or request revisions for addenda?",
+        answer:
+          "Yes, you can request a duct-only, equipment-only, or full HVAC estimate for a single bid or ongoing work, and submit addenda later for a scoped revision quote.",
       },
     ],
   },
   finalCta: {
-    title: "Get Your HVAC Takeoff Counted Before the Mechanical Bid Is Due",
-    body: "Upload your mechanical plans to Construction Estimations for HVAC estimating services with a free quote before work starts.",
+    title: "Upload Your HVAC Plans and Request a Free Estimate Quote",
+    body: "Send your mechanical drawings, equipment schedules, specs, and project ZIP code to Construction Estimations before bid day.",
     primaryCta: "Upload HVAC Plans",
     secondaryCta: "Request My Free Quote",
     note: "NDA on request. Approve only if the quote fits.",

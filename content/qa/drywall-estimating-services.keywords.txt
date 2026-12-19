@@ -1,0 +1,16 @@
+PRIMARY KEYWORD:
+drywall estimating services
+
+WORKBOOK KEYWORDS INCLUDED:
+drywall takeoff services
+sheetrock estimating services
+drywall takeoff service
+commercial drywall estimator
+drywall contractors construction estimating challenges
+metal stud and drywall estimating
+
+EXCLUDED / BOUNDARIES:
+homeowner "how much does drywall cost" guide
+structural building framing (routed to /framing-estimating-services/)
+acoustic/thermal insulation (routed to /insulation-estimating-services/)
+painting & primers (routed to /painting-estimating-services/)

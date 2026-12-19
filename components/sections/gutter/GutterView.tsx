@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { gutter } from "@/content/gutter";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
-import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { GutterFaq } from "@/components/sections/gutter/GutterFaq";
 
@@ -25,7 +23,7 @@ function DataTable({
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-surface-tint">
             <tr>
@@ -38,7 +36,7 @@ function DataTable({
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={row.join("|")} className="border-b border-line last:border-b-0">
+              <tr key={row[0]} className="border-b border-line last:border-b-0">
                 <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
                   {row[0]}
                 </th>
@@ -83,7 +81,7 @@ export function GutterView() {
                 {gutter.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{gutter.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{gutter.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {gutter.hero.stats.map((stat) => (
                 <div
@@ -112,20 +110,19 @@ export function GutterView() {
       <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{gutter.cover.title}</h2>
-            <p className={body}>{gutter.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{gutter.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {gutter.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
-              ))}
-            </ul>
-            <p className={body}>{gutter.cover.paragraphs[1]}</p>
+            <h2 className={heading}>{gutter.overview.title}</h2>
+            <p className={body}>{gutter.overview.lead}</p>
+            <p className={body}>
+              Order quantity-only{" "}
+              <Link href="/construction-takeoff-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                construction takeoff services
+              </Link>{" "}
+              when you apply your own supplier coil and extrusion pricing, or start from{" "}
+              <Link href="/blueprint-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                blueprint estimating services
+              </Link>{" "}
+              for complete roof-edge labor and material budgets.
+            </p>
           </div>
           <FramedImage
             section="gutter"
@@ -138,113 +135,76 @@ export function GutterView() {
       </Section>
 
       <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+        <div className="grid gap-10 lg:grid-cols-[1.18fr_0.82fr] lg:items-start">
           <div>
-            <h2 className={heading}>{gutter.method.title}</h2>
-            <p className={body}>{gutter.method.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{gutter.method.note}</p>
-            <DataTable caption={gutter.method.title} columns={gutter.method.columns} rows={gutter.method.rows} />
+            <h2 className={heading}>{gutter.measurement.title}</h2>
+            <p className={body}>{gutter.measurement.intro}</p>
+            <DataTable
+              caption={gutter.measurement.title}
+              columns={gutter.measurement.columns}
+              rows={gutter.measurement.rows}
+            />
+            <p className="mt-5 max-w-[68ch] text-sm leading-6 text-ink-soft">{gutter.measurement.gapNote}</p>
           </div>
           <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{gutter.method.example}</p>
+            <h3 className="font-heading text-lg font-semibold text-brand-strong">{gutter.measurement.exampleTitle}</h3>
+            <p className="mt-3 text-sm leading-6 text-ink">{gutter.measurement.exampleBody}</p>
           </aside>
         </div>
       </Section>
 
       <section className="bg-surface px-4 py-2 min-[480px]:px-6">
         <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {gutter.method.prompt}
+          <p className="max-w-[38ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
+            {gutter.measurement.prompt}
           </p>
           <Button href="#upload" variant="onYellow">
-            {gutter.method.cta}
+            {gutter.measurement.cta}
           </Button>
         </div>
       </section>
 
       <Section tint>
-        <h2 className={heading}>{gutter.services.title}</h2>
-        <p className={body}>{gutter.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{gutter.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {gutter.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{gutter.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {gutter.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
+        <h2 className={heading}>{gutter.profilesAndAccessories.title}</h2>
+        <p className={body}>{gutter.profilesAndAccessories.intro}</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {gutter.profilesAndAccessories.groups.map((g) => (
+            <article key={g.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{g.heading}</h3>
+              <p className="mt-3 text-sm leading-6 text-ink-soft">{g.body}</p>
             </article>
           ))}
         </div>
       </Section>
 
       <Section>
-        <h2 className={heading}>{gutter.steps.title}</h2>
-        <p className={body}>{gutter.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {gutter.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{gutter.steps.prompt}</p>
-          <Button href="#upload">{gutter.steps.cta}</Button>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{gutter.comparison.title}</h2>
-        <p className={body}>{gutter.comparison.intro}</p>
-        <DataTable
-          caption={gutter.comparison.title}
-          columns={gutter.comparison.columns}
-          rows={gutter.comparison.rows}
-        />
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{gutter.scope.title}</h2>
-        <p className={body}>{gutter.scope.intro}</p>
-        <DataTable caption={gutter.scope.title} columns={gutter.scope.columns} rows={gutter.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{gutter.scope.key}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{gutter.pricingMethod.title}</h2>
-        <p className={body}>{gutter.pricingMethod.intro}</p>
-        <DataTable
-          caption={gutter.pricingMethod.title}
-          columns={gutter.pricingMethod.columns}
-          rows={gutter.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{gutter.types.title}</h2>
-            <p className={body}>{gutter.types.intro}</p>
+            <h2 className={heading}>{gutter.sectorsAndRoofingVsGutter.title}</h2>
+            <p className={body}>
+              Gutter takeoffs isolate perimeter drainage components cleanly, whether for{" "}
+              <Link href="/residential-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                residential cost estimating services
+              </Link>{" "}
+              on single-family and townhome eaves or{" "}
+              <Link href="/commercial-estimating-service/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                commercial construction estimating services
+              </Link>{" "}
+              involving box gutters and parapet scuppers. When your bid also includes shingles, single-ply membranes, or parapet flashing, combine it with dedicated{" "}
+              <Link href="/roofing-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                roofing estimating services
+              </Link>{" "}
+              and{" "}
+              <Link href="/waterproofing-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                waterproofing estimating
+              </Link>
+              .
+            </p>
+            <DataTable
+              caption={gutter.sectorsAndRoofingVsGutter.title}
+              columns={gutter.sectorsAndRoofingVsGutter.columns}
+              rows={gutter.sectorsAndRoofingVsGutter.rows}
+            />
           </div>
           <FramedImage
             section="gutter"
@@ -254,72 +214,51 @@ export function GutterView() {
             sizes="(min-width: 1024px) 460px, 100vw"
           />
         </div>
-        <dl className="mt-10 border-t border-line">
-          {gutter.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{gutter.csi.title}</h2>
-        <p className={body}>{gutter.csi.intro}</p>
-        <DataTable caption={gutter.csi.title} columns={gutter.csi.columns} rows={gutter.csi.rows} />
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{gutter.software.title}</h2>
-        <p className={body}>{gutter.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {gutter.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{gutter.software.note}</p>
+        <h2 className={heading}>{gutter.costAndReplacement.title}</h2>
+        <p className={body}>
+          For existing buildings or additions tied into an older roof edge,{" "}
+          <Link href="/renovation-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+            renovation estimating services
+          </Link>{" "}
+          keep tear-off and removal linear footage separate from new seamless or sectional gutter runs.
+        </p>
+        <DataTable
+          caption={gutter.costAndReplacement.title}
+          columns={gutter.costAndReplacement.columns}
+          rows={gutter.costAndReplacement.rows}
+        />
       </Section>
 
       <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-2">
+        <h2 className={heading}>{gutter.processAndDeliverables.processTitle}</h2>
+        <ol className="mt-8 grid gap-6 md:grid-cols-3">
+          {gutter.processAndDeliverables.steps.map((s) => (
+            <li key={s.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{s.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{s.body}</p>
+            </li>
+          ))}
+        </ol>
+
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{gutter.start.title}</h2>
-            <p className={body}>{gutter.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{gutter.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {gutter.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{gutter.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {gutter.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
+            <h2 className={heading}>{gutter.processAndDeliverables.sendTitle}</h2>
+            <ul className="mt-6 list-disc space-y-3 pl-5 text-sm leading-6 text-ink-soft">
+              {gutter.processAndDeliverables.sendItems.map((item) => (
+                <li key={item}>{item}</li>
               ))}
             </ul>
           </div>
           <div>
-            <h2 className={heading}>{gutter.includes.title}</h2>
-            <p className={body}>{gutter.includes.intro}</p>
+            <h2 className={heading}>{gutter.processAndDeliverables.receiveTitle}</h2>
             <dl className="mt-6 border-t border-line">
-              {gutter.includes.items.map((item) => (
+              {gutter.processAndDeliverables.receiveItems.map((item) => (
                 <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="mt-1 text-sm text-ink-soft">{item.body}</dd>
                 </div>
               ))}
             </dl>
@@ -328,58 +267,24 @@ export function GutterView() {
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{gutter.why.title}</h2>
-        <p className={body}>{gutter.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {gutter.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{gutter.why.close}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{gutter.pricing.title}</h2>
-        <p className={body}>{gutter.pricing.intro}</p>
-        <DataTable
-          caption={gutter.pricing.title}
-          columns={gutter.pricing.columns}
-          rows={gutter.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{gutter.coverage.title}</h2>
-            <p className={body}>{gutter.coverage.body}</p>
-            <p className={body}>{gutter.coverage.note}</p>
+            <h2 className={heading}>{gutter.pricingAndCoverage.pricingTitle}</h2>
+            <p className={body}>
+              Every project begins with a free quote before work starts. See our{" "}
+              <Link href="/pricing/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                estimating pricing and monthly plans
+              </Link>{" "}
+              for single-bid or ongoing support.
+            </p>
+            <DataTable
+              caption={gutter.pricingAndCoverage.pricingTitle}
+              columns={gutter.pricingAndCoverage.columns}
+              rows={gutter.pricingAndCoverage.rows}
+            />
+            <p className="mt-5 text-sm leading-6 text-ink-soft">{gutter.pricingAndCoverage.coverageNote}</p>
           </div>
           <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{gutter.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {gutter.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
         </div>
       </Section>
 
@@ -390,9 +295,7 @@ export function GutterView() {
         </div>
       </Section>
 
-      <RelatedLinks cluster="envelope" excludePath="/gutter-estimating-services/" />
-
-      <Section tint>
+      <Section tint id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{gutter.finalCta.title}</h2>

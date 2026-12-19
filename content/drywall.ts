@@ -2,285 +2,133 @@ export const drywall = {
   seo: {
     title: "Drywall Estimating Services | Drywall Takeoff Services",
     description:
-      "Drywall estimating services for gypsum board, metal studs, and finish. Upload plans, get a free quote, and an itemized drywall estimate in 24 to 48 hours.",
+      "Drywall estimating services and drywall takeoff services for gypsum board, metal studs, and finish levels. Upload plan sets for a free quote in 24 to 48 hrs.",
     path: "/drywall-estimating-services/",
   },
   hero: {
     title: "Drywall Estimating Services for Board, Studs, and Finish",
-    body: "Gypsum board, non-structural metal studs, bead, and finish level are measured from your plans, then priced for material and labor. Drywall contractors upload drawings, get a free quote first, and receive an itemized drywall estimate in 24 to 48 hours.",
+    body: "Upload your architectural floor plans, partition schedules, reflected ceiling plans, and specifications. We quantify gypsum board (Sheetrock), non-structural metal studs, track, bead, and specified finish levels, then deliver an itemized takeoff or priced estimate after you approve a free upfront quote.",
     stats: [
-      { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "SF + LF + EA", label: "board, studs, and bead in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "24 to 48 hrs", label: "typical turnaround for most interiors" },
+      { value: "SF + Sheets + LF", label: "board, studs, track, bead & finish levels" },
+      { value: "50 states", label: "remote estimating with ZIP-code inputs" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Drywall Plans",
-    secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate drywall. We do not hang, finish, or supply it.",
+    secondaryCta: "Get a Free Drywall Quote",
+    note: "Free quote before work starts. NDA on request. We estimate from drawings only and do not hang, tape, finish, or supply drywall.",
   },
-  cover: {
-    title: "What Drywall Estimating Services Include: Board, Framing, and Finish",
-    paragraphs: [
-      "Drywall estimating services measure board area, non-structural studs, track, bead, and the finish level named in the spec. A drywall estimator completes the takeoff by assembly and delivers an itemized estimate you can bid from.",
-      "Need drywall takeoff services for one bid, or a commercial drywall estimator on call all year? Metal stud and drywall estimating covers partitions and ceilings from first budget to final bid, so you can price more work without adding payroll.",
-    ],
-    systemsLabel: "Assemblies at a glance",
-    systems: [
-      "Gypsum board, one or more layers",
-      "Shaft and moisture-resistant board",
-      "Non-structural metal studs",
-      "Track and bridging",
-      "Corner bead and trim",
-      "Joint treatment and finish level",
-      "Ceilings and soffits",
-      "Access panels shown on the plans",
+  overview: {
+    title: "What Drywall Estimating Services and Assembly Takeoffs Cover",
+    lead: "Drywall estimating services from Construction Estimations measure partition types, gypsum board layers, non-structural metal framing, ceilings, soffits, and finish levels directly from your drawings and specifications rather than guessing from gross floor square footage.",
+    assemblies: [
+      "Standard, Type X, moisture-resistant, abuse-resistant & shaft-wall gypsum board",
+      "One-sided vs. two-sided and single-layer vs. multi-layer partition assemblies",
+      "Non-structural metal studs, top/bottom track, deflection track & bridging",
+      "Corner bead, J-bead, control joints, reveals & access panels",
+      "Ceilings, bulkheads, soffits & Level 0 to Level 5 joint finishing",
     ],
   },
-  method: {
-    title: "How Wall Area Becomes Sheets Before Waste and Openings",
-    intro: "A drywall takeoff starts with wall or ceiling area, then converts that area to sheets.",
-    note: "Area is length times height. A 4 by 8 sheet covers 32 square feet. Waste is its own allowance. Openings are listed as a deduction, not hidden in the area.",
-    columns: ["Quantity", "How it is built", "How we show it"],
+  assemblyTakeoff: {
+    title: "Assembly-Based Drywall Takeoff: Board Area, Sheets, and Material Units",
+    intro:
+      "Every partition type carries different layer counts, board thicknesses, and opening deductions. We build quantities wall-type by wall-type and keep net measured area separate from waste.",
+    columns: ["Drywall element", "How we measure it", "Unit"],
     rows: [
-      ["Board area", "Length times height, per side and per layer", "Square feet"],
-      ["Sheets", "Square feet divided by 32", "Sheet count before waste"],
-      ["Studs and track", "Wall length, stud spacing, and height", "Linear feet"],
-      ["Bead and trim", "Outside corners, ends, and reveals", "Linear feet"],
+      ["Gypsum board (Sheetrock)", "Wall/ceiling length x height per face and per layer by board type", "SF, sheets"],
+      ["Shaft-wall & tile backer", "Measured where partition schedules or wet-area details specify them", "SF"],
+      ["Non-structural metal studs", "Stud size, gauge, and spacing along scheduled partition lengths", "LF / EA"],
+      ["Track, deflection & bridging", "Top/bottom track and lateral bracing/furring per wall detail", "LF"],
+      ["Corner bead, J-bead & reveals", "Outside corners, exposed board edges, and ceiling transitions", "LF"],
+      ["Joint compound & tape", "Estimated from specified finish level and documented assembly method", "LF / allowance"],
+      ["Ceilings, soffits & bulkheads", "Reflected ceiling plans separated by flat, sloped, and drop height", "SF, LF"],
+      ["Access panels & opening deductions", "Scheduled panels counted; doors and windows deducted on separate lines", "EA, SF"],
     ],
-    example:
-      "Illustrative example: a wall 40 feet long and 9 feet high is 360 square feet on one side. Both sides are 720 square feet. Divided by 32, that is 22.5 sheets before waste. A 10 percent waste allowance adds about 2.3 sheets, for about 25 sheets. Door and window deductions are listed on their own line.",
-    prompt: "Drywall bid due this week? Get your free drywall quote and see your price first.",
-    cta: "Get Drywall Quote",
+    exampleTitle: "Illustrative Wall-to-Sheet Example",
+    exampleBody:
+      "Consider a 40 ft x 9 ft double-sided partition: one side = 360 SF, both sides = 720 SF net. Dividing by 32 SF (a standard 4x8 ft sheet) equals 22.5 sheets net before openings. Adding an illustrative 10% waste allowance (~2.3 sheets) yields ~25 sheets, with door/window deductions shown on their own line rather than hidden inside wall SF.",
+    prompt: "Need board sheets, metal studs, and finish levels quantified for a bid?",
+    cta: "Get a Free Drywall Quote",
   },
-  services: {
-    title: "Drywall Takeoff Services and Drywall Estimating Services We Offer",
-    intro: "Pick a drywall takeoff service for quantities, or a full price for board, studs, and finish.",
-    takeoffLabel: "Drywall Takeoff Services",
-    takeoff: [
-      {
-        title: "Board Takeoffs",
-        body: "Wall and ceiling board measured by type, thickness, and layer. Each face of a partition is measured, so a double-sided wall is not counted once.",
-      },
-      {
-        title: "Metal Stud Takeoffs",
-        body: "Non-structural studs, track, and bridging measured by size and spacing. This is the partition framing in the drywall scope, not the building frame.",
-      },
-      {
-        title: "Bead and Trim Takeoffs",
-        body: "Corner bead, J-bead, and reveals measured in linear feet from details. Each profile is listed so the order matches the spec.",
-      },
-      {
-        title: "Finish Level Takeoffs",
-        body: "Joint tape, compound, and the finish level are taken from the spec. Level 4 and Level 5 areas are split when the drawings say so.",
-      },
-      {
-        title: "Ceiling and Soffit Takeoffs",
-        body: "Flat ceilings and soffits measured by area, with suspension or framing listed apart from the board. Height is noted when it changes labor.",
-      },
-    ],
-    estimatingLabel: "Drywall Estimating and Pricing",
-    estimating: [
-      {
-        title: "Drywall Estimating Services",
-        body: "Material and labor priced from the takeoff, with scope, assumptions, and exclusions written out. Use the estimate to bid the drywall package.",
-      },
-      {
-        title: "Sheetrock Estimating Services",
-        body: "Sheetrock estimating services here mean gypsum board quantities and the finish on that board. The board type and thickness come from your spec.",
-      },
-      {
-        title: "Hang and Finish Splits",
-        body: "Hang hours and finish hours are priced apart, with your rates or stated assumptions. You can bid hang only, finish only, or both.",
-      },
-      {
-        title: "Commercial Partitions",
-        body: "Rated, shaft, and moisture-resistant assemblies are kept separate from standard board. Each assembly stays on its own lines.",
-      },
-      {
-        title: "Drywall Revision Pricing",
-        body: "Fast updates when the partition type, layer count, or finish level changes. You get a clear list of what changed before the bid goes out.",
-      },
-    ],
-  },
-  steps: {
-    title: "How a Drywall Estimate Moves From Plans to a Bid",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Upload and get your quote",
-        body: "Upload architectural plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "A drywall estimator measures board, studs, and bead by assembly. Quantities are priced with ZIP-code-based material and labor rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks areas, lengths, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your plans for a free quote.",
-    cta: "Get My Drywall Estimate",
-  },
-  comparison: {
-    title: "Metal Stud and Drywall Estimating vs Board on Wood Studs",
-    intro: "Metal stud and drywall estimating adds studs and track. Board on wood studs prices the board and finish, not the building frame.",
-    columns: ["Factor", "Metal stud partitions", "Board on wood studs"],
-    rows: [
-      ["What we count", "Studs, track, board, and finish", "Board, bead, and finish"],
-      ["Stud source", "The partition type on the plan", "Wood framing is a separate takeoff"],
-      ["Main units", "Linear feet of studs plus square feet of board", "Square feet and sheets of board"],
-      ["Labor", "Frame, hang, and finish", "Hang and finish"],
-      ["Not included", "Structural building framing", "Structural building framing"],
-    ],
-  },
-  scope: {
-    title: "Drywall Takeoff Scope: What We Measure and in Which Units",
-    intro: "Each part of the assembly is counted in the unit it is bought and installed in.",
-    columns: ["Element", "What we measure", "Units"],
-    rows: [
-      ["Gypsum board", "Area by type, thickness, and layer", "SF, sheets"],
-      ["Shaft and tile backer", "Area where the plan or spec calls for it", "SF"],
-      ["Metal studs", "Length by size and spacing", "LF"],
-      ["Track", "Top and bottom track", "LF"],
-      ["Bridging and backing", "As shown on the partition type", "LF"],
-      ["Corner bead and trim", "Outside corners, ends, and reveals", "LF"],
-      ["Joint treatment", "Finish level from the spec", "SF"],
-      ["Ceilings and soffits", "Area and framing", "SF, LF"],
-      ["Access panels", "Panels shown on the drawings", "EA"],
-      ["Openings", "Doors and windows deducted or noted", "SF, EA"],
-    ],
-    key: "Key: SF = square feet. LF = linear feet. EA = each. A sheet is 4 by 8 feet, 32 square feet, unless the spec says otherwise.",
-  },
-  pricingMethod: {
-    title: "Drywall Contractors Construction Estimating Challenges We Price in the Open",
-    intro: "Drywall contractors construction estimating challenges usually come from hidden layers, openings, and finish level, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Both faces", body: "each side of a partition measured" },
-      { title: "Layers", body: "one layer or more taken from the assembly" },
-      { title: "Board type", body: "standard, moisture-resistant, shaft, or tile backer from the spec" },
-      { title: "Stud size and spacing", body: "taken from the partition type" },
-      { title: "Openings", body: "doors and windows shown as a deduction you can see" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Bead and trim", body: "counted from corners and details" },
-      { title: "Finish level", body: "taken from the spec, with Level 4 and Level 5 split when both are named" },
-      { title: "Current material costs", body: "follow supplier pricing for your ZIP code" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Second-estimator review", body: "areas, lengths, and totals checked before delivery" },
-    ],
-  },
-  types: {
-    title: "Drywall Project Types We Price From Architectural Plans",
-    intro: "Every drywall job has its own assemblies and finish levels, so we price that sheet set.",
+  metalStudAndFinish: {
+    title: "Metal Stud and Drywall Estimating, Finish Levels, and Ceilings",
     groups: [
-      { title: "Single-family homes", body: "walls, ceilings, and garage board" },
-      { title: "Multifamily", body: "party walls, unit walls, and corridors" },
-      { title: "Commercial interiors", body: "offices, retail, and rated partitions" },
-      { title: "Tenant improvements", body: "new partitions and patches at existing walls" },
-      { title: "Ceilings and soffits", body: "flat ceilings, clouds, and soffits" },
-      { title: "Shafts and wet areas", body: "shaft liner and moisture-resistant board where specified" },
+      {
+        heading: "Metal Stud & Drywall Partition Framing",
+        body: "We quantify non-structural interior metal studs, track, slip/deflection track, bridging, framing around openings, and backing per your partition schedule (CSI 09 22 16). Structural steel and primary building framing remain strictly separate.",
+      },
+      {
+        heading: "Finishing, Taping & Level 0-5 Requirements",
+        body: "Joint tape, compound, corner treatment, and sanding follow the exact finish level named in your specs (Level 0 through Level 5). We never apply one blanket finish rate if lobbies call for Level 5 and utility rooms call for Level 2.",
+      },
+      {
+        heading: "Ceilings, Soffits, Bulkheads & Shafts",
+        body: "Flat ceilings, sloped ceilings, drops, clouds, and shaft walls are measured separately from reflected ceiling plans and sections, noting height bands that affect labor assumptions.",
+      },
     ],
   },
-  csi: {
-    title: "Drywall CSI Divisions and Finish Standards We Organize By",
-    intro: "Every drywall scope is organized by MasterFormat section and tied to the finish level your spec names.",
-    columns: ["Board", "Studs", "Standards"],
+  takeoffVsEstimateAndChallenges: {
+    title: "Drywall Takeoff Service vs. Complete Estimate & Common Bid Challenges",
+    columns: ["Drywall estimating challenge", "How our takeoff & estimate addresses it"],
     rows: [
-      ["Gypsum Board (09 29 00)", "Non-Structural Metal Framing (09 22 16)", "ASTM C1396 for gypsum board"],
-      ["Gypsum Board Assemblies", "Supports for Plaster and Gypsum Board (09 22 00)", "GA-216 for application and finishing"],
-      ["Shaft wall where specified", "Partition types on the drawings", "Finish level in the project spec"],
-      ["Tile backer where specified", "Backing and blocking details", "Manufacturer data you send"],
+      [
+        "Counting one face of a 2-sided wall",
+        "Each partition type specifies one-sided vs. two-sided and single vs. multi-layer board",
+      ],
+      [
+        "Mixing standard, Type X & wet-area board",
+        "Fire-rated, moisture-resistant, abuse-resistant, and shaft liner stay on separate rows",
+      ],
+      [
+        "Blanket finish-level pricing",
+        "Level 0 to Level 5 areas are split per room finish schedule and specs",
+      ],
+      [
+        "Hiding waste or omitting deductions",
+        "Door/window deductions and waste allowances sit on visible, editable lines",
+      ],
+      [
+        "Takeoff-only vs. priced estimate",
+        "Order quantities only (SF/sheets/LF) or add ZIP-code material and hang/finish labor",
+      ],
+    ],
+    csiColumns: ["CSI Division 09 section", "Scope & reference standards (per project spec)"],
+    csiRows: [
+      ["09 22 00 / 09 22 16 - Non-Structural Metal Framing", "Interior partition studs, track, furring, and ceiling suspension framing"],
+      ["09 29 00 - Gypsum Board", "Gypsum board assemblies, Type X, moisture/abuse-resistant, shaft wall, ASTM C1396 & GA-216 finish levels"],
     ],
   },
-  software: {
-    title: "Takeoff Tools We Use for Drywall Quantities",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
+  processAndDeliverables: {
+    processTitle: "How We Prepare a Drywall Estimate in 3 Steps",
+    steps: [
+      { title: "1. Upload plans & ZIP code", body: "Send floor plans, RCPs, partition schedules, specs, and bid date for a free quote." },
+      { title: "2. Assembly takeoff & pricing", body: "We measure board, studs, and finish in Bluebeam Revu, PlanSwift, On-Screen Takeoff, or STACK and price per agreed inputs." },
+      { title: "3. Second-estimator check", body: "A senior estimator audits wall types, openings, and totals before sending Excel, PDF, and markups." },
+    ],
+    sendTitle: "Documents Needed for a Drywall Estimate",
+    sendItems: [
+      "Architectural floor plans, reflected ceiling plans (RCPs), and interior elevations (PDF or DWG)",
+      "Partition type schedules, wall sections, finish schedules, and Division 09 specs/addenda",
+      "Project ZIP code, bid due date, and any client labor rates or supplier quotes to apply",
+    ],
+    receiveTitle: "What You Receive in Excel and PDF",
+    receiveItems: [
+      { title: "Itemized Excel & PDF estimate", body: "Board SF/sheets, stud/track LF, bead, and hang/finish hours with separate overhead and profit." },
+      { title: "Marked-up plan sheets", body: "Color-coded overlays verifying every wall type, ceiling zone, and soffit measured." },
+      { title: "Assumptions & exclusions log", body: "Written notes on finish levels, missing wall heights, opening deductions, and separate trades." },
+    ],
+  },
+  pricingAndCoverage: {
+    pricingTitle: "Drywall Pricing, Turnaround & Commercial Support",
+    columns: ["Quote factor", "Why it matters"],
     rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your supplier quotes and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
+      ["Wall/ceiling area & assembly count", "Multi-layer rated partitions and shaft walls take longer than single-layer shells"],
+      ["Studs + board vs. board only", "Adding non-structural metal stud framing adds LF framing verification"],
+      ["Plan & schedule completeness", "Clear partition types and RCPs eliminate manual RFI assumptions"],
+      ["Turnaround", "Most jobs deliver in 24 to 48 hours; large or incomplete sets take longer"],
     ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Drywall Takeoff",
-    intro: "Send what you have, and your quote confirms what can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Floor plans, reflected ceiling plans, and interior elevations (PDF or DWG)",
-      "Partition types, wall sections, and finish schedules",
-      "Specs and addenda, including the finish level",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Board only, studs and board, or hang and finish",
-      "Your labor rates or supplier quotes, if you want the estimate to use them",
-    ],
-  },
-  includes: {
-    title: "What Your Drywall Estimate Includes",
-    intro: "An itemized package you can bid from, with board, studs, and finish accounted for.",
-    items: [
-      { title: "Board takeoff", body: "area and sheets by type" },
-      { title: "Studs and track", body: "lengths by size" },
-      { title: "Bead and trim", body: "lengths by profile" },
-      { title: "Finish level", body: "from the spec" },
-      { title: "Openings", body: "deductions you can see" },
-      { title: "Labor hours", body: "hang and finish split" },
-      { title: "Waste allowance", body: "shown as its own line" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was measured" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-    ],
-  },
-  why: {
-    title: "Why Drywall Contractors Choose Drywall Estimating Services",
-    intro: "Speed, clear sheet counts, and a written trail for every wall.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Board, Stud, and Bead Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our drywall takeoff services work project by project. Construction Estimations is an estimating company on call, with a commercial drywall estimator for hire when your bid calendar fills up.",
-  },
-  pricing: {
-    title: "Drywall Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Wall and ceiling area", body: "more area and layers means more measuring time" },
-      { title: "Plan completeness", body: "partition types and a finish level move faster" },
-      { title: "Studs, board, or both", body: "metal studs add a framing takeoff inside the drywall scope" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "Drywall Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for drywall estimating services near me? We work online with drywall contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "drywall estimating services California",
-      "drywall estimating services Texas",
-      "drywall estimating services Florida",
-      "drywall estimating services Georgia",
-      "drywall estimating services Arizona",
-      "drywall estimating services Illinois",
-      "drywall estimating services Minnesota",
-      "drywall estimating services Colorado",
-    ],
+    coverageNote:
+      "Need a commercial drywall estimator for one bid or ongoing monthly estimating capacity? We serve contractors across all 50 states remotely with ZIP-code-based pricing.",
   },
   faq: {
     title: "Drywall Estimating FAQs",
@@ -288,53 +136,48 @@ export const drywall = {
       {
         question: "What do drywall estimating services include?",
         answer:
-          "A takeoff of gypsum board, non-structural studs, track, bead, and finish level, plus material and labor pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "You receive assembly-based takeoffs of gypsum board (SF and sheets), non-structural metal studs, track, corner bead, ceilings/soffits, and specified finish levels, plus marked-up PDF sheets, an editable Excel workbook, and written scope assumptions checked by a second estimator.",
       },
       {
-        question: "How much do drywall estimating services cost?",
+        question: "What is the difference between drywall takeoff services and a complete drywall estimate?",
         answer:
-          "Cost depends on area, number of assemblies, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
+          "Drywall takeoff services provide measured quantities only (SF, sheets, LF, EA) so you can price with your own supplier quotes and crew rates. A complete estimate adds ZIP-code material and hang/finish labor pricing plus separate overhead and profit lines.",
       },
       {
-        question: "How long does a drywall takeoff take?",
+        question: "Can you estimate metal studs and drywall together?",
         answer:
-          "Most drywall takeoff services and estimates are delivered in 24 to 48 hours. Large buildings or missing partition types can take longer, so share your bid due date when you upload.",
+          "Yes, our metal stud and drywall estimating quantifies non-structural partition studs, track, deflection track, and bridging alongside gypsum board, while keeping structural building framing strictly separate.",
       },
       {
-        question: "How do you turn wall area into sheets?",
+        question: "Do you measure Type X, moisture-resistant, and shaft-wall board separately?",
         answer:
-          "We multiply length by height for each face and layer, then divide square feet by 32 for a 4 by 8 sheet. Waste is a separate allowance. Openings are shown as their own deduction.",
+          "Yes, we follow your partition schedules and specifications to keep standard, Type X fire-rated, moisture/mold-resistant, abuse-resistant, and shaft-wall liner boards on distinct line items.",
       },
       {
-        question: "What is the difference between a drywall takeoff and a drywall estimate?",
+        question: "Do you include taping, joint compound, corner bead, and finish levels?",
         answer:
-          "A drywall takeoff is the quantities: square feet, sheets, and linear feet. A drywall estimate prices those quantities with material, labor, overhead, and profit so you can bid.",
+          "Yes, we quantify corner bead, J-bead, and reveals in linear feet and separate finish labor/material by the finish level specified (Level 0 through Level 5) rather than using one blanket rate.",
       },
       {
-        question: "Can I order a drywall takeoff service without a full estimate?",
+        question: "Do you include insulation or painting in a drywall estimate?",
         answer:
-          "Yes. A drywall takeoff service can stop at areas, sheets, and lengths. Use it to request supplier quotes or build your own price.",
+          "No, thermal/acoustic insulation and primer/paint are separate trade scopes unless specifically added to your quote.",
       },
       {
-        question: "Do you hang drywall or estimate the building frame?",
+        question: "Do you hang drywall or supply materials?",
         answer:
-          "No. We estimate from plans. We do not hang, finish, or supply board. Structural wood or steel framing is a separate scope. We count non-structural studs only when they are part of the drywall partition.",
+          "No, Construction Estimations provides remote estimating and quantity takeoffs from drawings only and does not hang, tape, finish, supply drywall, or verify jobsite conditions.",
       },
       {
-        question: "Can I hire a commercial drywall estimator for one project or for the year?",
+        question: "How much do drywall estimating services cost and how long do they take?",
         answer:
-          "Either. Send one interior, or keep a commercial drywall estimator on call when bids stack up. Each job still starts with a free quote.",
-      },
-      {
-        question: "Do you include insulation in the drywall estimate?",
-        answer:
-          "No. Batt and other insulation are a separate scope unless your quote adds them. This page prices board, non-structural studs, bead, and finish.",
+          "Fees depend on board area, assembly complexity, and whether metal studs or pricing are included. You get a free upfront quote first (the completed estimate is paid), with most deliverables arriving in 24 to 48 hours.",
       },
     ],
   },
   finalCta: {
-    title: "Get Your Drywall Sheets and Studs Counted Before Bid Day",
-    body: "Upload your plans to Construction Estimations for drywall estimating services with a free quote before work starts.",
+    title: "Upload Your Plans for a Free Drywall Estimate Quote",
+    body: "Send your architectural plans, partition schedules, RCPs, and project ZIP code to Construction Estimations before bid day.",
     primaryCta: "Upload Drywall Plans",
     secondaryCta: "Request My Free Quote",
     note: "NDA on request. Approve only if the quote fits.",

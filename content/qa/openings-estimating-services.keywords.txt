@@ -1,0 +1,18 @@
+PRIMARY KEYWORD:
+openings estimating services
+
+SECONDARY KEYWORD:
+openings takeoff services
+
+SUPPORTING SEMANTIC ENTITIES:
+openings estimator
+CSI Division 08 (08 10 00, 08 30 00, 08 40 00, 08 50 00, 08 70 00, 08 80 00, 08 90 00)
+door and frame takeoff
+window takeoff
+hardware set takeoff
+storefront and curtain wall takeoff
+glazing takeoff
+
+EXCLUDED:
+single interior door installation cost guide (homeowner cost-guide intent)
+millwork cabinetry (separate Division 06/12 scope)

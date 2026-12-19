@@ -1,0 +1,17 @@
+PRIMARY KEYWORD:
+gutter estimating services
+
+SECONDARY KEYWORD:
+gutter takeoff services
+
+SUPPORTING SEMANTIC ENTITIES:
+gutter linear footage
+downspouts and elbows
+hangers and brackets
+K-style, half-round, and box gutters
+outlets, end caps, miters, conductor heads, leaf guards
+CSI 07 71 00
+
+EXCLUDED:
+roofing field area / shingles (handled on /roofing-estimating-services/)
+gutter installation, fabrication, or drainage engineering

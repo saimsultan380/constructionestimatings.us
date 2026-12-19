@@ -2,285 +2,114 @@ export const flooring = {
   seo: {
     title: "Flooring Estimating Services | Flooring Takeoff Services",
     description:
-      "Flooring estimating services for carpet, tile, wood, and vinyl. Upload plans, get a free quote, and an itemized flooring estimate in 24 to 48 hours.",
+      "Flooring estimating services and flooring takeoff services for carpet, tile, wood, LVT, and base. Upload PDF finish plans for a free quote in 24 to 48 hours.",
     path: "/flooring-estimating-services/",
   },
   hero: {
     title: "Flooring Estimating Services for Carpet, Tile, Wood, and Vinyl",
-    body: "Floor area, base, transitions, and underlayment are measured from your finish plans, then priced for material and labor. Flooring contractors and general contractors upload plans, get a free quote first, and receive an itemized flooring estimate in 24 to 48 hours.",
+    body: "Upload your architectural floor plans, room finish schedules, and specifications. We measure carpet, ceramic and porcelain tile, hardwood, LVT/LVP, resilient sheet goods, wall base, and transitions room by room, then deliver a quantity takeoff or priced estimate after you approve a free upfront quote.",
     stats: [
-      { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "SF + SY + LF", label: "area, square yards, and trim in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "24 to 48 hrs", label: "typical turnaround for most finish sets" },
+      { value: "SF + SY + LF", label: "room area, yardage, boxes & trim" },
+      { value: "50 states", label: "remote estimating with ZIP-code inputs" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Flooring Plans",
-    secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate flooring. We do not install, supply, or refinish it.",
+    secondaryCta: "Get a Free Flooring Quote",
+    note: "Free quote before work starts. NDA on request. We estimate from drawings only and do not install, supply, test moisture, or refinish floors.",
   },
-  cover: {
-    title: "What Flooring Estimating Services Include: Area, Base, and Transitions",
-    paragraphs: [
-      "Flooring estimating services measure each finish by room, then add base, transitions, underlayment, and waste. A flooring estimator completes the takeoff by product and delivers an itemized estimate you can bid from.",
-      "Need flooring takeoff services for one bid, or a flooring estimator on call all year? Flooring estimating covers carpet, tile, wood, and resilient floors from first budget to final bid, so you can price more floors without adding payroll.",
-    ],
-    systemsLabel: "Finishes at a glance",
-    systems: [
-      "Carpet tile and broadloom",
-      "Ceramic and porcelain tile",
-      "Wood and engineered wood",
-      "Luxury vinyl tile and plank",
-      "Sheet vinyl and rubber",
-      "Underlayment and prep",
-      "Base and transitions",
-      "Stairs and landings",
-    ],
+  finishSchedule: {
+    title: "Start With the Finish Schedule: Room-by-Room Flooring Estimation",
+    lead: "Accurate floor estimating starts by mapping room finish schedules, interior elevations, and stair details rather than applying one flat building square footage. Each finish code (CPT-1, CT-2, LVT-1, WD-1) carries distinct product dimensions, layout direction, waste factors, and wall-base or transition accessories.",
   },
-  method: {
-    title: "How Floor Area Becomes Square Feet, Square Yards, and a Waste Allowance",
-    intro: "Floor estimating starts with the room area, then converts units to match how the product is sold.",
-    note: "Carpet is often bought by the square yard. Tile, wood, and vinyl are often bought by the square foot or the box. Waste stays on its own line.",
-    columns: ["Quantity", "How it is built", "How we show it"],
+  unitsAndMath: {
+    title: "Square Feet, Square Yards, Boxes, and Linear Feet",
+    intro:
+      "We report every product in the exact procurement units used on vendor quotes (1 square yard = 9 square feet), keep net measured area separate from pattern or cut waste, and note whole-box rounding when manufacturer packaging coverage is provided.",
+    columns: ["Unit", "Typical flooring use", "Notes on conversion & procurement"],
     rows: [
-      ["Room area", "Length times width, minus openings the spec excludes", "Square feet by room and finish"],
-      ["Square yards", "Square feet divided by 9", "Used when the product is sold by the yard"],
-      ["Base and transitions", "Measured along walls and finish changes", "Linear feet by profile"],
-      ["Waste and overage", "A separate allowance for cuts, pattern, and seams", "Shown on its own line so you can change it"],
+      ["SF (Square Feet)", "Tile, hardwood, engineered wood, LVT/LVP, VCT, sheet vinyl, underlayment", "Measured net per room before cut/pattern waste"],
+      ["SY (Square Yards)", "Broadloom carpet and roll goods sold by the square yard", "SF divided by 9; roll width and seam notes documented"],
+      ["LF (Linear Feet)", "Wall base (rubber, wood, tile), reducers, edge trims & transitions", "Measured along room perimeters and finish-change joints"],
+      ["EA / Boxes / Planks", "Thresholds, stair treads/nosings, carpet tiles, boxed wood/tile", "Rounded to whole cartons only when box coverage is specified"],
     ],
-    example:
-      "Illustrative example: a 12 by 15 foot room is 180 square feet. Divided by 9, that is 20 square yards of carpet before waste. A 10 percent waste allowance adds 2 square yards, for 22 square yards. Base along the walls is counted in linear feet and is not inside that yardage.",
-    prompt: "Flooring bid due this week? Get your free flooring quote and see your price first.",
-    cta: "Get Flooring Quote",
+    exampleTitle: "Illustrative Room-to-Yardage Example",
+    exampleBody:
+      "A rectangular room measuring 20 ft x 15 ft equals 300 SF net. Dividing by 9 converts that to 33.33 SY before waste. With an illustrative 10% allowance (+3.33 SY), the adjusted carpet quantity is 36.67 SY, while perimeter wall base stays on its own linear-foot line. Actual waste depends on roll width, pattern repeat, and room geometry.",
+    prompt: "Need room-by-room finish quantities and base lengths before bid day?",
+    cta: "Get a Flooring Takeoff Quote",
   },
-  services: {
-    title: "Flooring Takeoff Services and Flooring Estimating Services We Offer",
-    intro: "Pick the flooring estimate that fits the job, from a room-by-room area count to a full material and labor price.",
-    takeoffLabel: "Flooring Takeoff Services",
-    takeoff: [
-      {
-        title: "Carpet Takeoffs",
-        body: "Broadloom and carpet tile measured by room, then converted to square yards or tiles. Seams, underlayment, and waste are listed apart from the field.",
-      },
-      {
-        title: "Tile Takeoffs",
-        body: "Floor tile measured by area, with the tile size taken from the finish schedule. Cuts, pattern, and trim pieces are counted from the details.",
-      },
-      {
-        title: "Wood and Resilient Takeoffs",
-        body: "Wood, engineered wood, and luxury vinyl measured by area and product. Direction, borders, and reducers are taken from the finish plans.",
-      },
-      {
-        title: "Base and Transition Takeoffs",
-        body: "Wall base, reducers, thresholds, and stair nosing measured in linear feet or by the piece. Each profile is listed so the material order matches the spec.",
-      },
-      {
-        title: "Prep and Underlayment Takeoffs",
-        body: "Underlayment, patch, and moisture-related prep counted only when the drawings or notes call for them. Each prep item stays on its own line.",
-      },
-    ],
-    estimatingLabel: "Flooring Estimating and Pricing Services",
-    estimating: [
-      {
-        title: "Flooring Estimating Services",
-        body: "Material and labor priced from the takeoff, with scope, assumptions, and exclusions written out. Use the flooring estimate to bid and to defend the number.",
-      },
-      {
-        title: "Flooring Labor and Material Splits",
-        body: "Labor hours are built from product, layout, and stairs, with your rates or stated assumptions. Material-only and labor-only options are shown on separate lines.",
-      },
-      {
-        title: "Multi-Finish Floor Estimating",
-        body: "Floor estimating keeps carpet, tile, wood, and vinyl in separate groups when one plan uses more than one finish. Transitions between them are counted.",
-      },
-      {
-        title: "Stair and Landing Pricing",
-        body: "Treads, risers, and landings are counted from the stair details. Stair labor is shown apart from the field floor so the bid stays clear.",
-      },
-      {
-        title: "Flooring Revision Pricing",
-        body: "Fast pricing when the finish, pattern, or room layout changes. You get a clear number to approve before the bid goes out.",
-      },
-    ],
-  },
-  steps: {
-    title: "How Flooring Estimation Moves From Finish Plans to a Bid",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Upload and get your quote",
-        body: "Upload finish plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "A flooring estimator measures each finish by room and adds base, transitions, and waste. Quantities are priced with ZIP-code-based material and labor rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks areas, lengths, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your plans for a free quote.",
-    cta: "Get My Flooring Estimate",
-  },
-  comparison: {
-    title: "Carpet vs Hard Surface: What Changes in Flooring Estimating",
-    intro: "Flooring estimating changes with the product, because carpet and hard surfaces are measured and wasted differently.",
-    columns: ["Factor", "Carpet", "Tile, wood, and vinyl"],
-    rows: [
-      ["Main unit", "Square yards or carpet tiles", "Square feet, boxes, or planks"],
-      ["Waste drivers", "Seams, roll width, and stairs", "Pattern, direction, and cuts"],
-      ["Trim", "Tack strip and carpet base", "Base, reducers, and transitions"],
-      ["Labor", "Stretch-in or glue-down", "Set, layout, and stair work"],
-      ["References", "Project specs and finish schedule", "Project specs and manufacturer data"],
-    ],
-  },
-  scope: {
-    title: "Flooring Takeoff Scope by Finish: What We Measure and in Which Units",
-    intro: "Each finish is counted in the unit it is bought and installed in, so material and labor line up.",
-    columns: ["Element", "What we measure", "Units"],
-    rows: [
-      ["Carpet", "Field area by room, plus seams", "SY, SF"],
-      ["Carpet tile", "Area converted to tiles from the stated size", "SF, EA"],
-      ["Ceramic and porcelain tile", "Field, borders, and trim", "SF, EA, LF"],
-      ["Wood and engineered wood", "Area, direction, and borders", "SF"],
-      ["Luxury vinyl and sheet goods", "Area by product", "SF"],
-      ["Underlayment", "Area under the finish, when specified", "SF"],
-      ["Wall base", "Length by profile and height", "LF"],
-      ["Transitions and thresholds", "Reducers, saddles, and nosings", "LF, EA"],
-      ["Stairs", "Treads, risers, and landings", "EA, SF"],
-      ["Prep", "Patch or leveling only when the documents call for it", "SF"],
-    ],
-    key: "Key: SF = square feet. SY = square yards. LF = linear feet. EA = each.",
-  },
-  pricingMethod: {
-    title: "What Goes Into a Flooring Estimate: Our Pricing Checks",
-    intro: "A flooring bid you can defend starts with transparent pricing, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Area by room", body: "each finish measured from the finish plan" },
-      { title: "Product and spec", body: "carpet, tile, wood, or vinyl taken from the schedule" },
-      { title: "Unit conversion", body: "square feet and square yards shown when the product needs both" },
-      { title: "Base and transitions", body: "counted from walls and finish changes" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Current material costs", body: "follow supplier pricing for your ZIP code" },
-      { title: "Stairs and landings", body: "priced apart from the field floor" },
-      { title: "Prep", body: "included only when the drawings or notes require it" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Assumptions log", body: "waste, missing finishes, and exclusions written down" },
-      { title: "Second-estimator review", body: "areas, lengths, and totals checked before delivery" },
-    ],
-  },
-  types: {
-    title: "Flooring Project Types We Price, From Homes to Commercial Floors",
-    intro: "Every floor has its own products and cost drivers, so we price them differently.",
+  productAssemblies: {
+    title: "How Different Flooring Systems Change Your Takeoff",
+    intro: "We measure only the systems documented in your drawings and specs, separating soft, hard-surface, and trim assemblies.",
     groups: [
-      { title: "Single-family homes", body: "carpet, wood, tile, and vinyl in houses and additions" },
-      { title: "Multifamily", body: "repeated unit types, corridors, and amenity floors" },
-      { title: "Offices and retail", body: "carpet tile, luxury vinyl, and walk-off areas" },
-      { title: "Tenant improvements", body: "new finishes in existing rooms, with transitions at the old floor" },
-      { title: "Schools and public buildings", body: "durable sheet goods, tile, and base" },
-      { title: "Stairs and entries", body: "treads, landings, and entry flooring" },
+      {
+        heading: "Broadloom Carpet & Carpet Tile (09 68 00)",
+        body: "Broadloom yardage accounts for roll width, seam locations where drawn, pattern matching, and stairs; carpet tile converts room SF by tile size and directional layout, with cushion or tack strip listed separately.",
+      },
+      {
+        heading: "Ceramic, Porcelain & Stone Tile (09 30 00)",
+        body: "Quantifies tile dimensions, borders, diagonal or herringbone layout cuts, wall/cove tile base, and metal edge profiles; mortar and grout allowances are included only when the agreed scope calls for them.",
+      },
+      {
+        heading: "Wood, Laminate & Resilient Flooring (09 64 00 / 09 65 00)",
+        body: "Solid/engineered wood, laminate, LVT/LVP, sheet vinyl, VCT, rubber flooring, and specified epoxy/resinous coatings organized by product code, plank direction, underlayment, and reducer transitions.",
+      },
+      {
+        heading: "Base, Transitions, Stairs & Prep Boundaries",
+        body: "Rubber, wood, or tile wall base, saddles, stair nosings, treads, risers, and landings are measured separately from field SF. Surface patching, leveling, existing-floor removal, and moisture mitigation are included ONLY when documented in your specs or scope notes.",
+      },
+    ],
+    csiColumns: ["CSI Division 09 section", "Flooring assemblies organized (per project spec)"],
+    csiRows: [
+      ["09 30 00 - Tiling", "Ceramic, porcelain, and natural stone tile, tile base, trims, and TCNA-referenced scope"],
+      ["09 64 00 - Wood Flooring", "Solid hardwood, engineered wood strip/plank (09 64 29), and stair treads/risers"],
+      ["09 65 00 - Resilient Flooring", "LVT/LVP, sheet vinyl, VCT, rubber flooring, and resilient wall base (09 65 13)"],
+      ["09 68 00 - Carpeting", "Modular carpet tile (09 68 13) and broadloom sheet carpeting (09 68 16)"],
     ],
   },
-  csi: {
-    title: "Flooring CSI Divisions and Standards We Organize By",
-    intro: "Every flooring scope is organized by MasterFormat section and tied to the specs your plans reference.",
-    columns: ["Soft floor", "Hard floor", "Codes and standards"],
+  takeoffVsEstimateAndSoftware: {
+    title: "Flooring Takeoff Services vs. Complete Estimates & Digital Workflow",
+    columns: ["Feature", "Flooring Takeoff Services", "Complete Flooring Cost Estimate"],
     rows: [
-      ["Carpeting (09 68 00)", "Tiling (09 30 00)", "Project specifications"],
-      ["Tile Carpeting (09 68 13)", "Wood Flooring (09 64 00)", "Finish schedule and manufacturer data"],
-      ["Sheet Carpeting (09 68 16)", "Resilient Flooring (09 65 00)", "TCNA handbook when the spec names it"],
-      ["Resilient Base (09 65 13)", "Wood Strip and Plank Flooring (09 64 29)", "Room finish plans and details"],
+      ["Room & finish quantities", "SF, SY, LF, EA, and boxes organized by room and finish code", "All takeoff quantities plus unit-cost extensions"],
+      ["Material & labor pricing", "Excluded (ready for your supplier quotes and crew rates)", "ZIP-code benchmarks (RSMeans data / CostWorks) or your quotes"],
+      ["Prep & waste transparency", "Waste, stairs, and specified prep shown on separate rows", "Complete material/labor splits + separate overhead and profit"],
+    ],
+    softwareNote:
+      "What about flooring quote and estimate automation? We use Bluebeam Revu, PlanSwift, On-Screen Takeoff, and STACK to speed up digital measurement and unit conversion, then a second estimator verifies every finish schedule and detail by hand. Construction Estimations does not sell takeoff software or offer a self-service automated quote calculator.",
+  },
+  processAndDeliverables: {
+    processTitle: "How Our Flooring Estimating Process Works",
+    steps: [
+      { title: "1. Submit plans & ZIP code", body: "Upload floor plans, finish schedules, specs, and due date for a free quote." },
+      { title: "2. Room-by-room takeoff & pricing", body: "We measure each finish code, base, and stair detail and apply agreed pricing inputs." },
+      { title: "3. Second-estimator check", body: "A senior estimator audits conversions and totals before delivering Excel, PDF, and markups." },
+    ],
+    sendTitle: "Documents Needed for a Flooring Estimate",
+    sendItems: [
+      "Architectural floor plans, flooring finish plans, and stair/threshold details (PDF or DWG)",
+      "Room finish schedules, product specifications/dimensions, and addenda",
+      "Project ZIP code, bid date, and any supplier quotes or labor rates to apply",
+    ],
+    receiveTitle: "What You Receive in Excel and PDF",
+    receiveItems: [
+      { title: "Itemized Excel & PDF estimate", body: "Room-by-room and product-by-product quantities with separate waste and overhead/profit lines." },
+      { title: "Marked-up finish plans", body: "Color-coded PDF overlays confirming every room, transition, and linear base run measured." },
+      { title: "Assumptions & exclusions log", body: "Written notes flagging missing finish codes, moisture/prep exclusions, and box-rounding assumptions." },
     ],
   },
-  software: {
-    title: "Flooring Estimation Tools and Takeoff Software We Use",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
+  pricingAndCoverage: {
+    pricingTitle: "Flooring Pricing, Turnaround & 50-State Remote Coverage",
+    columns: ["Quote factor", "Why it matters"],
     rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your supplier quotes and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
+      ["Total floor area & product count", "Multi-finish hospitality or healthcare floors take longer than single-finish shells"],
+      ["Stairs, transitions & prep scope", "Detailed stair treads, borders, and leveling specs add line-item checks"],
+      ["Schedule completeness", "Clear finish schedules prevent manual RFI assumptions"],
+      ["Turnaround", "Most sets deliver in 24 to 48 hours; large or incomplete sets take longer"],
     ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Flooring Takeoff",
-    intro: "Send what you have, and your quote confirms what can be priced.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Floor plans and finish plans (PDF or DWG)",
-      "Finish schedules, flooring details, and specifications",
-      "Addenda and stair details, if the scope includes them",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Which finishes to price, and material, labor, or both",
-      "Your supplier quotes or labor rates, if you have them",
-    ],
-  },
-  includes: {
-    title: "What Your Flooring Estimate Includes",
-    intro: "An itemized package you can bid from, with area, trim, and labor accounted for.",
-    items: [
-      { title: "Flooring takeoff", body: "area by room and finish" },
-      { title: "Unit conversion", body: "square feet and square yards" },
-      { title: "Base and transitions", body: "lengths by profile" },
-      { title: "Underlayment and prep", body: "only when specified" },
-      { title: "Stairs", body: "treads, risers, and landings" },
-      { title: "Labor hours", body: "by product and layout" },
-      { title: "Waste allowance", body: "shown as its own line" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was measured" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-    ],
-  },
-  why: {
-    title: "Why Flooring Contractors Choose Flooring Estimating Services",
-    intro: "Speed, clear quantities, and a written trail for every number.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Room-by-Room Area Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our flooring takeoff services work project by project. Construction Estimations is an estimating company on call, with a flooring estimator for hire when your bid calendar fills up.",
-  },
-  pricing: {
-    title: "Flooring Estimating Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Floor area and number of finishes", body: "more products means more measuring time" },
-      { title: "Plan completeness", body: "a finish schedule moves faster than unmarked plans" },
-      { title: "Stairs, prep, or both", body: "each extra scope adds its own takeoff" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "Flooring Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for flooring estimating services near me? We work online with flooring contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "flooring estimating services California",
-      "flooring estimating services Texas",
-      "flooring estimating services Florida",
-      "flooring estimating services Georgia",
-      "flooring estimating services Arizona",
-      "flooring estimating services Illinois",
-      "flooring estimating services Minnesota",
-      "flooring estimating services Colorado",
-    ],
+    coverageNote:
+      "We serve flooring subcontractors, builders, and general contractors across all 50 states remotely using ZIP-code-based pricing.",
   },
   faq: {
     title: "Flooring Estimating FAQs",
@@ -288,53 +117,48 @@ export const flooring = {
       {
         question: "What do flooring estimating services include?",
         answer:
-          "A takeoff of floor area by finish, plus base, transitions, underlayment, and waste, with material and labor pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "You receive room-by-room quantities (SF, SY, LF, EA) by finish code, separate waste allowances, base and transition counts, marked-up PDF sheets, an editable Excel workbook, and written scope assumptions checked by a second estimator.",
       },
       {
-        question: "How much do flooring estimating services cost?",
+        question: "What is the difference between flooring takeoff services and a complete flooring estimate?",
         answer:
-          "Cost depends on floor area, number of finishes, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
+          "Flooring takeoff services deliver measured quantities and unit conversions only so you can solicit vendor quotes. A complete flooring estimate adds ZIP-code material and crew labor pricing, stairs, prep lines when specified, and separate overhead and profit.",
       },
       {
-        question: "How long does flooring estimation take?",
+        question: "How do you calculate flooring quantities in square feet and square yards?",
         answer:
-          "Most flooring takeoffs and estimates are delivered in 24 to 48 hours. Large buildings or missing finish schedules can take longer, so share your bid due date when you upload.",
+          "We measure net room area in square feet and divide by 9 to report square yards where products like broadloom carpet are sold by the yard, keeping cut and pattern waste on a separate editable line.",
       },
       {
-        question: "How do you turn square feet into square yards?",
+        question: "Do you include floor leveling, removal, and moisture mitigation?",
         answer:
-          "We divide square feet by 9. A 180 square foot room is 20 square yards before waste. Waste is a separate allowance, and the assumptions log shows the percent used.",
+          "Only when your plans, specifications, or scope notes explicitly call for them; otherwise we exclude unknown substrate prep and moisture mitigation rather than assuming slab condition from drawings alone.",
       },
       {
-        question: "What is the difference between a flooring takeoff and a flooring estimate?",
+        question: "Can you estimate carpet tile, broadloom, tile, wood, and LVT separately?",
         answer:
-          "A flooring takeoff is the quantities: square feet, square yards, and linear feet. A flooring estimate prices those quantities with material, labor, overhead, and profit so you can bid.",
+          "Yes, every finish code in your room finish schedule is isolated into its own tab or section so carpet, porcelain tile, hardwood, LVT/LVP, sheet vinyl, and wall base never mix together.",
       },
       {
-        question: "Can I order flooring takeoff services without a full estimate?",
+        question: "Do you install flooring or sell flooring quote automation software?",
         answer:
-          "Yes. Flooring takeoff services can stop at quantities. Use them to request supplier quotes or build your own flooring estimate.",
+          "No, Construction Estimations estimates from project documents remotely and does not install, supply, refinish floors, test slab moisture, or sell automated estimating software.",
       },
       {
-        question: "Do you install flooring or sell quote automation software?",
+        question: "What drawings and specifications do you need for a flooring estimate?",
         answer:
-          "No. We estimate from plans. We do not install, supply, or refinish floors, and we do not sell flooring quote and estimate automation. You receive an itemized takeoff and estimate.",
+          "Upload architectural floor plans, finish plans, room finish schedules, product dimensions, stair/threshold details, Division 09 specs, addenda, and your project ZIP code.",
       },
       {
-        question: "Can I hire a flooring estimator for one project or for the year?",
+        question: "How much does flooring estimation cost and how long does it take?",
         answer:
-          "Either. Send one floor for a flooring estimate, or keep a flooring estimator on call when bids stack up. Each job still starts with a free quote.",
-      },
-      {
-        question: "Do you include floor prep when the plans do not show it?",
-        answer:
-          "No. Patch, leveling, and moisture work are included only when the drawings or notes call for them. If prep is unknown, it is listed as an exclusion or an allowance you can see.",
+          "Every project receives a free upfront quote based on area, finish count, and schedule clarity (the completed estimate is paid). Most jobs deliver within 24 to 48 hours after quote approval.",
       },
     ],
   },
   finalCta: {
-    title: "Get Your Flooring Takeoff Measured by Room Before Bid Day",
-    body: "Upload your finish plans to Construction Estimations for flooring estimating services with a free quote before work starts.",
+    title: "Upload Your Finish Plans for a Free Flooring Estimate Quote",
+    body: "Send your floor plans, room finish schedules, and project ZIP code to Construction Estimations before bid day.",
     primaryCta: "Upload Flooring Plans",
     secondaryCta: "Request My Free Quote",
     note: "NDA on request. Approve only if the quote fits.",

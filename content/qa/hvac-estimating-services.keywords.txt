@@ -1,0 +1,17 @@
+PRIMARY KEYWORD:
+hvac estimating services
+
+WORKBOOK KEYWORDS INCLUDED:
+hvac estimating
+hvac estimator
+estimating for hvac
+hvac estimation
+duct estimating
+hvac plumbing estimating (distinguished strictly from domestic plumbing)
+hvac takeoff services
+how to estimate hvac jobs
+hvac cost estimating
+
+EXCLUDED / BOUNDARIES:
+domestic water, sanitary, and storm plumbing (routed to /plumbing-estimating-services/)
+HVAC engineering, load calculations, installation, startup, or TAB

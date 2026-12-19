@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { drywall } from "@/content/drywall";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
-import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { DrywallFaq } from "@/components/sections/drywall/DrywallFaq";
 
@@ -25,7 +23,7 @@ function DataTable({
   return (
     <div className="mt-8 overflow-hidden rounded-xl border border-line shadow-[var(--shadow)]">
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
           <caption className="sr-only">{caption}</caption>
           <thead className="bg-surface-tint">
             <tr>
@@ -38,7 +36,7 @@ function DataTable({
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={row.join("|")} className="border-b border-line last:border-b-0">
+              <tr key={row[0]} className="border-b border-line last:border-b-0">
                 <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
                   {row[0]}
                 </th>
@@ -83,7 +81,7 @@ export function DrywallView() {
                 {drywall.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{drywall.hero.note}</p>
+            <p className="mt-3 max-w-[56ch] text-sm text-ink-soft">{drywall.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {drywall.hero.stats.map((stat) => (
                 <div
@@ -112,20 +110,30 @@ export function DrywallView() {
       <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{drywall.cover.title}</h2>
-            <p className={body}>{drywall.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{drywall.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {drywall.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
+            <h2 className={heading}>{drywall.overview.title}</h2>
+            <p className={body}>{drywall.overview.lead}</p>
+            <p className={body}>
+              Order quantity-only{" "}
+              <Link href="/construction-takeoff-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                construction takeoff services
+              </Link>{" "}
+              when you apply your own supplier pricing, or request complete{" "}
+              <Link href="/commercial-estimating-service/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                commercial construction estimating
+              </Link>{" "}
+              or{" "}
+              <Link href="/residential-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                residential cost estimating
+              </Link>{" "}
+              packages with hang and finish labor hours included.
+            </p>
+            <ul className="mt-6 flex flex-wrap gap-2">
+              {drywall.overview.assemblies.map((item) => (
+                <li key={item} className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink">
+                  {item}
                 </li>
               ))}
             </ul>
-            <p className={body}>{drywall.cover.paragraphs[1]}</p>
           </div>
           <FramedImage
             section="drywall"
@@ -138,113 +146,72 @@ export function DrywallView() {
       </Section>
 
       <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+        <div className="grid gap-10 lg:grid-cols-[1.18fr_0.82fr] lg:items-start">
           <div>
-            <h2 className={heading}>{drywall.method.title}</h2>
-            <p className={body}>{drywall.method.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{drywall.method.note}</p>
-            <DataTable caption={drywall.method.title} columns={drywall.method.columns} rows={drywall.method.rows} />
+            <h2 className={heading}>{drywall.assemblyTakeoff.title}</h2>
+            <p className={body}>{drywall.assemblyTakeoff.intro}</p>
+            <DataTable
+              caption={drywall.assemblyTakeoff.title}
+              columns={drywall.assemblyTakeoff.columns}
+              rows={drywall.assemblyTakeoff.rows}
+            />
+            <p className={body}>
+              Door and window counts from{" "}
+              <Link href="/openings-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                openings estimating
+              </Link>{" "}
+              help verify wall deductions cleanly, while wet-area waterproofing membranes stay isolated in{" "}
+              <Link href="/waterproofing-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                waterproofing estimating
+              </Link>
+              .
+            </p>
           </div>
           <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{drywall.method.example}</p>
+            <h3 className="font-heading text-lg font-semibold text-brand-strong">{drywall.assemblyTakeoff.exampleTitle}</h3>
+            <p className="mt-3 text-sm leading-6 text-ink">{drywall.assemblyTakeoff.exampleBody}</p>
           </aside>
         </div>
       </Section>
 
       <section className="bg-surface px-4 py-2 min-[480px]:px-6">
         <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {drywall.method.prompt}
+          <p className="max-w-[38ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
+            {drywall.assemblyTakeoff.prompt}
           </p>
           <Button href="#upload" variant="onYellow">
-            {drywall.method.cta}
+            {drywall.assemblyTakeoff.cta}
           </Button>
         </div>
       </section>
 
       <Section tint>
-        <h2 className={heading}>{drywall.services.title}</h2>
-        <p className={body}>{drywall.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{drywall.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {drywall.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{drywall.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {drywall.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{drywall.steps.title}</h2>
-        <p className={body}>{drywall.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {drywall.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{drywall.steps.prompt}</p>
-          <Button href="#upload">{drywall.steps.cta}</Button>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{drywall.comparison.title}</h2>
-        <p className={body}>{drywall.comparison.intro}</p>
-        <DataTable
-          caption={drywall.comparison.title}
-          columns={drywall.comparison.columns}
-          rows={drywall.comparison.rows}
-        />
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{drywall.scope.title}</h2>
-        <p className={body}>{drywall.scope.intro}</p>
-        <DataTable caption={drywall.scope.title} columns={drywall.scope.columns} rows={drywall.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{drywall.scope.key}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{drywall.pricingMethod.title}</h2>
-        <p className={body}>{drywall.pricingMethod.intro}</p>
-        <DataTable
-          caption={drywall.pricingMethod.title}
-          columns={drywall.pricingMethod.columns}
-          rows={drywall.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{drywall.types.title}</h2>
-            <p className={body}>{drywall.types.intro}</p>
+            <h2 className={heading}>{drywall.metalStudAndFinish.title}</h2>
+            <p className={body}>
+              We keep interior partition framing clearly distinct from primary{" "}
+              <Link href="/framing-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                structural framing estimating
+              </Link>
+              , acoustic batt{" "}
+              <Link href="/insulation-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                insulation estimating
+              </Link>
+              , and downstream{" "}
+              <Link href="/painting-estimating-services/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                painting estimating services
+              </Link>
+              .
+            </p>
+            <div className="mt-8 space-y-5">
+              {drywall.metalStudAndFinish.groups.map((g) => (
+                <article key={g.heading} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{g.heading}</h3>
+                  <p className="mt-2 text-sm leading-6 text-ink-soft">{g.body}</p>
+                </article>
+              ))}
+            </div>
           </div>
           <FramedImage
             section="drywall"
@@ -254,72 +221,49 @@ export function DrywallView() {
             sizes="(min-width: 1024px) 460px, 100vw"
           />
         </div>
-        <dl className="mt-10 border-t border-line">
-          {drywall.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
       </Section>
 
       <Section>
-        <h2 className={heading}>{drywall.csi.title}</h2>
-        <p className={body}>{drywall.csi.intro}</p>
-        <DataTable caption={drywall.csi.title} columns={drywall.csi.columns} rows={drywall.csi.rows} />
+        <h2 className={heading}>{drywall.takeoffVsEstimateAndChallenges.title}</h2>
+        <DataTable
+          caption={drywall.takeoffVsEstimateAndChallenges.title}
+          columns={drywall.takeoffVsEstimateAndChallenges.columns}
+          rows={drywall.takeoffVsEstimateAndChallenges.rows}
+        />
+        <DataTable
+          caption="CSI Division 09 Drywall and Metal Stud Sections"
+          columns={drywall.takeoffVsEstimateAndChallenges.csiColumns}
+          rows={drywall.takeoffVsEstimateAndChallenges.csiRows}
+        />
       </Section>
 
       <Section tint>
-        <h2 className={heading}>{drywall.software.title}</h2>
-        <p className={body}>{drywall.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {drywall.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
+        <h2 className={heading}>{drywall.processAndDeliverables.processTitle}</h2>
+        <ol className="mt-8 grid gap-6 md:grid-cols-3">
+          {drywall.processAndDeliverables.steps.map((s) => (
+            <li key={s.title} className="rounded-xl border border-line bg-surface p-6 shadow-[var(--shadow)]">
+              <h3 className="font-heading text-lg font-semibold text-ink">{s.title}</h3>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">{s.body}</p>
+            </li>
           ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{drywall.software.note}</p>
-      </Section>
+        </ol>
 
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-2">
+        <div className="mt-14 grid items-start gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{drywall.start.title}</h2>
-            <p className={body}>{drywall.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{drywall.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {drywall.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{drywall.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {drywall.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
+            <h2 className={heading}>{drywall.processAndDeliverables.sendTitle}</h2>
+            <ul className="mt-6 list-disc space-y-3 pl-5 text-sm leading-6 text-ink-soft">
+              {drywall.processAndDeliverables.sendItems.map((item) => (
+                <li key={item}>{item}</li>
               ))}
             </ul>
           </div>
           <div>
-            <h2 className={heading}>{drywall.includes.title}</h2>
-            <p className={body}>{drywall.includes.intro}</p>
+            <h2 className={heading}>{drywall.processAndDeliverables.receiveTitle}</h2>
             <dl className="mt-6 border-t border-line">
-              {drywall.includes.items.map((item) => (
+              {drywall.processAndDeliverables.receiveItems.map((item) => (
                 <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
+                  <dt className="font-semibold text-ink">{item.title}</dt>
+                  <dd className="mt-1 text-sm text-ink-soft">{item.body}</dd>
                 </div>
               ))}
             </dl>
@@ -327,72 +271,36 @@ export function DrywallView() {
         </div>
       </Section>
 
-      <Section tint>
-        <h2 className={heading}>{drywall.why.title}</h2>
-        <p className={body}>{drywall.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {drywall.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{drywall.why.close}</p>
-      </Section>
-
       <Section>
-        <h2 className={heading}>{drywall.pricing.title}</h2>
-        <p className={body}>{drywall.pricing.intro}</p>
-        <DataTable
-          caption={drywall.pricing.title}
-          columns={drywall.pricing.columns}
-          rows={drywall.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{drywall.coverage.title}</h2>
-            <p className={body}>{drywall.coverage.body}</p>
-            <p className={body}>{drywall.coverage.note}</p>
+            <h2 className={heading}>{drywall.pricingAndCoverage.pricingTitle}</h2>
+            <p className={body}>
+              Every bid starts with a free upfront quote. Compare single-project and monthly options on our{" "}
+              <Link href="/pricing/" className="font-medium text-brand-strong underline-offset-2 hover:underline">
+                estimating pricing page
+              </Link>
+              .
+            </p>
+            <DataTable
+              caption={drywall.pricingAndCoverage.pricingTitle}
+              columns={drywall.pricingAndCoverage.columns}
+              rows={drywall.pricingAndCoverage.rows}
+            />
+            <p className="mt-5 text-sm leading-6 text-ink-soft">{drywall.pricingAndCoverage.coverageNote}</p>
           </div>
           <UsMap />
         </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{drywall.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {drywall.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </div>
       </Section>
 
-      <Section>
+      <Section tint>
         <h2 className={heading}>{drywall.faq.title}</h2>
         <div className="mt-8">
           <DrywallFaq />
         </div>
       </Section>
 
-      <RelatedLinks cluster="framing" excludePath="/drywall-estimating-services/" />
-
-      <Section tint>
+      <Section id="upload">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <h2 className={heading}>{drywall.finalCta.title}</h2>

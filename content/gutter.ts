@@ -2,285 +2,146 @@ export const gutter = {
   seo: {
     title: "Gutter Estimating Services | Gutter Takeoff Services",
     description:
-      "Gutter estimating services for gutters, downspouts, and hangers. Upload roof plans, get a free quote, and an itemized gutter estimate in 24 to 48 hours.",
+      "Gutter estimating services and gutter takeoff services for eave runs, downspouts, hangers, and guards. Upload roof plans for a free quote before work starts.",
     path: "/gutter-estimating-services/",
   },
   hero: {
-    title: "Gutter Estimating Services for Gutters, Downspouts, and Hangers",
-    body: "Gutter length, downspouts, hangers, and accessories are measured from your roof plans, then priced for material and labor. Roofing and gutter contractors upload drawings, get a free quote first, and receive an itemized gutter estimate in 24 to 48 hours.",
+    title: "Gutter Estimating Services for Contractors and Roofing Bids",
+    body: "Upload your roof plans, exterior elevations, eave details, and project ZIP code. We measure gutter runs, downspouts, hangers, and accessories, then deliver a quantity-only takeoff or a priced estimate after you approve a free upfront quote.",
     stats: [
-      { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "LF + EA", label: "gutters, downspouts, and hangers in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "24 to 48 hrs", label: "typical turnaround for most scopes" },
+      { value: "LF + EA", label: "gutter runs, downspouts & accessories" },
+      { value: "50 states", label: "remote plan-based estimating" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Roof Plans",
-    secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate gutters. We do not install, fabricate, or supply them.",
+    secondaryCta: "Get a Free Gutter Quote",
+    note: "Free quote before work starts. NDA on request. We estimate from drawings only and do not install, fabricate, supply, or design drainage layouts.",
   },
-  cover: {
-    title: "What Gutter Estimating Services Include: Length, Outlets, and Accessories",
-    paragraphs: [
-      "Gutter estimating services measure gutter runs, downspouts, hangers, and accessories from the roof plans and details. A gutter estimator completes the takeoff by profile and delivers an itemized estimate you can bid from.",
-      "Need gutter takeoff services for one bid, or gutter estimating services on call all year? Residential and commercial eave lines are covered from first budget to final bid, so you can price more gutter work without adding payroll.",
-    ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "K-style gutters",
-      "Half-round gutters",
-      "Box gutters when shown",
-      "Downspouts and elbows",
-      "Hangers and brackets",
-      "End caps and outlets",
-      "Leaf guards when specified",
-      "Conductor heads and splash blocks",
-    ],
+  overview: {
+    title: "What Gutter Estimating Services Include",
+    lead: "Gutter estimating services from Construction Estimations measure gutter runs, downspouts, hangers, miters, outlets, and specified accessories directly from your roof plans and elevations. Choose a quantity-only gutter takeoff or add ZIP-code material and labor pricing with written scope assumptions.",
   },
-  method: {
-    title: "How Gutter Takeoff Services Turn Eave Length Into Linear Feet",
-    intro: "Gutter takeoff services start with the eave line on the roof plan, then add downspouts and hangers.",
-    note: "Gutter is measured in linear feet along the eave. Downspouts are measured from outlet to grade. Hangers are counted from spacing or as a stated allowance. We measure the drawings. We do not design the drainage layout.",
-    columns: ["Quantity", "How it is built", "How we show it"],
+  measurement: {
+    title: "Gutter Takeoff Services: How We Measure Each Component",
+    intro:
+      "Accurate edge-drainage bids start with separating roof-plan eave lengths from vertical downspout drops and hardware spacing.",
+    columns: ["Component", "How we measure it", "Typical unit"],
     rows: [
-      ["Gutter", "Measured along the eave and valleys shown", "Linear feet by profile"],
-      ["Downspouts", "Measured from outlet to discharge", "Linear feet by size"],
-      ["Hangers", "Counted from spacing or the detail", "Each"],
-      ["Accessories", "Ends, outlets, elbows, and guards", "Each"],
+      ["Gutter runs (K-style, half-round, box)", "Measured along eaves and roof edges per profile and size", "LF"],
+      ["Downspouts", "Measured vertically from outlet to grade/discharge from elevations", "LF"],
+      ["Hangers & hidden brackets", "Counted from specified spacing (or documented allowance)", "EA"],
+      ["Elbows & offsets", "Counted from exterior elevations and wall offset details", "EA"],
+      ["End caps, outlets & miters", "Counted at roof corners, terminations, and drop points", "EA"],
+      ["Leaf guards & screens", "Measured along protected eave runs when specified", "LF"],
+      ["Conductor heads & splash blocks", "Counted only where drawn on commercial or residential details", "EA"],
+      ["Existing gutter tear-off", "Separated strictly when replacement documents call for removal", "LF"],
     ],
-    example:
-      "Illustrative example: a house with 120 feet of eave needs 120 linear feet of gutter before waste. Six downspouts at 12 feet each add 72 linear feet of downspout. Hangers at 24 inches on center on that eave are about 61 hangers before ends and corners.",
-    prompt: "Gutter bid due this week? Get your free gutter quote and see your price first.",
-    cta: "Get Gutter Quote",
+    exampleTitle: "Illustrative Eave & Downspout Example",
+    exampleBody:
+      "Consider a home with 120 feet of eave, 6 downspouts dropping 12 feet each, and hangers spaced 24 inches on center: 120 LF of gutter + 72 LF of downspout + 61 hangers (approx. 120 / 2 + 1) before end caps, outlets, elbows, and separate waste allowances.",
+    gapNote:
+      "When hanger spacing, profile width, or downspout drop heights are omitted on drawings, we log the exact assumption clearly rather than guessing.",
+    prompt: "Need eave linear footage and downspout counts before bid day?",
+    cta: "Get a Free Gutter Quote",
   },
-  services: {
-    title: "Gutter Takeoff Services and Gutter Estimating Services We Offer",
-    intro: "Pick gutter takeoff services for quantities, or gutter estimating services with material and labor priced.",
-    takeoffLabel: "Gutter Takeoff Services",
-    takeoff: [
-      {
-        title: "Gutter Run Takeoffs",
-        body: "Eave and valley gutters measured by profile from the roof plan. Inside and outside corners are counted from the layout.",
-      },
-      {
-        title: "Downspout Takeoffs",
-        body: "Downspouts measured by size from outlet to grade. Elbows and offsets are counted from the elevations.",
-      },
-      {
-        title: "Hanger and Bracket Takeoffs",
-        body: "Hangers counted from the spacing in the detail or as a stated allowance. Hidden hangers and brackets are listed by type.",
-      },
-      {
-        title: "Accessory Takeoffs",
-        body: "End caps, outlets, miters, and leaf guards counted when the drawings or notes call for them. Each accessory stays on its own line.",
-      },
-      {
-        title: "Commercial Box Gutter Takeoffs",
-        body: "Built-in and box gutters measured when the roof details show them. Liners and outlets are listed apart from the run length.",
-      },
-    ],
-    estimatingLabel: "Gutter Estimating and Pricing",
-    estimating: [
-      {
-        title: "Gutter Estimating Services",
-        body: "Material and labor priced from the takeoff, with scope, assumptions, and exclusions written out. Use the estimate to bid the gutter package.",
-      },
-      {
-        title: "Labor and Material Splits",
-        body: "Crew hours are built from length, height, and access, with your rates or stated assumptions. Material-only options are shown apart.",
-      },
-      {
-        title: "Residential and Commercial Scopes",
-        body: "House eaves and commercial roof edges are priced as separate files when you bid them that way. Each profile stays clear.",
-      },
-      {
-        title: "Replacement and New Construction",
-        body: "New work and replacement runs are listed apart when the notes say which is which. Tear-off is included only when the documents call for it.",
-      },
-      {
-        title: "Gutter Revision Pricing",
-        body: "Fast updates when the profile, downspout count, or eave length changes. You get a clear list of what changed before the bid goes out.",
-      },
-    ],
-  },
-  steps: {
-    title: "How Gutter Estimating Services Move From Roof Plans to a Bid",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Upload and get your quote",
-        body: "Upload roof plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "A gutter estimator measures runs, downspouts, and hangers from the roof set. Quantities are priced with ZIP-code-based material and labor rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks lengths, counts, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your roof plans for a free quote.",
-    cta: "Get My Gutter Estimate",
-  },
-  comparison: {
-    title: "Gutter Takeoff vs Full Roof Takeoff: What Changes",
-    intro: "Gutter takeoff services measure the edge drainage. A full roof takeoff adds the field roofing system.",
-    columns: ["Factor", "Gutter takeoff services", "Full roof takeoff"],
-    rows: [
-      ["What you get", "Gutters, downspouts, hangers, and accessories", "Those items plus shingles or membrane"],
-      ["Main unit", "Linear feet and each", "Squares, plus linear feet for gutters"],
-      ["Best use", "Gutter contractors and edge packages", "Roofers bidding the full roof"],
-      ["Sheets needed", "Roof plans and eave details", "Roof plans, sections, and specs"],
-      ["What we do not do", "Install or fabricate gutters", "Install or warrant the roof"],
-    ],
-  },
-  scope: {
-    title: "Gutter Takeoff Scope: What We Measure and in Which Units",
-    intro: "Each item is counted in the unit it is bought and installed in, so material and labor line up.",
-    columns: ["Element", "What we measure", "Units"],
-    rows: [
-      ["Gutter runs", "Length by profile along eaves and valleys", "LF"],
-      ["Corners and miters", "Inside and outside corners", "EA"],
-      ["End caps", "Ends shown on the layout", "EA"],
-      ["Outlets", "Outlets at downspout locations", "EA"],
-      ["Downspouts", "Length by size from outlet to grade", "LF"],
-      ["Elbows and offsets", "Pieces from the elevations", "EA"],
-      ["Hangers", "Count from spacing or the detail", "EA"],
-      ["Leaf guards", "Length when specified", "LF"],
-      ["Conductor heads", "Pieces shown on the details", "EA"],
-      ["Tear-off", "Only when the documents call for removal", "LF"],
-    ],
-    key: "Key: LF = linear feet. EA = each.",
-  },
-  pricingMethod: {
-    title: "What Goes Into Gutter Estimating Services: Our Pricing Checks",
-    intro: "A gutter bid you can defend starts with eave length and accessories in the open, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Profile and size", body: "taken from the roof details or notes" },
-      { title: "Eave length", body: "measured from the roof plan" },
-      { title: "Downspouts", body: "counted and measured to grade" },
-      { title: "Hangers", body: "counted from spacing or a stated allowance" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Current material costs", body: "follow supplier pricing for your ZIP code" },
-      { title: "Height and access", body: "called out when they change labor" },
-      { title: "Tear-off", body: "included only when the documents require it" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Assumptions log", body: "missing profiles and exclusions written down" },
-      { title: "Second-estimator review", body: "lengths, counts, and totals checked before delivery" },
-    ],
-  },
-  types: {
-    title: "Gutter Project Types We Price From Roof Plans",
-    intro: "Every gutter job has its own eave lines and downspout layout, so we price that sheet set.",
+  profilesAndAccessories: {
+    title: "Gutter Profiles, Materials, and Accessories We Quantify",
+    intro:
+      "We do not select or recommend gutter materials; we measure the exact profiles, gauges, and accessories called out in your specifications and project notes.",
     groups: [
-      { title: "Single-family homes", body: "eaves, valleys, and standard downspouts" },
-      { title: "Multifamily", body: "repeated building edges and shared drainage" },
-      { title: "Commercial roofs", body: "long runs and commercial profiles" },
-      { title: "Box gutters", body: "built-in gutters shown on roof details" },
-      { title: "Additions", body: "new eaves tied to existing gutters" },
-      { title: "Replacements", body: "new gutters where the notes call for removal" },
+      {
+        heading: "Gutter Profiles & Configurations",
+        body: "K-style gutters (5-inch, 6-inch, and larger), half-round gutters, commercial box gutters, built-in gutters, and seamless or sectional runs where specified.",
+      },
+      {
+        heading: "Materials (Per Spec or Client Scope)",
+        body: "Aluminum, galvanized steel, copper, vinyl, and zinc systems itemized separately when specified on plans or in client scope notes.",
+      },
+      {
+        heading: "Downspouts, Fittings & Guards",
+        body: "Rectangular or round downspouts, A/B elbows, offsets, outlets, inside/outside miters, end caps, hidden hangers, conductor heads, splash blocks, and leaf protection.",
+      },
     ],
   },
-  csi: {
-    title: "Gutter CSI Divisions We Organize Edge Drainage By",
-    intro: "Every gutter scope is organized by MasterFormat section and tied to the details your plans show.",
-    columns: ["Gutters", "Downspouts", "What we follow"],
+  sectorsAndRoofingVsGutter: {
+    title: "Commercial Box Gutters vs. Residential Eaves & Full Roofing Scope",
+    columns: ["Comparison factor", "Gutter Estimating Services", "Full Roofing Takeoff Scope"],
     rows: [
-      ["Gutters and Downspouts (07 71 00)", "Downspout sizes on the elevations", "Project specifications"],
-      ["Manufactured gutters", "Elbows and offsets", "Roof plans and eave details"],
-      ["Custom and box gutters", "Conductor heads when shown", "Manufacturer data you send"],
-      ["Leaf protection when specified", "Splash blocks when noted", "Addenda that change the edge"],
+      [
+        "Primary focus",
+        "Eave gutters, downspouts, elbows, outlets, hangers, miters & guards",
+        "Shingles, single-ply membrane, metal panels, underlayment & flashing",
+      ],
+      [
+        "Measurement units",
+        "Linear feet (LF) and piece counts (EA)",
+        "Roofing squares (100 SF), square feet (SF), and flashing LF",
+      ],
+      [
+        "Commercial vs. residential",
+        "Residential eaves/additions vs. commercial box gutters, scuppers & tall drops",
+        "Steep-slope residential packages vs. commercial low-slope/tapered assemblies",
+      ],
     ],
   },
-  software: {
-    title: "Takeoff Tools We Use for Gutter Quantities",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
+  costAndReplacement: {
+    title: "Gutter Cost Estimating, Pricing Inputs, and Replacement vs. New Work",
+    columns: ["Pricing & scope check", "How Construction Estimations handles it"],
     rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your supplier quotes and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
-    ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Gutter Takeoff",
-    intro: "Send what you have, and your quote confirms what can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Roof plans, elevations, and eave details (PDF or DWG)",
-      "Gutter profile notes and specifications",
-      "Addenda and existing gutter notes, if the job is a replacement",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "New gutters, replacement, or accessories only",
-      "Your material quotes or labor rates, if you want the estimate to use them",
-    ],
-  },
-  includes: {
-    title: "What Your Gutter Estimate Includes",
-    intro: "An itemized package you can bid from, with runs and accessories accounted for.",
-    items: [
-      { title: "Gutter length", body: "by profile" },
-      { title: "Downspouts", body: "length and size" },
-      { title: "Hangers", body: "counts from spacing" },
-      { title: "Corners and ends", body: "pieces from the layout" },
-      { title: "Outlets and elbows", body: "counts by type" },
-      { title: "Labor hours", body: "by height and access" },
-      { title: "Waste allowance", body: "shown as its own line" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was measured" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
+      [
+        "Project ZIP-code inputs",
+        "Applies RSMeans data, CostWorks, or local rate references matched to your project ZIP code",
+      ],
+      [
+        "Client quotes & labor rates",
+        "Uses any coil/material vendor quotes or crew labor rates you attach with your plans",
+      ],
+      [
+        "Height, access & waste",
+        "Notes multi-story access assumptions and separates cut waste from net measured LF",
+      ],
+      [
+        "New installation vs. replacement",
+        "Keeps tear-off/removal LF on its own line only when documents specify replacement removal",
+      ],
+      [
+        "CSI Division 07 organization",
+        "Commonly organized under 07 71 00 (Roof Specialties) or the exact spec section in your bid packet",
+      ],
     ],
   },
-  why: {
-    title: "Why Contractors Choose Gutter Estimating Services",
-    intro: "Speed, clear eave lengths, and a written trail for every downspout.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Eave and Downspout Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
+  processAndDeliverables: {
+    processTitle: "How the 3-Step Gutter Estimating Process Works",
+    steps: [
+      { title: "1. Upload plans & ZIP code", body: "Send PDF/DWG roof plans, elevations, specs, and bid date for a free upfront quote." },
+      { title: "2. Digital takeoff & pricing", body: "We measure runs and accessories in Bluebeam Revu, PlanSwift, On-Screen Takeoff, or STACK and price per agreed inputs." },
+      { title: "3. Second-estimator check", body: "A senior estimator checks lengths, counts, and totals before sending Excel, PDF, and markups." },
     ],
-    close:
-      "Our gutter takeoff services work project by project. Construction Estimations is an estimating company on call, with gutter estimating services ready when your bid calendar fills up.",
-  },
-  pricing: {
-    title: "Gutter Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Eave length and downspout count", body: "more runs means more measuring time" },
-      { title: "Plan completeness", body: "roof plans with eave details move faster" },
-      { title: "New work or replacement", body: "tear-off adds a separate takeoff when required" },
-      { title: "Bid due date", body: "tell us when you upload" },
+    sendTitle: "What to Send for a Gutter Estimate",
+    sendItems: [
+      "PDF or DWG roof plans, exterior elevations, and eave/fascia section details",
+      "Gutter profile, material, gauge, and downspout size specifications or addenda",
+      "Project ZIP code, bid due date, and any replacement photos/notes or client material quotes",
+    ],
+    receiveTitle: "What Is Included in Your Gutter Estimate",
+    receiveItems: [
+      { title: "Itemized Excel & PDF estimate", body: "Gutter LF by profile, downspout LF, and each-count accessories with separate overhead and profit." },
+      { title: "Marked-up roof plans", body: "Color-coded overlays showing every measured eave, valley, outlet, and downspout." },
+      { title: "Assumptions & exclusions log", body: "Clear documentation of hanger spacing, tear-off basis, and missing elevation notes." },
     ],
   },
-  coverage: {
-    title: "Gutter Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for gutter estimating services near me? We work online with roofing and gutter contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "gutter estimating services California",
-      "gutter estimating services Texas",
-      "gutter estimating services Florida",
-      "gutter estimating services Georgia",
-      "gutter estimating services Arizona",
-      "gutter estimating services Illinois",
-      "gutter estimating services Minnesota",
-      "gutter estimating services Colorado",
+  pricingAndCoverage: {
+    pricingTitle: "Gutter Estimating Pricing, Turnaround & Remote Coverage",
+    columns: ["Quote factor", "Why it matters"],
+    rows: [
+      ["Roof eave runs & downspout count", "More profiles, elevations, and drops take more takeoff time"],
+      ["New construction vs. replacement", "Separate tear-off and tie-in notes add scope checks"],
+      ["Plan & detail clarity", "Complete eave details reduce assumptions and speed delivery"],
+      ["Turnaround", "Most jobs deliver in 24 to 48 hours; large or incomplete sets take longer"],
     ],
+    coverageNote:
+      "We work remotely across all 50 states using ZIP-code-based pricing, so you get localized labor and material references without needing a local estimating office.",
   },
   faq: {
     title: "Gutter Estimating FAQs",
@@ -288,53 +149,48 @@ export const gutter = {
       {
         question: "What do gutter estimating services include?",
         answer:
-          "A takeoff of gutter length, downspouts, hangers, and accessories, plus material and labor pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "You receive measured linear footage for gutter runs and downspouts, piece counts for hangers, elbows, outlets, miters, and guards, color-coded PDF markups, an editable Excel workbook, and written scope assumptions checked by a second estimator.",
       },
       {
         question: "How much do gutter estimating services cost?",
         answer:
-          "Cost depends on eave length, downspout count, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
+          "Cost depends on eave length, profile variety, downspout count, plan completeness, and deadline. You receive a free upfront quote before work begins; the quote is free while the completed estimate is a paid service.",
       },
       {
         question: "How long does a gutter takeoff take?",
         answer:
-          "Most gutter takeoff services and estimates are delivered in 24 to 48 hours. Large roofs or missing eave details can take longer, so share your bid due date when you upload.",
+          "Most gutter takeoffs and priced estimates arrive within 24 to 48 hours after quote approval. Large multi-building complexes or incomplete elevation sets can take longer.",
       },
       {
-        question: "How do you measure gutters from roof plans?",
+        question: "How do you measure gutter linear footage from roof plans?",
         answer:
-          "We measure linear feet along the eaves and valleys shown on the plan. Downspouts are measured from outlet to grade. Hangers are counted from the spacing in the detail or as a stated allowance.",
+          "We trace eave and roof-edge runs on scaled roof plans in linear feet, verify downspout heights from exterior elevations, and count hangers based on specified spacing or a clearly noted allowance.",
       },
       {
-        question: "What is the difference between a gutter takeoff and a gutter estimate?",
+        question: "What is the difference between gutter takeoff services and a full gutter estimate?",
         answer:
-          "A gutter takeoff is the quantities: linear feet and each. A gutter estimate prices those quantities with material, labor, overhead, and profit so you can bid.",
+          "Gutter takeoff services provide measured quantities only (LF and EA) for supplier quotes and internal pricing. A full gutter estimate adds ZIP-code material and labor pricing, waste allowances, and separate overhead and profit lines.",
       },
       {
-        question: "Can I order gutter takeoff services without a full estimate?",
+        question: "Can I estimate commercial box gutters and residential gutter systems?",
         answer:
-          "Yes. Gutter takeoff services can stop at lengths and counts. Use them to request supplier quotes or build your own price.",
-      },
-      {
-        question: "Do you install or fabricate gutters?",
-        answer:
-          "No. We estimate from plans. We do not install, fabricate, or supply gutters. We count and price what the drawings show.",
-      },
-      {
-        question: "Can I hire gutter estimating services for one project or for the year?",
-        answer:
-          "Either. Send one roof, or keep gutter estimating services on call when bids stack up. Each job still starts with a free quote.",
+          "Yes, we measure both residential K-style and half-round eaves and commercial box gutters, conductor heads, and tall downspout drops when detailed on your plans.",
       },
       {
         question: "Is roofing field area included in the gutter estimate?",
         answer:
-          "No. Shingles, membrane, and roof field area stay on the roofing estimating page. This page prices gutters, downspouts, hangers, and accessories.",
+          "No, roof shingles, membranes, and field insulation belong to a separate roofing takeoff unless you specifically request a combined roofing and gutter bid package.",
+      },
+      {
+        question: "Do you install, fabricate, or supply gutters?",
+        answer:
+          "No, Construction Estimations provides remote estimating and quantity takeoffs from drawings only. We do not fabricate, supply, install gutters, or design engineered drainage capacity.",
       },
     ],
   },
   finalCta: {
-    title: "Get Your Gutter Length and Downspouts Counted Before Bid Day",
-    body: "Upload your roof plans to Construction Estimations for gutter estimating services with a free quote before work starts.",
+    title: "Get Your Gutter Runs and Downspouts Counted Before Bid Day",
+    body: "Upload your roof plans, elevations, and project ZIP code to Construction Estimations for a free gutter estimating quote before work starts.",
     primaryCta: "Upload Roof Plans",
     secondaryCta: "Request My Free Quote",
     note: "NDA on request. Approve only if the quote fits.",
