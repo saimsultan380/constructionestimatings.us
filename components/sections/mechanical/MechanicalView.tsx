@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { mechanical } from "@/content/mechanical";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
-import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { MechanicalFaq } from "@/components/sections/mechanical/MechanicalFaq";
 
@@ -70,6 +68,7 @@ export function MechanicalView() {
   return (
     <>
       <JsonLd data={faqSchema} />
+
       <section className="border-b border-line bg-brand-tint py-14 md:py-[72px] lg:py-24">
         <div className="mx-auto grid w-full max-w-[1240px] items-start gap-10 px-4 min-[480px]:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
           <div>
@@ -83,7 +82,7 @@ export function MechanicalView() {
                 {mechanical.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{mechanical.hero.note}</p>
+            <p className="mt-3 max-w-[54ch] text-sm text-ink-soft">{mechanical.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {mechanical.hero.stats.map((stat) => (
                 <div
@@ -100,314 +99,215 @@ export function MechanicalView() {
             <FramedImage
               section="mechanical"
               slotId="hero-main"
-              brief="Mechanical room with chillers, pumps, and hydronic piping"
-              ratio="4 / 3"
+              alt="Mechanical estimating takeoff of chillers, pumps, and hydronic piping on commercial plans"
+              width={640}
+              height={440}
+              sizes="(min-width: 1024px) 440px, 100vw"
               priority
-              sizes="(min-width: 1024px) 480px, 100vw"
+              className="w-full"
             />
           </div>
         </div>
       </section>
 
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <h2 className={heading}>{mechanical.cover.title}</h2>
-            <p className={body}>{mechanical.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{mechanical.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {mechanical.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
-              ))}
-            </ul>
-            <p className={body}>{mechanical.cover.paragraphs[1]}</p>
-          </div>
+      <Section tone="surface">
+        <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="mechanical"
             slotId="cover-plans"
-            brief="Mechanical piping plans and equipment schedules marked for takeoff"
-            ratio="4 / 3"
-            sizes="(min-width: 1024px) 520px, 100vw"
+            alt="Marked-up mechanical room drawings showing boiler, pump, and header pipe measurements"
+            width={560}
+            height={420}
+            sizes="(min-width: 1024px) 460px, 100vw"
+            className="w-full"
           />
-        </div>
-      </Section>
-
-      <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div>
-            <h2 className={heading}>{mechanical.method.title}</h2>
-            <p className={body}>{mechanical.method.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{mechanical.method.note}</p>
-            <DataTable caption={mechanical.method.title} columns={mechanical.method.columns} rows={mechanical.method.rows} />
+            <h2 className={heading}>{mechanical.distinction.title}</h2>
+            <p className={body}>{mechanical.distinction.intro}</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {mechanical.distinction.items.map((item) => (
+                <div key={item.title} className="rounded-xl border border-line bg-surface-tint p-5">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{item.body}</p>
+                  <Link
+                    href={item.linkHref}
+                    className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+                  >
+                    {item.linkText}
+                  </Link>
+                </div>
+              ))}
+            </div>
           </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{mechanical.method.example}</p>
-          </aside>
         </div>
       </Section>
 
-      <section className="bg-surface px-4 py-2 min-[480px]:px-6">
-        <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {mechanical.method.prompt}
-          </p>
-          <Button href="#upload" variant="onYellow">
-            {mechanical.method.cta}
-          </Button>
-        </div>
-      </section>
-
-      <Section tint>
-        <h2 className={heading}>{mechanical.services.title}</h2>
-        <p className={body}>{mechanical.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{mechanical.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {mechanical.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{mechanical.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {mechanical.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{mechanical.steps.title}</h2>
-        <p className={body}>{mechanical.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {mechanical.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{mechanical.steps.prompt}</p>
-          <Button href="#upload">{mechanical.steps.cta}</Button>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{mechanical.comparison.title}</h2>
-        <p className={body}>{mechanical.comparison.intro}</p>
+      <Section tone="tint">
+        <h2 className={heading}>{mechanical.method.title}</h2>
+        <p className={body}>{mechanical.method.intro}</p>
         <DataTable
-          caption={mechanical.comparison.title}
-          columns={mechanical.comparison.columns}
-          rows={mechanical.comparison.rows}
+          caption="Mechanical quantity takeoff methodology"
+          columns={mechanical.method.columns}
+          rows={mechanical.method.rows}
         />
+        <p className="mt-5 max-w-[68ch] text-sm leading-[1.6] text-ink-soft">{mechanical.method.note}</p>
+        <div className="mt-6 rounded-xl border border-line bg-surface p-6">
+          <p className="text-base leading-[1.6] text-ink">{mechanical.method.example}</p>
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-4">
+            <p className="text-sm font-semibold text-ink">{mechanical.method.prompt}</p>
+            <Button href="#upload">{mechanical.method.cta}</Button>
+          </div>
+        </div>
       </Section>
 
-      <Section tint>
-        <h2 className={heading}>{mechanical.scope.title}</h2>
-        <p className={body}>{mechanical.scope.intro}</p>
-        <DataTable caption={mechanical.scope.title} columns={mechanical.scope.columns} rows={mechanical.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{mechanical.scope.key}</p>
+      <Section tone="surface">
+        <h2 className={heading}>{mechanical.scopes.title}</h2>
+        <p className={body}>{mechanical.scopes.intro}</p>
+        <p className="mt-3 max-w-[68ch] text-sm leading-[1.6] text-ink-soft">
+          Need thermal jacketing or duct-wrap quantities separated from bare pipe? See our{" "}
+          <Link href="/insulation-estimating-services/" className="font-semibold text-brand underline underline-offset-4 hover:text-ink">
+            insulation estimating services
+          </Link>{" "}
+          or{" "}
+          <Link href="/duct-takeoff-services/" className="font-semibold text-brand underline underline-offset-4 hover:text-ink">
+            duct takeoff services
+          </Link>{" "}
+          when your mechanical package includes airside distribution.
+        </p>
+        <div className="mt-8 space-y-8">
+          {mechanical.scopes.groups.map((group) => (
+            <div key={group.label}>
+              <h3 className="font-heading text-xl font-semibold text-ink">{group.label}</h3>
+              <div className="mt-4 grid gap-5 md:grid-cols-3">
+                {group.items.map((item) => (
+                  <div key={item.title} className="rounded-xl border border-line bg-surface-tint p-5">
+                    <h4 className="font-heading text-lg font-semibold text-ink">{item.title}</h4>
+                    <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{item.body}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
       </Section>
 
-      <Section>
-        <h2 className={heading}>{mechanical.pricingMethod.title}</h2>
-        <p className={body}>{mechanical.pricingMethod.intro}</p>
-        <DataTable
-          caption={mechanical.pricingMethod.title}
-          columns={mechanical.pricingMethod.columns}
-          rows={mechanical.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
+      <Section tone="tint">
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{mechanical.types.title}</h2>
-            <p className={body}>{mechanical.types.intro}</p>
+            <h2 className={heading}>{mechanical.deliverables.title}</h2>
+            <p className={body}>{mechanical.deliverables.intro}</p>
+            <DataTable
+              caption="Mechanical estimate deliverables"
+              columns={mechanical.deliverables.columns}
+              rows={mechanical.deliverables.rows}
+            />
           </div>
           <FramedImage
             section="mechanical"
             slotId="types-main"
-            brief="Boiler plant and chilled-water piping in a commercial mechanical room"
-            ratio="16 / 10"
-            sizes="(min-width: 1024px) 460px, 100vw"
+            alt="Mechanical estimate spreadsheet and color-coded piping takeoff deliverables"
+            width={520}
+            height={420}
+            sizes="(min-width: 1024px) 420px, 100vw"
+            className="w-full"
           />
         </div>
-        <dl className="mt-10 border-t border-line">
-          {mechanical.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
       </Section>
 
-      <Section>
-        <h2 className={heading}>{mechanical.csi.title}</h2>
-        <p className={body}>{mechanical.csi.intro}</p>
-        <DataTable caption={mechanical.csi.title} columns={mechanical.csi.columns} rows={mechanical.csi.rows} />
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{mechanical.software.title}</h2>
-        <p className={body}>{mechanical.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {mechanical.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{mechanical.software.note}</p>
-      </Section>
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-2">
+      <Section tone="surface">
+        <div className="grid gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{mechanical.start.title}</h2>
-            <p className={body}>{mechanical.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{mechanical.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {mechanical.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{mechanical.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {mechanical.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
+            <h2 className={heading}>{mechanical.checklist.title}</h2>
+            <p className={body}>{mechanical.checklist.intro}</p>
+            <ul className="mt-6 space-y-3">
+              {mechanical.checklist.items.map((item) => (
+                <li key={item} className="flex items-start gap-3 text-sm leading-[1.6] text-ink-soft">
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
           <div>
-            <h2 className={heading}>{mechanical.includes.title}</h2>
-            <p className={body}>{mechanical.includes.intro}</p>
-            <dl className="mt-6 border-t border-line">
-              {mechanical.includes.items.map((item) => (
-                <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
+            <h2 className={heading}>{mechanical.software.title}</h2>
+            <p className={body}>{mechanical.software.intro}</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {mechanical.software.tools.map((tool) => (
+                <div key={tool.name} className="rounded-xl border border-line bg-surface-tint p-4">
+                  <h3 className="font-heading text-base font-semibold text-ink">{tool.name}</h3>
+                  <p className="mt-1.5 text-sm leading-[1.55] text-ink-soft">{tool.role}</p>
                 </div>
               ))}
-            </dl>
-          </div>
-        </div>
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{mechanical.why.title}</h2>
-        <p className={body}>{mechanical.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {mechanical.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{mechanical.why.close}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{mechanical.pricing.title}</h2>
-        <p className={body}>{mechanical.pricing.intro}</p>
-        <DataTable
-          caption={mechanical.pricing.title}
-          columns={mechanical.pricing.columns}
-          rows={mechanical.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <div>
-            <h2 className={heading}>{mechanical.coverage.title}</h2>
-            <p className={body}>{mechanical.coverage.body}</p>
-            <p className={body}>{mechanical.coverage.note}</p>
-          </div>
-          <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{mechanical.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {mechanical.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{mechanical.faq.title}</h2>
-        <div className="mt-8">
-          <MechanicalFaq />
-        </div>
-      </Section>
-
-      <RelatedLinks cluster="mep" excludePath="/mechanical-estimating-services/" />
-
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div>
-            <h2 className={heading}>{mechanical.finalCta.title}</h2>
-            <p className={body}>{mechanical.finalCta.body}</p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Button href="#upload">{mechanical.finalCta.primaryCta}</Button>
-              <Button href="#upload" variant="secondary">
-                {mechanical.finalCta.secondaryCta}
-              </Button>
             </div>
-            <p className="mt-3 text-sm text-ink-soft">{mechanical.finalCta.note}</p>
           </div>
-          <UploadForm />
         </div>
       </Section>
+
+      <Section tone="tint">
+        <h2 className={heading}>{mechanical.process.title}</h2>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {mechanical.process.steps.map((item) => (
+            <div key={item.step} className="rounded-xl border border-line bg-surface p-6">
+              <span className="font-heading text-sm font-semibold tracking-wider text-brand">STEP {item.step}</span>
+              <h3 className="mt-2 font-heading text-xl font-semibold text-ink">{item.title}</h3>
+              <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{item.body}</p>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="surface">
+        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+          <div>
+            <h2 className={heading}>{mechanical.customers.title}</h2>
+            <p className={body}>{mechanical.customers.intro}</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {mechanical.customers.cards.map((card) => (
+                <div key={card.title} className="rounded-xl border border-line bg-surface-tint p-5">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{card.title}</h3>
+                  <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{card.body}</p>
+                  {"linkHref" in card && card.linkHref && (
+                    <Link
+                      href={card.linkHref}
+                      className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+                    >
+                      {card.linkText}
+                    </Link>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="rounded-xl border border-line bg-surface-tint p-6">
+            <h3 className="font-heading text-xl font-semibold text-ink">All 50 US States Covered Remotely</h3>
+            <p className="mt-2 text-sm leading-[1.6] text-ink-soft">
+              Labor and material pricing adjusts to your project ZIP code using RSMeans data, CostWorks, or your own crew rate sheet.
+            </p>
+            <div className="mt-4">
+              <UsMap />
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      <MechanicalFaq />
+
+      <Section tone="tint">
+        <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
+          <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
+            {mechanical.finalCta.title}
+          </h2>
+          <p className="mx-auto mt-4 max-w-[60ch] text-base leading-[1.6] text-ink-soft">{mechanical.finalCta.body}</p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Button href="#upload">{mechanical.finalCta.primaryCta}</Button>
+            <Button href="/pricing/" variant="secondary">
+              {mechanical.finalCta.secondaryCta}
+            </Button>
+          </div>
+        </div>
+      </Section>
+
+      <UploadForm id="upload" />
     </>
   );
 }

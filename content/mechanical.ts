@@ -1,342 +1,312 @@
 export const mechanical = {
   seo: {
-    title: "Mechanical Estimating Services | Mechanical Takeoffs",
+    title: "Mechanical Estimating Services | Piping & Plant Takeoffs",
     description:
-      "Mechanical estimating services for equipment, piping, and hydronics. Upload plans, get a free quote, and an itemized mechanical estimate in 24 to 48 hours.",
+      "Mechanical estimating services and mechanical takeoff quotes for chillers, boilers, pumps, and piping. Upload plans for a free quote in 24 to 48 hours today.",
     path: "/mechanical-estimating-services/",
   },
   hero: {
-    title: "Mechanical Estimating Services for Equipment, Piping, and Hydronics",
-    body: "Boilers, chillers, pumps, hydronic piping, and equipment connections are counted from your mechanical plans, then priced for material and labor. Mechanical contractors upload drawings, get a free quote first, and receive an itemized mechanical estimate in 24 to 48 hours.",
+    title: "Mechanical Estimating Services for Plant Equipment and Piping",
+    body: "Chillers, boilers, pumps, cooling towers, and hydronic or steam piping are counted and measured directly from your mechanical drawings and equipment schedules, then priced with local ZIP-code labor and material rates. Mechanical contractors upload plans, review a free quote first, and receive an itemized mechanical estimate in 24 to 48 hours for typical bids.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "EA + LF + LB", label: "equipment, pipe, and fittings in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "EA + LF + LBS", label: "equipment, pipe runs, and specialties" },
+      { value: "50 states", label: "remote pricing by ZIP code" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Mechanical Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate mechanical work. We do not install, design, or commission it.",
+    note: "Free quote before work begins. Completed estimates are paid. NDA available on request. We estimate mechanical scopes only; we do not design systems, pull permits, fabricate, or install equipment.",
   },
-  cover: {
-    title: "What Mechanical Estimating Services Include: Plant, Piping, and Equipment",
-    paragraphs: [
-      "Mechanical estimating services count equipment and measure piping from the mechanical drawings, then price material and labor. A mechanical estimator completes the takeoff by system and delivers an itemized mechanical estimate you can bid from.",
-      "Need a mechanical estimate for one bid, or a mechanical estimator on call all year? Mechanical estimating covers central plant, hydronic piping, and equipment connections from first budget to final bid, so you can price more work without adding payroll.",
-    ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "Boilers and chillers",
-      "Pumps and heat exchangers",
-      "Hydronic piping",
-      "Steam and condensate",
-      "Equipment connections",
-      "Valves and specialties",
-      "Pipe insulation shown on the plans",
-      "Controls shown on the mechanical set",
+  distinction: {
+    title: "How Mechanical Estimating Differs From HVAC, Plumbing, and Full MEP",
+    intro:
+      "Contractors and general estimators often split mechanical bids across separate trade packages. Here is how our mechanical estimating services map to your scope without overlapping other trades.",
+    items: [
+      {
+        title: "Mechanical Estimating Services",
+        body: "Covers central plant equipment (chillers, boilers, pumps, cooling towers, heat exchangers), hydronic chilled and heating water piping, steam and condensate lines, refrigeration piping, process piping, valves, specialties, and mechanical rigging allowances.",
+        linkHref: "/hvac-estimating-services/",
+        linkText: "Compare with HVAC estimating services",
+      },
+      {
+        title: "Mechanical Takeoff Services",
+        body: "Delivers pure material quantities (equipment counts, linear feet of pipe by size and material, fittings, valves, hangers, and accessories) when your own estimating team applies labor and markup in-house.",
+        linkHref: "/construction-takeoff-services/",
+        linkText: "Explore quantity-only construction takeoff services",
+      },
+      {
+        title: "HVAC, Plumbing, and Insulation",
+        body: "Sheet-metal ductwork and air distribution belong on our HVAC estimating page, domestic water and sanitary DWV belong in plumbing estimating, and dedicated thermal jacketing belongs in insulation estimating.",
+        linkHref: "/plumbing-estimating-services/",
+        linkText: "View plumbing estimating services",
+      },
+      {
+        title: "Coordinated Multi-Trade MEP",
+        body: "When you are bidding mechanical, electrical, and plumbing together under one general or prime subcontract, our MEP team consolidates all three divisions in a single coordinated workbook.",
+        linkHref: "/mep-estimating-services/",
+        linkText: "See full MEP estimating services",
+      },
     ],
   },
   method: {
-    title: "How a Mechanical Estimate Counts Equipment First, Then Pipe by the Foot",
-    intro: "A mechanical estimate starts with the equipment schedule, then the pipe that connects it.",
-    note: "Equipment is counted each. Pipe is measured in linear feet by size and system. Valves are not buried inside the pipe length. Duct-heavy airside scopes can be priced with HVAC estimating when that is the main bid.",
-    columns: ["Quantity", "How it is built", "How we show it"],
+    title: "How a Mechanical Estimator Turns Plans Into Pipe, Fitting, and Equipment Lines",
+    intro:
+      "Every mechanical estimate separates major equipment counts from pipe runs, valves, fittings, and hangers so your field and purchasing teams can verify every number before bid day.",
+    note: "Pipe lengths are measured by system, diameter, schedule, and joining method. Fittings, flanges, and valves are tracked separately or by assembly rule so shop fabrication and field installation labor stay transparent.",
+    columns: ["Scope Component", "How It Is Measured", "How It Appears in Your Estimate"],
     rows: [
-      ["Equipment", "Counted from the equipment schedule", "Each, by tag and type"],
-      ["Piping", "Measured by size along the route shown", "Linear feet by system"],
-      ["Valves and specialties", "Counted from plans and details", "Each, listed apart from pipe"],
-      ["Insulation", "Length by pipe size when the spec includes it", "Linear feet"],
+      [
+        "Central plant equipment",
+        "Counted from mechanical schedules, P&IDs, and plan callouts",
+        "Each unit listed by tag, capacity, and rigging or pad notes",
+      ],
+      [
+        "Hydronic, steam, and process piping",
+        "Scaled in linear feet by pipe size, material, and schedule",
+        "Linear feet grouped by system and diameter",
+      ],
+      [
+        "Valves, strainers, and specialties",
+        "Counted from schematics, details, and riser diagrams",
+        "Each item counted by size, end connection, and valve type",
+      ],
+      [
+        "Fittings, hangers, and supports",
+        "Counted where shown or calculated from spacing rules",
+        "Listed on dedicated lines with joining and support assumptions",
+      ],
     ],
     example:
-      "Illustrative example: a chilled-water loop with 120 feet of 4-inch pipe and 80 feet of 2-inch pipe is 200 linear feet of pipe. Two pumps and one chiller on that loop are three equipment items, counted each. Valves on the same run are listed separately from the pipe footage.",
-    prompt: "Mechanical bid due this week? Get your free mechanical quote and see your price first.",
+      "Illustrative example: a chilled-water plant loop with 120 linear feet of 4-inch welded carbon steel pipe, 80 linear feet of 2-inch copper pipe, 2 base-mounted pumps, and 1 packaged chiller equals 200 linear feet of piping separated by diameter and joining method, plus 3 major equipment tags. Valves, elbows, tees, and hangers are itemized on their own lines rather than buried inside a lump-sum allowance.",
+    prompt: "Mechanical bid due soon? Upload your drawings and get a free quote before we start.",
     cta: "Get Mechanical Quote",
   },
-  services: {
-    title: "Mechanical Takeoffs and Mechanical Estimating Services We Offer",
-    intro: "Pick a quantity takeoff, or a full mechanical estimate with material and labor priced.",
-    takeoffLabel: "Mechanical Takeoffs",
-    takeoff: [
-      {
-        title: "Equipment Takeoffs",
-        body: "Boilers, chillers, pumps, and heat exchangers counted from the schedule. Tags, capacity, and voltage are listed as the drawings show them.",
-      },
-      {
-        title: "Hydronic Piping Takeoffs",
-        body: "Chilled water, heating water, and condenser water measured by size from plans and risers. Hot and cold legs stay on separate lines.",
-      },
-      {
-        title: "Steam and Condensate Takeoffs",
-        body: "Steam and condensate pipe measured by size along the route shown. Traps and specialties are counted from the details.",
-      },
-      {
-        title: "Valve and Specialty Takeoffs",
-        body: "Valves, strainers, air separators, and expansion tanks counted from plans and schedules. Each item stays apart from straight pipe.",
-      },
-      {
-        title: "Insulation Takeoffs",
-        body: "Pipe insulation measured by size when the mechanical spec includes it. Duct insulation on airside scopes can be priced with the HVAC takeoff.",
-      },
-    ],
-    estimatingLabel: "Mechanical Estimating and Pricing",
-    estimating: [
-      {
-        title: "Mechanical Estimating Services",
-        body: "Material and labor priced from the takeoff, with scope, assumptions, and exclusions written out. Use the mechanical estimate to bid the package.",
-      },
-      {
-        title: "Central Plant Pricing",
-        body: "Plant equipment is priced from your supplier quotes when you send them, or from stated allowances. Each unit stays on its own line.",
-      },
-      {
-        title: "Labor and Material Splits",
-        body: "Crew hours are built from equipment, pipe size, and height, with your rates or stated assumptions. Material-only options are shown apart.",
-      },
-      {
-        title: "Process and Building Mechanical",
-        body: "Building hydronic systems and process piping shown on the mechanical set are listed separately when the drawings split them.",
-      },
-      {
-        title: "Mechanical Revision Pricing",
-        body: "Fast updates when the schedule, pipe size, or route changes. You get a clear list of what changed before the bid goes out.",
-      },
-    ],
-  },
-  steps: {
-    title: "How Mechanical Estimating Moves From Plans to a Bid",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Upload and get your quote",
-        body: "Upload mechanical plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "A mechanical estimator counts equipment and measures pipe by size and system. Quantities are priced with ZIP-code-based material and labor rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks counts, lengths, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your mechanical plans for a free quote.",
-    cta: "Get My Mechanical Estimate",
-  },
-  comparison: {
-    title: "Mechanical Estimating vs HVAC Estimating: What Changes in the Takeoff",
-    intro: "Mechanical estimating and HVAC estimating often share a plan set, but the main cost drivers are different.",
-    columns: ["Factor", "Mechanical estimating", "HVAC estimating"],
-    rows: [
-      ["Main focus", "Plant equipment and hydronic piping", "Airside equipment, duct, and terminals"],
-      ["Main units", "Each for equipment, linear feet for pipe", "Each for units, linear feet and area for duct"],
-      ["Best use", "Central plant and piping packages", "Rooftop, VAV, and duct packages"],
-      ["Shared sheets", "Same mechanical backgrounds", "Same mechanical backgrounds"],
-      ["What we do not do", "Design or commission the plant", "Design, balance, or start up the system"],
-    ],
-  },
-  scope: {
-    title: "Mechanical Takeoff Scope: What We Count and in Which Units",
-    intro: "Each system is counted in the unit it is bought and installed in, so material and labor line up.",
-    columns: ["Element", "What we measure", "Units"],
-    rows: [
-      ["Boilers and chillers", "Units from the equipment schedule", "EA"],
-      ["Pumps and exchangers", "Units, with capacity as scheduled", "EA"],
-      ["Hydronic pipe", "Chilled, heating, and condenser water by size", "LF"],
-      ["Steam and condensate", "Pipe by size along the route", "LF"],
-      ["Valves", "Shutoff, control, and balancing valves", "EA"],
-      ["Specialties", "Strainers, separators, and expansion tanks", "EA"],
-      ["Insulation", "Pipe insulation when specified", "LF"],
-      ["Hangers and supports", "As shown, or as a stated allowance", "EA, LF"],
-      ["Equipment connections", "Connections shown for each unit", "EA"],
-      ["Controls on mechanical plans", "Devices shown for the mechanical scope", "EA"],
-    ],
-    key: "Key: EA = each. LF = linear feet. LB = pounds when fittings are sold that way.",
-  },
-  pricingMethod: {
-    title: "What Goes Into a Mechanical Estimate: Our Pricing Checks",
-    intro: "A mechanical estimate you can defend starts with the schedule and the pipe route, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Equipment schedule", body: "each unit listed with the tag and data the drawings show" },
-      { title: "Pipe by system", body: "chilled, heating, steam, and condensate kept on separate lines" },
-      { title: "Pipe by size", body: "length taken from plans and riser diagrams" },
-      { title: "Valves and specialties", body: "counted apart from straight pipe" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Current material costs", body: "follow supplier pricing for your ZIP code" },
-      { title: "Your equipment quotes", body: "used when you send them, so the big units match your buyout" },
-      { title: "Height and access", body: "called out when they change labor" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Assumptions log", body: "missing sizes, alternates, and exclusions written down" },
-      { title: "Second-estimator review", body: "counts, lengths, and totals checked before delivery" },
-    ],
-  },
-  types: {
-    title: "Mechanical Project Types We Price From the Plans",
-    intro: "Every mechanical job has its own plant and pipe sizes, so we price that sheet set.",
+  scopes: {
+    title: "Mechanical Systems and Takeoff Scopes We Cover",
+    intro:
+      "Whether you need an independent mechanical takeoff or a complete mechanical cost estimate with labor hours and equipment pricing, we organize every deliverable by system and CSI MasterFormat Division 23.",
     groups: [
-      { title: "Central plants", body: "boilers, chillers, pumps, and headers" },
-      { title: "Office and retail", body: "hydronic loops and equipment rooms" },
-      { title: "Schools and public buildings", body: "heating and chilled-water distribution" },
-      { title: "Healthcare", body: "larger equipment schedules and specialty piping shown on the set" },
-      { title: "Industrial and process", body: "process piping shown on the mechanical drawings" },
-      { title: "Tenant improvements", body: "new equipment and ties to existing mains" },
+      {
+        label: "Central Plant & Hydronic Equipment (CSI 23 50 00 - 23 65 00)",
+        items: [
+          {
+            title: "Chillers & Cooling Towers",
+            body: "Air-cooled and water-cooled chillers, packaged cooling towers, fluid coolers, expansion tanks, air separators, and chemical shot feeders counted by tag from equipment schedules.",
+          },
+          {
+            title: "Boilers, Burners & Heat Exchangers",
+            body: "Condensing and cast-iron boilers, deaerators, plate-and-frame heat exchangers, and flue venting runs measured with breeching sizes and support requirements.",
+          },
+          {
+            title: "Pumps & Hydronic Accessories",
+            body: "Base-mounted, inline, and vertical turbine pumps, triple-duty valves, suction diffusers, flexible connectors, and pressure gauges itemized by tag.",
+          },
+        ],
+      },
+      {
+        label: "Piping, Valves & Specialties (CSI 23 21 00 - 23 23 00)",
+        items: [
+          {
+            title: "Chilled & Heating Water Piping",
+            body: "Schedule 40/80 carbon steel, Type L/K copper, and grooved-end piping measured in linear feet by size, with welded, brazed, or grooved fittings separated.",
+          },
+          {
+            title: "Steam, Condensate & Boiler Feed Piping",
+            body: "High- and low-pressure steam headers, drip legs, steam traps, pressure-reducing stations, and condensate return pumps measured from schematics and plan views.",
+          },
+          {
+            title: "Refrigeration & Process Piping",
+            body: "ACR copper suction, liquid, and hot-gas lines, VRF branch selectors, compressed air, and industrial process loops measured by diameter and insulation class.",
+          },
+        ],
+      },
+      {
+        label: "Terminal Equipment & Controls Support (CSI 23 05 00 - 23 82 00)",
+        items: [
+          {
+            title: "Air Handlers, Rooftops & Terminal Units",
+            body: "AHUs, RTUs, fan-coil units, unit heaters, and hydronic coils counted with piping hookup assemblies when part of the mechanical contract.",
+          },
+          {
+            title: "Pipe Insulation & Hanger Allowances",
+            body: "Pipe insulation square footage or linear footage flagged by thickness and jacket type, with links to dedicated insulation takeoff workflows when needed.",
+          },
+          {
+            title: "Test, Balance & Startup Allowances",
+            body: "TAB, hydrotesting, flushing, and crane/rigging line items listed clearly as allowances or exclusions based on your project specifications.",
+          },
+        ],
+      },
     ],
   },
-  csi: {
-    title: "Mechanical CSI Divisions and Codes We Organize By",
-    intro: "Every mechanical scope is organized by MasterFormat section and tied to the codes your plans reference.",
-    columns: ["Equipment", "Piping", "Codes and standards"],
+  deliverables: {
+    title: "What Your Mechanical Estimate Deliverable Includes",
+    intro:
+      "Every completed mechanical estimate goes through a second-estimator review before delivery and arrives in ready-to-use Excel and PDF formats.",
+    columns: ["Deliverable Component", "What It Contains", "How Estimators Use It"],
     rows: [
-      ["Facility Fuel-Fired Radiant Heaters and similar plant (23 00 00 family)", "Hydronic Piping and Pumps (23 21 00)", "International Mechanical Code"],
-      ["Packaged Water Chillers (23 64 00)", "Steam and Condensate Piping (23 22 00)", "Project specifications"],
-      ["Boilers (23 52 00)", "HVAC Insulation (23 07 00)", "ASHRAE guidance named in the spec"],
-      ["Pumps (23 21 23)", "Valves in the piping sections", "Equipment and pipe schedules"],
+      [
+        "Itemized Excel Takeoff & Cost Sheet",
+        "Line-by-line quantities, units, material pricing, labor hours, and subtotals by system or CSI section",
+        "Adjust labor rates, add vendor quotes, and roll directly into your bid form",
+      ],
+      [
+        "Color-Coded Marked-Up Plans (PDF)",
+        "Highlighted piping runs, equipment counts, and valve tags matched to workbook line IDs",
+        "Spot-check scope coverage and hand off clear visuals to field foremen",
+      ],
+      [
+        "Assumptions, Clarifications & Exclusions Log",
+        "Explicit notes on missing schedules, unshown hangers, TAB allowances, and scope boundaries",
+        "Protect your bid margin and write tighter proposal exclusions",
+      ],
+      [
+        "Optional Overhead & Profit Summary",
+        "Separate summary lines for supervision, rigging, overhead, and profit when requested",
+        "Keep direct field cost cleanly separated from company markup",
+      ],
+    ],
+  },
+  checklist: {
+    title: "What to Send for a Faster, Cleaner Mechanical Estimate",
+    intro:
+      "Upload PDFs, DWG drawings, or a cloud folder link. Including these items upfront helps our mechanical estimators quote accurately and avoid unnecessary RFIs:",
+    items: [
+      "Mechanical floor plans, roof plans, and mechanical room enlargements (M-sheets)",
+      "Mechanical equipment schedules (chillers, boilers, pumps, AHUs, heat exchangers)",
+      "Piping schematics, riser diagrams, and P&IDs showing valve and specialty details",
+      "Division 23 project specifications and any issued bid addenda",
+      "Project ZIP code and target bid date for localized labor and pricing context",
+      "Preferred labor rates, union/prevailing-wage rules, or custom Excel templates",
+    ],
+  },
+  process: {
+    title: "How Our 3-Step Mechanical Estimating Workflow Works",
+    steps: [
+      {
+        step: "01",
+        title: "Upload Plans & Get a Free Quote",
+        body: "Send your mechanical drawings, specifications, and bid date through the form below. We review scope complexity and send a flat-fee quote and turnaround time before any work starts.",
+      },
+      {
+        step: "02",
+        title: "Takeoff & Cost Build",
+        body: "A dedicated mechanical estimator measures piping, fittings, valves, and plant equipment in Bluebeam Revu, PlanSwift, On-Screen Takeoff, or STACK and prices labor and materials using RSMeans data, CostWorks, or your rate sheet.",
+      },
+      {
+        step: "03",
+        title: "Second-Estimator Check & Delivery",
+        body: "A second estimator audits the quantities, schedules, and exclusions before we deliver your Excel workbook, PDF summary, and marked-up plans within 24 to 48 hours for typical projects.",
+      },
     ],
   },
   software: {
-    title: "Takeoff Tools We Use for Mechanical Estimating",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
-    rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your supplier quotes and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
-    ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Mechanical Takeoff",
-    intro: "Send what you have, and your quote confirms what can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Mechanical plans, schedules, and details (PDF or DWG)",
-      "Piping plans, risers, and equipment specifications",
-      "Addenda and your equipment quotes, if you have them",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Plant, piping, insulation, or the full mechanical package",
-      "Your labor rates or equipment quotes, if you want the estimate to use them",
+    title: "Verified Estimating Software and Pricing Data We Use",
+    intro:
+      "We do not invent proprietary claims or unverified tools. Our mechanical estimators work with industry-standard digital takeoff and cost platforms so your deliverables reconcile cleanly with standard workflows:",
+    tools: [
+      {
+        name: "Bluebeam Revu",
+        role: "PDF plan markup, piping measurement verification, and visual audit trails.",
+      },
+      {
+        name: "PlanSwift & On-Screen Takeoff (OST)",
+        role: "Linear pipe scaling, assembly counting, and multi-system takeoff organization.",
+      },
+      {
+        name: "STACK",
+        role: "Cloud-based quantity takeoffs and collaborative plan review for multi-bidder teams.",
+      },
+      {
+        name: "RSMeans Data & CostWorks",
+        role: "ZIP-code-adjusted unit labor and material cost benchmarks when client rates are not supplied.",
+      },
     ],
   },
-  includes: {
-    title: "What Your Mechanical Estimate Includes",
-    intro: "An itemized package you can bid from, with equipment and pipe accounted for.",
-    items: [
-      { title: "Equipment list", body: "tags and data from the schedule" },
-      { title: "Piping list", body: "sizes, lengths, and systems" },
-      { title: "Valves and specialties", body: "counts apart from pipe" },
-      { title: "Insulation", body: "when the mechanical spec includes it" },
-      { title: "Labor hours", body: "by equipment and pipe size" },
-      { title: "Waste allowance", body: "shown as its own line" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was counted" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-      { title: "Trade split notes", body: "when HVAC duct is priced separately" },
-    ],
-  },
-  why: {
-    title: "Why Mechanical Contractors Choose Mechanical Estimating Services",
-    intro: "Speed, clear pipe lengths, and a written trail for every unit.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Equipment and Piping Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our mechanical takeoffs work project by project. Construction Estimations is one of the mechanical estimating companies contractors call when the bid calendar fills up, with a mechanical estimator for hire for one job or many.",
-  },
-  pricing: {
-    title: "Mechanical Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Equipment count and pipe runs", body: "more units and sizes means more counting time" },
-      { title: "Plan completeness", body: "schedules and risers move faster than sheets with no sizes" },
-      { title: "Plant, piping, or both", body: "each system adds its own takeoff" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "Mechanical Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for mechanical estimating services near me? We work online with mechanical contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "mechanical estimating services California",
-      "mechanical estimating services Texas",
-      "mechanical estimating services Florida",
-      "mechanical estimating services Georgia",
-      "mechanical estimating services Arizona",
-      "mechanical estimating services Illinois",
-      "mechanical estimating services Minnesota",
-      "mechanical estimating services Colorado",
+  customers: {
+    title: "Who Uses Our Mechanical Estimating Services",
+    intro:
+      "Our remote mechanical estimators support bid teams across all 50 US states when schedules tighten or in-house capacity is stretched thin.",
+    cards: [
+      {
+        title: "Mechanical & Pipefitting Contractors",
+        body: "Subcontractors bidding chilled-water plants, boiler retrofits, and process piping packages who need fast, double-checked pipe and valve quantities before bid day.",
+      },
+      {
+        title: "General Contractors & CM Firms",
+        body: "Preconstruction teams budgeting central plant upgrades, comparing subcontractor bids, or validating CSI Division 23 scope on commercial and institutional builds.",
+        linkHref: "/commercial-estimating-service/",
+        linkText: "Explore commercial estimating services",
+      },
+      {
+        title: "Industrial & Healthcare Facilities",
+        body: "Owners and industrial contractors pricing boiler replacements, compressed air headers, steam loops, and utility upgrades with clear equipment and rigging allowances.",
+        linkHref: "/industrial-estimating-services/",
+        linkText: "See industrial estimating services",
+      },
+      {
+        title: "Renovation & Retrofit Teams",
+        body: "Contractors phasing plant cutovers inside occupied buildings who need clear tie-in counts, isolation valves, and temporary bypass allowances separated from new piping.",
+        linkHref: "/renovation-estimating-services/",
+        linkText: "View renovation estimating services",
+      },
     ],
   },
   faq: {
-    title: "Mechanical Estimating FAQs",
+    title: "Mechanical Estimating Services FAQs",
     items: [
       {
-        question: "What do mechanical estimating services include?",
+        question: "What is included in your mechanical estimating services?",
         answer:
-          "A takeoff of equipment, hydronic or steam piping, valves, and specialties, plus material and labor pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "Our mechanical estimating services include itemized equipment counts (chillers, boilers, pumps, cooling towers, heat exchangers, and air handlers), linear pipe takeoffs by size and material, valve and specialty counts, hanger and fitting allowances, labor and material pricing, and an assumptions and exclusions log.",
       },
       {
-        question: "How much does a mechanical estimate cost?",
+        question: "How is mechanical estimating different from HVAC or plumbing estimating?",
         answer:
-          "Cost depends on equipment count, pipe runs, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
+          "Mechanical estimating focuses on central plant equipment, hydronic chilled and heating water piping, steam and condensate loops, and process or refrigeration piping. Sheet-metal ductwork and air distribution are handled under HVAC estimating, while domestic water, sanitary DWV, and plumbing fixtures are covered under plumbing estimating.",
       },
       {
-        question: "How long does mechanical estimating take?",
+        question: "Can I order a mechanical takeoff only without labor pricing?",
         answer:
-          "Most mechanical takeoffs and estimates are delivered in 24 to 48 hours. Large plant sets or missing schedules can take longer, so share your bid due date when you upload.",
+          "Yes. If your estimating team prefers to apply its own shop rates, labor factors, and vendor quotes, you can request a quantity-only mechanical takeoff in Excel with marked-up PDF plans.",
       },
       {
-        question: "How do you measure pipe for a mechanical estimate?",
+        question: "How do you estimate pipe fittings, valves, and hangers?",
         answer:
-          "We measure each run in linear feet by size, with chilled water, heating water, steam, and condensate on separate lines. Equipment and valves are counted each. The assumptions log shows sizes taken from the plans.",
+          "Valves, strainers, expansion joints, and major specialties are counted directly from schematics, riser diagrams, and mechanical room enlargements. Standard elbows, tees, and pipe hangers are either counted where detailed or calculated using documented spacing and fitting-per-foot rules noted in your assumptions log.",
       },
       {
-        question: "What is the difference between mechanical estimating and HVAC estimating?",
+        question: "Do you provide mechanical engineering, load calculations, or system design?",
         answer:
-          "Mechanical estimating focuses on plant equipment and piping. HVAC estimating focuses on airside equipment, duct, and terminals. The same plan set can feed both, and we keep the lists separate.",
+          "No. Construction Estimations is a construction estimating and quantity takeoff service. We measure and price the mechanical scope shown on your drawings and specifications; we do not perform engineering design, stamped calculations, equipment sizing, commissioning, or field installation.",
       },
       {
-        question: "Can I order a mechanical takeoff without a full estimate?",
+        question: "How long does a mechanical estimate take?",
         answer:
-          "Yes. Mechanical estimators can stop at counts and lengths. Use them to request supplier quotes or build your own mechanical estimate.",
+          "Typical commercial or retrofit mechanical estimates are delivered in 24 to 48 hours after quote approval. Large central plants, multi-building campuses, or incomplete drawing sets requiring clarifications may take longer, and we confirm the exact delivery date in your free quote.",
       },
       {
-        question: "Do you install or design mechanical systems?",
+        question: "Is the mechanical estimate free?",
         answer:
-          "No. We estimate from plans. We do not design, install, start up, or commission boilers, chillers, pumps, or piping. We count and price what the drawings show.",
+          "No. Reviewing your plans and providing a price quote for our estimating service is free, with no obligation. Once you approve the quote, the completed takeoff and cost estimate is a paid service.",
       },
       {
-        question: "Can I hire a mechanical estimator for one project or for the year?",
+        question: "How much do mechanical estimating services cost?",
         answer:
-          "Either. Send one plant or piping package, or keep mechanical estimators on call when bids stack up. Each job still starts with a free quote.",
+          "Pricing depends on plan count, system complexity (for example, simple rooftop replacement versus multi-chiller central plant), and whether you need a quantity-only takeoff or full cost estimate. Visit our pricing page or upload your plans for an exact flat-fee quote.",
       },
       {
-        question: "Do mechanical estimating companies price duct on this page?",
+        question: "What file formats can I upload, and will you sign an NDA?",
         answer:
-          "Duct-heavy airside scopes are usually priced on the HVAC estimating page. If your mechanical set includes both plant piping and duct, say so when you upload and the quote will state which lists are included.",
+          "You can upload PDF plans, DWG files, specifications, addenda, or share a cloud folder link. Yes, we sign client NDAs on request and keep all project documents confidential.",
       },
     ],
   },
   finalCta: {
-    title: "Get Your Equipment and Pipe Counts Done Before the Mechanical Bid",
-    body: "Upload your mechanical plans to Construction Estimations for mechanical estimating services with a free quote before work starts.",
+    title: "Ready to Price Your Next Mechanical Bid?",
+    body: "Upload your mechanical plans, schedules, and specifications below. You will receive a free quote and confirmed turnaround time before any estimating work begins.",
     primaryCta: "Upload Mechanical Plans",
-    secondaryCta: "Request My Free Quote",
-    note: "NDA on request. Approve only if the quote fits.",
+    secondaryCta: "View Pricing Options",
   },
 } as const;

@@ -1,406 +1,232 @@
 export const fireproofing = {
   seo: {
-    title: "Fireproofing Estimating Services | Firestopping Takeoff",
+    title: "Fireproofing Estimating Services | Takeoffs",
     description:
-      "Fireproofing estimating services and firestopping takeoff services. Upload plans, get a fireproofing quote & receive an itemized estimate in 24 to 48 hours.",
+      "Fireproofing estimating services for contractors. Get detailed SFRM, intumescent, and firestopping takeoffs with itemized costs. Send plans for a free quote.",
     path: "/fireproofing-estimating-services/",
   },
   hero: {
-    title: "Fireproofing Estimating Services for Steel, Decks, and Firestop Systems",
-    body: "Spray-applied, intumescent, and board fireproofing are measured by member, rating, and thickness, while firestopping is counted by penetration and joint. Contractors and general contractors upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    title: "Fireproofing Estimating Services for Contractors",
+    body: "Spray-applied fire-resistive materials (SFRM), intumescent coatings, cementitious systems, and through-penetration or joint firestopping are measured directly from your structural and life-safety drawings, then priced with localized material and labor rates. Upload your plans to get a free quote before work starts and receive an itemized estimate in 24 to 48 hours for typical bids.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "SF + BF + LF + EA", label: "fireproofing and firestop units in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "SF + BF + LF + EA", label: "steel area, board feet, joints, and stops" },
+      { value: "50 states", label: "remote pricing by ZIP code" },
+      { value: "$0", label: "free quote before work starts" },
     ],
-    primaryCta: "Get Fireproofing Quote",
-    secondaryCta: "Upload Fireproofing Plans",
-    note: "Free quote first. NDA on request. We estimate fireproofing and firestopping, we do not install it.",
+    primaryCta: "Upload Fireproofing Plans",
+    secondaryCta: "Get a Free Quote",
+    note: "Free quote before work begins. Completed estimates are paid. NDA available on request. We prepare remote fireproofing and firestopping takeoffs and cost estimates; we do not install fireproofing, design UL assemblies, or perform field inspections.",
   },
-  cover: {
+  summary: {
     title: "What Fireproofing Estimating Services Include",
-    paragraphs: [
-      "Fireproofing estimating services measure the steel, decks, and fire-rated assemblies in your plans, then price the system each one needs. A fireproofing estimator matches members to fire ratings and thickness, counts firestop locations, and delivers an itemized estimate you can bid from.",
-      "Need fireproofing takeoff services for one bid, or firestopping estimating services all year? Our fireproofing cost estimating runs from first budget to final bid, so you can answer more bid invitations without adding payroll.",
-    ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "Structural steel fireproofing",
-      "Spray-applied (SFRM)",
-      "Intumescent coatings",
-      "Board and wrap systems",
-      "Penetration firestopping",
-      "Joint and perimeter firestopping",
-      "Fire-rated assemblies",
-      "Inspection and documentation",
-    ],
-  },
-  failures: {
-    title: "Where Fireproofing Bids Lose Money",
-    intro: "Fireproofing is priced by rating and thickness, so small misses in the drawings become big misses in the bid.",
-    example:
-      "5,000 square feet of steel surface at 1 inch of spray-applied fireproofing is about 5,000 board feet of material before waste. At 1.5 inches, it is about 7,500, which is 50 percent more, plus the extra application time.",
-    items: [
-      {
-        title: "Unclear ratings",
-        body: "Fire ratings, UL designs, and thickness requirements can be buried across plans and specs. A missed rating can change the system, the thickness, and the price.",
-      },
-      {
-        title: "Member sizes and W/D",
-        body: "Required thickness often depends on the steel shape and its weight-to-heated-perimeter ratio. Guessing member sizes misses both the material and the spray hours.",
-      },
-      {
-        title: "Access and protection",
-        body: "Lifts, masking, and overspray protection take real time on occupied or finished floors. Leaving them off the takeoff is where fireproofing margin disappears.",
-      },
-      {
-        title: "Firestop counts",
-        body: "Penetrations multiply after MEP coordination, and each rated wall or floor needs the right system. Counting too few firestops leaves material, labor, and documentation out.",
-      },
-    ],
-    prompt: "Fireproofing bid due this week? Get your fireproofing quote and see your price first.",
-    cta: "Get Fireproofing Quote",
-  },
-  services: {
-    title: "Fireproofing and Firestopping Estimating Services We Offer",
-    intro: "Pick the estimate that fits your scope, from a quick takeoff to a full bid-ready estimate.",
-    fireproofingLabel: "Fireproofing Estimating Services",
-    fireproofing: [
+    directAnswer:
+      "Fireproofing estimating services review your structural framing plans, architectural life-safety drawings, and Division 07 specifications to quantify coated steel surface areas, specified dry film or spray thicknesses, and firestop penetrations or joints, then apply material and labor pricing to produce an itemized bid estimate.",
+    distinctions: [
       {
         title: "Fireproofing Takeoff Services",
-        body: "Beams, columns, joists, and decking measured by member, surface area, and required rating. Quantities are grouped by floor and fire-rating hours for easy pricing.",
+        body: "Measures steel surface area, deck area, and board-foot or gallon material quantities by fire-resistance rating without labor markup, ideal when your estimators price crew production in-house.",
+        linkHref: "/construction-takeoff-services/",
+        linkText: "Explore quantity-only construction takeoff services",
       },
       {
-        title: "SFRM and Cementitious Estimating",
-        body: "Spray-applied fire-resistive material priced by thickness, area, and board feet. Prep, masking, and overspray protection are listed as separate lines.",
-      },
-      {
-        title: "Intumescent Fireproofing Estimating",
-        body: "Thin-film and mastic coatings priced by dry film thickness, surface area, and coating system. Primer and topcoat requirements are taken from your specs.",
-      },
-      {
-        title: "Board, Wrap, and Encasement Systems",
-        body: "Fire-rated boards, wraps, and encasements counted by member and linear feet. Fasteners, framing, and finishing are priced alongside the main system.",
-      },
-      {
-        title: "Fireproofing Cost Estimating",
-        body: "Material, labor, lift access, and overhead and profit priced from your takeoff. Use it to bid with scope, assumptions, and exclusions written out.",
-      },
-    ],
-    firestoppingLabel: "Firestopping Estimating Services",
-    firestopping: [
-      {
-        title: "Firestopping Takeoff Services",
-        body: "Through-penetration and joint firestops counted by location, size, and rated assembly. Counts are grouped by floor, wall type, and system.",
-      },
-      {
-        title: "Penetration Firestop Estimating",
-        body: "Pipes, conduits, cable trays, ducts, and bundled cables priced by penetration type and rated barrier. Sealants, collars, wraps, and putty are listed by system.",
-      },
-      {
-        title: "Joint and Perimeter Firestopping",
-        body: "Head-of-wall, wall-to-floor, and perimeter fire barrier joints measured in linear feet by width and rating. Smoke seals can be included where your specs call for them.",
-      },
-      {
-        title: "Retrofit and Tenant Firestopping",
-        body: "Renovation work priced with re-penetrations, patching, and documentation in mind. Existing-condition assumptions are written into your estimate so surprises are flagged early.",
+        title: "Complete Fireproofing Cost Estimate",
+        body: "Combines measured structural and firestop quantities with material yield pricing, application labor hours, lift/masking allowances, and documented exclusions.",
       },
     ],
   },
-  steps: {
-    title: "How We Build a Fireproofing Estimate in 3 Steps",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Rating and plan review",
-        body: "We review structural plans, fire-rating drawings, specs, and UL designs. Required ratings, thickness, and system types are identified before any measuring begins.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "Our fireproofing estimators run a digital takeoff by member, deck, and penetration. Quantities are priced with ZIP-code-based labor, material, and access rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks surface areas, thickness, counts, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Get your free fireproofing quote.",
-    cta: "Get My Fireproofing Estimate",
-  },
-  scope: {
-    title: "Fireproofing and Firestopping Takeoff Scope",
-    intro: "Each item is measured in the unit it is bought and installed in, so labor and material line up with the field.",
-    structuralTitle: "Structural Fireproofing Takeoff",
-    structuralColumns: ["Element", "What we measure", "Units"],
-    structuralRows: [
-      ["Steel beams", "Length, shape, weight-to-heated-perimeter ratio, rating", "LF, SF, BF"],
-      ["Steel columns", "Height, shape, rating, thickness", "LF, SF, BF"],
-      ["Joists and trusses", "Spans, spacing, surface area, rating", "SF, BF"],
-      ["Metal deck", "Deck area, profile, fluted or composite, rating", "SF"],
-      ["Intumescent-coated members", "Surface area, dry film thickness, primer and topcoat", "SF, mils, gallons"],
-      ["Board and wrap systems", "Member perimeter, layers, fasteners, finishing", "LF, SF"],
-    ],
-    firestopTitle: "Firestopping Takeoff",
-    firestopColumns: ["Element", "What we measure", "Units"],
-    firestopRows: [
-      ["Pipe and conduit penetrations", "Count by size, material, and rated barrier", "EA"],
-      ["Cable tray and bundled cable", "Tray width, cable fill, rated barrier", "EA"],
-      ["Duct and damper openings", "Opening size, duct type, rated barrier", "EA"],
-      ["Head-of-wall joints", "Joint length, width, wall rating", "LF"],
-      ["Floor and perimeter fire barriers", "Slab edge length, gap width, rating", "LF"],
-      ["Smoke seals and barriers", "Length or area where specs require them", "LF, SF"],
-    ],
-    key: "Key: SF = square feet. BF = board feet. LF = linear feet. EA = each. Mils = thousandths of an inch.",
-  },
-  pricingMethod: {
-    title: "How We Price Fireproofing Estimates to Win Bids",
-    intro: "A bid you can defend starts with transparent pricing, so every fireproofing estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Rating by member", body: "fire-resistance hours matched to each beam, column, and deck" },
-      { title: "Thickness and system", body: "SFRM, intumescent, or board taken from your specs and UL designs" },
-      { title: "Steel shape data", body: "member sizes and weight-to-heated-perimeter ratios used where specs require" },
-      { title: "Surface area and board feet", body: "measured from structural plans and tallied by floor" },
-      { title: "Prep and protection", body: "cleaning, masking, and overspray protection listed as line items" },
-      { title: "Access and equipment", body: "lifts and scaffolding priced to building height" },
-      { title: "Firestop counts", body: "penetrations and joints counted by size, type, and rated barrier" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Current material costs", body: "fireproofing and firestop products follow supplier pricing for your ZIP code" },
-      { title: "Inspection and documentation", body: "testing, tags, and submittals noted when your specs call for them" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Second-estimator review", body: "areas, thickness, counts, and totals checked before delivery" },
-    ],
-  },
-  hire: {
-    title: "How to Hire a Fireproofing Contractor",
+  fireproofingVsFirestopping: {
+    title: "Fireproofing vs. Firestopping: Two Distinct Scopes (CSI 07 81 00 vs. 07 84 00)",
     intro:
-      "Hire a fireproofing contractor on scope, not just price, because the lowest quote can leave ratings, prep, or firestops out.",
-    note: "We estimate fireproofing and firestopping. We do not install it. Owners, general contractors, and developers use our independent takeoff as a baseline when they hire a fireproofing contractor and compare quotes.",
-    compareTitle: "What to Compare in Fireproofing Contractor Quotes",
-    columns: ["What to compare", "Why it matters", "What a clear quote shows"],
+      "Fireproofing and firestopping are related passive fire-protection trades under CSI MasterFormat Division 07, yet they are measured with different units and priced from different drawings. We separate them cleanly unless your contract combines both.",
+    columns: ["Scope Attribute", "Applied Fireproofing (CSI 07 81 00)", "Firestopping (CSI 07 84 00)"],
     rows: [
-      ["Rating and system", "Different systems carry different costs and approvals", "Fire-resistance hours and UL design numbers"],
-      ["Thickness and material", "Thickness drives material and labor", "SFRM thickness or intumescent dry film thickness"],
-      ["Area measured", "Quotes that measure different areas cannot be compared", "Surface area by floor or member"],
-      ["Prep and protection", "Cleaning and masking add real labor", "Prep steps listed, not lumped"],
-      ["Firestop scope", "Counts vary after MEP coordination", "Penetrations and joints by type"],
-      ["Inspection and exclusions", "Unpriced items become change orders", "Testing, tags, and a written exclusions list"],
-    ],
-    closeTitle: "Get a Clear Baseline",
-    close:
-      "Send your plans, and we deliver an itemized takeoff you can compare line by line against each fireproofing quote.",
-    cta: "Get Fireproofing Quote",
-  },
-  types: {
-    title: "Fireproofing Project Types We Estimate",
-    intro: "Every building type has its own ratings and penetrations, so we measure them differently.",
-    groups: [
-      {
-        title: "High-rise and office buildings",
-        body: "steel frames, decks, core walls, rated shafts and corridors",
-      },
-      {
-        title: "Healthcare and education",
-        body: "hospitals, labs, schools, rated corridors, smoke barriers",
-      },
-      {
-        title: "Industrial and process",
-        body: "pipe racks, process structures, intumescent steel, rated walls",
-      },
-      {
-        title: "Warehouses and retail",
-        body: "rated demising walls, steel joists, penetrations",
-      },
-      {
-        title: "Multifamily and hospitality",
-        body: "rated corridors, unit separations, floor-to-floor penetrations",
-      },
-      {
-        title: "Parking structures and data centers",
-        body: "steel framing, rated barriers, cable and pipe penetrations",
-      },
+      [
+        "Primary purpose",
+        "Passive thermal protection applied to structural steel beams, columns, joists, and metal deck assemblies",
+        "Penetration seals and rated joint barriers maintaining fire-resistance ratings in walls and floors",
+      ],
+      [
+        "Typical systems",
+        "Spray-applied SFRM, intumescent coatings, cementitious fireproofing, and board systems",
+        "Firestop sealants, collars, wrap strips, pillows, mortar, and perimeter safing",
+      ],
+      [
+        "Measurement units",
+        "Square feet (SF) of exposed surface area and board feet (BF) or gallons by specified thickness",
+        "Each (EA) for pipe/conduit/cable penetrations; linear feet (LF) for head-of-wall and perimeter joints",
+      ],
+      [
+        "Key drawings",
+        "Structural framing plans, column schedules, fire-resistance plans, and UL design specs",
+        "Life-safety plans, rated partition schedules, MEP penetration plans, and firestop details",
+      ],
     ],
   },
-  trades: {
-    title: "Fireproofing CSI Divisions, Standards, and Related Work",
-    intro: "Every scope is organized by MasterFormat section and tied to the tests your specs reference.",
-    columns: [
+  systems: {
+    title: "Types of Fireproofing Systems and Structural Steel Measurement",
+    intro:
+      "Fireproofing material volume depends on member geometry, exposed surface area, and specified thickness. We follow the listed UL design, manufacturer coverage data, and project specifications rather than inventing thickness rules.",
+    cards: [
       {
-        title: "Fireproofing and firestopping",
-        items: [
-          "Applied Fireproofing (07 81 00)",
-          "Firestopping (07 84 00)",
-          "Joint Sealants (07 92 00)",
-        ],
+        title: "Spray-Applied Fire-Resistive Material (SFRM)",
+        body: "Measured across beams, columns, joists, bracing, and fluted metal deck by exposed surface area and specified thickness in inches, converted to board feet using project specs.",
       },
       {
-        title: "Structural and related",
-        items: [
-          "Structural Steel Framing (05 12 00)",
-          "Steel Decking (05 31 00)",
-          "Gypsum board assemblies (Div 09)",
-        ],
+        title: "Intumescent Fireproofing Coatings",
+        body: "Thin-film coatings expanding under heat are quantified by steel surface area and required dry film thickness (DFT) in mils, keeping primer and topcoat passes separated when specified.",
       },
       {
-        title: "Codes and tests",
-        items: [
-          "IBC Chapter 7",
-          "UL fire resistance designs",
-          "ASTM E119, E814, and E1966",
-        ],
+        title: "Cementitious & Board Systems",
+        body: "High-density cementitious sprays or mineral/gypsum board enclosures quantified by member perimeter, surface area, and specified layer thickness where called out on plans.",
       },
     ],
+    example:
+      "Illustrative example: 5,000 square feet of exposed structural steel at a 1-inch SFRM thickness equals roughly 5,000 board feet before waste and overspray allowances. Increasing that same steel to 1.5 inches raises material volume to about 7,500 board feet (50 percent more material) alongside added spray passes.",
+    steelLinkNote:
+      "When steel member counts and tonnage are still being finalized, coordinate steel schedules cleanly with our structural steel estimating services.",
   },
-  software: {
-    title: "Fireproofing Estimating Software We Use",
-    intro: "We work in the same takeoff and cost tools fireproofing teams know, then deliver files you can open right away.",
+  measurementTable: {
+    title: "What We Measure in a Fireproofing and Firestopping Takeoff",
+    intro:
+      "Every takeoff line pairs structural member dimensions or rated assembly conditions with the units your suppliers and field crews use to bid.",
+    columns: ["Scope Item", "Typical Measurement Unit", "Estimating Relevance"],
     rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
+      [
+        "Structural steel beams & girders",
+        "SF of exposed perimeter / BF by thickness",
+        "Determines SFRM bag count or intumescent gallon yield by W/D section factor",
+      ],
+      [
+        "Columns, joists & bracing",
+        "SF of member surface / EA by floor",
+        "Separates multi-sided column protection and open-web joist labor rates",
+      ],
+      [
+        "Metal roof & floor decking",
+        "Plan SF adjusted for deck flute profile",
+        "Accounts for fluted surface area when deck assemblies require spray application",
+      ],
+      [
+        "Through-penetrations (pipes, conduit, ducts)",
+        "Each (EA) by diameter, service, and wall/floor rating",
+        "Pairs each opening with specified collars, wrap strips, or sealant quantities",
+      ],
+      [
+        "Head-of-wall, floor-to-wall & perimeter joints",
+        "Linear feet (LF) by joint width and rating",
+        "Calculates mineral wool safing and elastomeric firestop sealant volumes",
+      ],
     ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
+    mepLinkNote:
+      "Need penetration counts cross-checked against mechanical, electrical, and plumbing risers? Coordinate with our MEP estimating services or insulation estimating services for adjacent thermal barriers.",
   },
-  start: {
-    title: "What We Need to Start Your Fireproofing Estimate",
-    intro: "Send what you have, and your quote confirms what can be priced.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Structural framing plans and steel schedules",
-      "Fire-rating and life safety drawings, plus wall type schedules",
-      "Specs for 07 81 00 and 07 84 00, with UL designs if specified",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Scope needed: fireproofing, firestopping, or both",
-      "Preferred template or format",
-    ],
-  },
-  includes: {
-    title: "What Your Fireproofing Estimate Includes",
-    intro: "An itemized package you can bid from, with every member and penetration accounted for.",
-    items: [
-      { title: "Member takeoff", body: "beams, columns, joists, and deck by floor" },
-      { title: "Fire ratings", body: "hours matched to each member" },
-      { title: "Material quantities", body: "board feet, gallons, or bags by system" },
-      { title: "Firestop counts", body: "penetrations and joints by type and rated barrier" },
-      { title: "Labor and access", body: "application hours, lifts, and protection" },
-      { title: "Material pricing", body: "fireproofing and firestop products by ZIP code" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was counted" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-    ],
-  },
-  audiences: {
-    title: "Who Uses Our Fireproofing Estimating Services",
-    intro: "Teams that need dependable fireproofing and firestopping numbers fast.",
-    items: [
-      "Fireproofing Contractors",
-      "Firestopping Contractors",
-      "Insulation Contractors",
-      "General Contractors",
-      "Steel Fabricators and Erectors",
-      "Developers",
-      "Architects and Engineers",
-      "Owners and Facility Managers",
-    ],
-  },
-  why: {
-    title: "Why Contractors Hire Us for Fireproofing Estimating",
-    intro: "Speed, clear pricing, and a written trail for every number.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Member-by-Member Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our fireproofing takeoff services work project by project. Construction Estimations is an estimating company on call, with fireproofing and firestopping estimators for hire when your bid calendar fills up.",
-  },
-  pricing: {
-    title: "Fireproofing Estimating Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Project size and member count", body: "more steel means more measuring time" },
-      { title: "Rating and system mix", body: "each system adds its own takeoff" },
-      { title: "Number of penetrations", body: "firestop counts grow with MEP scope" },
-      { title: "Bid due date", body: "tell us when you upload" },
+  projectsAndCosts: {
+    title: "Commercial, Industrial, and Cost Components Covered",
+    intro:
+      "A competitive bid includes more than material yield. We separate access equipment, masking, and surface preparation so margin does not disappear on site.",
+    cards: [
+      {
+        title: "Commercial & Institutional Buildings",
+        body: "Offices, hospitals, schools, hotels, parking structures, and mixed-use towers with multi-hour UL structural ratings and rated corridor/shaft penetrations.",
+        linkHref: "/commercial-estimating-service/",
+        linkText: "Explore commercial estimating services",
+      },
+      {
+        title: "Industrial & Manufacturing Facilities",
+        body: "Pipe racks, equipment support steel, and industrial process buildings requiring high-density cementitious or hydrocarbon-rated coatings shown in project specs.",
+        linkHref: "/industrial-estimating-services/",
+        linkText: "See industrial estimating services",
+      },
+      {
+        title: "Labor, Lifts & Overspray Protection",
+        body: "Application crew hours, scissor or boom lifts, scaffolding allowances, masking, and overspray protection priced using RSMeans data, CostWorks, or your crew rates.",
+      },
+      {
+        title: "Assumptions, Exclusions & Optional O&P",
+        body: "Clear documentation of missing W/D thickness schedules, uncoated surfaces, third-party special inspections, and optional separate overhead and profit.",
+      },
     ],
   },
-  coverage: {
-    title: "Fireproofing Estimating Services Near Me: Nationwide Coverage",
-    body: "Searching for fireproofing estimating services near me? We work online with contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular areas",
-    areas: [
-      "fireproofing estimating services California",
-      "fireproofing estimating services Illinois",
-      "fireproofing estimating services Pennsylvania",
-      "fireproofing estimating services Michigan",
-      "fireproofing estimating services Georgia",
-      "fireproofing estimating services Arizona",
-      "fireproofing estimating services Minnesota",
-      "fireproofing estimating services Oregon",
+  checklistAndDeliverables: {
+    title: "Required Drawings, Verified Tools, and Deliverables",
+    intro:
+      "Our remote team serves all 50 US states using Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK, RSMeans data, and CostWorks, with a second-estimator check before delivery.",
+    checklistTitle: "Documents to Submit",
+    checklist: [
+      "Structural framing plans, column schedules, and structural sections",
+      "Architectural life-safety plans and fire-resistance rating plans",
+      "Division 07 specifications (07 81 00 Applied Fireproofing / 07 84 00 Firestopping)",
+      "UL design numbers, thickness schedules, and firestop penetration details",
+      "MEP plans (if firestopping penetrations are included), project ZIP code, and bid date",
+    ],
+    deliverablesTitle: "What You Receive",
+    deliverables: [
+      "Itemized Excel takeoff and cost estimate grouped by floor, rating, and system",
+      "Clean PDF cost summary and color-coded marked-up structural/life-safety plans",
+      "Assumptions, clarifications, and exclusions log flagging unclear UL listings",
+      "Optional separate overhead and profit summary lines when requested",
     ],
   },
   faq: {
-    title: "Fireproofing Estimating FAQs",
+    title: "Fireproofing Estimating Services FAQs",
     items: [
       {
         question: "What do fireproofing estimating services include?",
         answer:
-          "A takeoff by member and penetration, fire ratings, material and labor pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
-      },
-      {
-        question: "How much do fireproofing estimating services cost?",
-        answer:
-          "Cost depends on project size, rating and system mix, number of penetrations, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first.",
-      },
-      {
-        question: "How do I get a fireproofing quote?",
-        answer:
-          "Upload your structural plans, fire-rating drawings, and specs, and we reply with a free quote before any work starts. Approve the quote, and we deliver your estimate in Excel and PDF.",
-      },
-      {
-        question: "How long does a fireproofing takeoff take?",
-        answer:
-          "Most fireproofing takeoffs and estimates are delivered in 24 to 48 hours. Large buildings or incomplete plan sets can take longer, so share your bid due date when you upload.",
-      },
-      {
-        question: "How do you calculate fireproofing quantities?",
-        answer:
-          "We measure the surface area of each member, match it to the required rating and thickness, and convert it to board feet for sprayed products or gallons for coatings. Your assumptions log shows each input.",
+          "Fireproofing estimating services include measuring exposed structural steel beams, columns, joists, and metal deck areas by fire-resistance rating and specified thickness, quantifying SFRM, intumescent, or cementitious material yields, counting firestopping penetrations and joints when in scope, and pricing labor, lifts, and masking.",
       },
       {
         question: "What is the difference between fireproofing and firestopping?",
         answer:
-          "Fireproofing protects structural steel so it keeps its strength in a fire. Firestopping seals openings and joints in fire-rated walls and floors so fire and smoke cannot pass. Each is measured and priced differently.",
+          "Fireproofing (CSI 07 81 00) protects structural members like steel beams, columns, and decks using spray-applied materials, intumescent coatings, or boards. Firestopping (CSI 07 84 00) seals pipe, conduit, and cable penetrations and construction joints in fire-rated walls and floors.",
       },
       {
-        question: "Do you offer firestopping takeoff services on their own?",
+        question: "Do you provide firestopping takeoff services separately?",
         answer:
-          "Yes. Our firestopping takeoff services deliver counts and linear feet by rated assembly. Use them to request supplier quotes, order material, or build your own firestopping estimate.",
+          "Yes. You can order firestopping takeoff services or firestopping estimating services on their own, or combine them with structural steel fireproofing when both CSI sections are in your bid package.",
       },
       {
-        question: "Can you help me hire a fireproofing contractor?",
+        question: "How do estimators calculate spray-applied fireproofing (SFRM) quantities?",
         answer:
-          "We estimate rather than install, but our independent takeoff gives you a baseline to compare fireproofing contractor quotes line by line. Send the plans, then check each quote against it.",
+          "We measure the exposed surface area of each structural steel member from framing plans and member schedules, pair it with the specified thickness from your UL design and Division 07 specs, and convert square feet and thickness into board feet along with documented waste assumptions.",
+      },
+      {
+        question: "How are intumescent fireproofing coatings estimated?",
+        answer:
+          "Intumescent coatings are quantified by steel surface area and required dry film thickness (DFT) in mils per your project specifications, separating primer, intumescent coats, and topcoats when specified.",
+      },
+      {
+        question: "Do you select UL firestop systems, perform testing, or install fireproofing?",
+        answer:
+          "No. Construction Estimations is a remote estimating and takeoff provider, not a fireproofing contractor or fire-protection engineer. We quantify and price the systems specified in your contract documents without performing installation, UL engineering, or field inspections.",
+      },
+      {
+        question: "What drawings are needed for a fireproofing estimate?",
+        answer:
+          "Submit structural framing plans, column schedules, life-safety and fire-rating plans, Division 07 specifications, UL design or thickness schedules, MEP plans for firestopping, addenda, project ZIP code, and your bid due date.",
+      },
+      {
+        question: "Do fireproofing estimates include material, labor, and lift costs?",
+        answer:
+          "Yes, full cost estimates include material quantities, application labor hours, access equipment allowances, and masking/protection lines using RSMeans data, CostWorks, or your own supplied rates. Takeoff-only deliverables are also available.",
+      },
+      {
+        question: "How long does a fireproofing estimate take?",
+        answer:
+          "Typical fireproofing and firestopping estimates are delivered in 24 to 48 hours after quote approval. Large multi-story towers or incomplete drawing sets may take longer, and we confirm the timeline upfront.",
+      },
+      {
+        question: "How can I get a fireproofing quote, and is the estimate free?",
+        answer:
+          "Upload your plans using the form below to get a free flat-fee quote before work starts. Reviewing your drawings and sending a quote is free; preparing the completed fireproofing takeoff and cost estimate is a paid service.",
       },
     ],
   },
   finalCta: {
-    title: "Send Your Plans. Get Your Fireproofing Quote.",
-    body: "Upload your structural plans and fire-rating drawings to Construction Estimations for fireproofing estimating services with a free quote before work starts.",
-    primaryCta: "Get Fireproofing Quote",
-    secondaryCta: "Upload Fireproofing Plans",
-    note: "NDA on request. Approve only if the quote fits.",
+    title: "Get Your Fireproofing Takeoff and Estimate Ready for Your Next Bid",
+    body: "Upload your structural framing plans, life-safety sheets, and Division 07 specs below. We will review your scope and send a free quote before any work begins.",
+    primaryCta: "Upload Fireproofing Plans",
+    secondaryCta: "Get Fireproofing Quote",
   },
 } as const;

@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { sitework } from "@/content/sitework";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
-import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteworkFaq } from "@/components/sections/sitework/SiteworkFaq";
 
@@ -70,6 +68,7 @@ export function SiteworkView() {
   return (
     <>
       <JsonLd data={faqSchema} />
+
       <section className="border-b border-line bg-brand-tint py-14 md:py-[72px] lg:py-24">
         <div className="mx-auto grid w-full max-w-[1240px] items-start gap-10 px-4 min-[480px]:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
           <div>
@@ -83,7 +82,7 @@ export function SiteworkView() {
                 {sitework.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{sitework.hero.note}</p>
+            <p className="mt-3 max-w-[54ch] text-sm text-ink-soft">{sitework.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {sitework.hero.stats.map((stat) => (
                 <div
@@ -100,330 +99,198 @@ export function SiteworkView() {
             <FramedImage
               section="sitework"
               slotId="hero-main"
-              brief="Civil grading plan with cut and fill areas marked for takeoff"
-              ratio="4 / 3"
+              alt="Civil sitework estimating takeoff showing grading contours, storm utilities, and paving zones"
+              width={640}
+              height={440}
+              sizes="(min-width: 1024px) 440px, 100vw"
               priority
-              sizes="(min-width: 1024px) 480px, 100vw"
+              className="w-full"
             />
           </div>
         </div>
       </section>
 
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <h2 className={heading}>{sitework.cover.title}</h2>
-            <p className={body}>{sitework.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{sitework.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {sitework.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
-              ))}
-            </ul>
-            <p className={body}>{sitework.cover.paragraphs[1]}</p>
-          </div>
+      <Section tone="surface">
+        <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="sitework"
             slotId="cover-plans"
-            brief="Utility and paving plan sheets marked for sitework quantities"
-            ratio="4 / 3"
-            sizes="(min-width: 1024px) 520px, 100vw"
+            alt="Marked-up civil grading and utility plan showing cut-and-fill limits and trench measurements"
+            width={560}
+            height={420}
+            sizes="(min-width: 1024px) 460px, 100vw"
+            className="w-full"
           />
-        </div>
-      </Section>
-
-      <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div>
-            <h2 className={heading}>{sitework.method.title}</h2>
-            <p className={body}>{sitework.method.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{sitework.method.note}</p>
-            <DataTable caption={sitework.method.title} columns={sitework.method.columns} rows={sitework.method.rows} />
+            <h2 className={heading}>{sitework.distinction.title}</h2>
+            <p className={body}>{sitework.distinction.intro}</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {sitework.distinction.items.map((item) => (
+                <div key={item.title} className="rounded-xl border border-line bg-surface-tint p-5">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{item.body}</p>
+                  {"linkHref" in item && item.linkHref && (
+                    <Link
+                      href={item.linkHref}
+                      className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+                    >
+                      {item.linkText}
+                    </Link>
+                  )}
+                </div>
+              ))}
+            </div>
           </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{sitework.method.example}</p>
-          </aside>
         </div>
       </Section>
 
-      <section className="bg-surface px-4 py-2 min-[480px]:px-6">
-        <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {sitework.method.prompt}
-          </p>
-          <Button href="#upload" variant="onYellow">
-            {sitework.method.cta}
-          </Button>
-        </div>
-      </section>
-
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{sitework.services.title}</h2>
-        <p className={body}>{sitework.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{sitework.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {sitework.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{sitework.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {sitework.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{sitework.steps.title}</h2>
-        <p className={body}>{sitework.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {sitework.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{sitework.steps.prompt}</p>
-          <Button href="#upload">{sitework.steps.cta}</Button>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{sitework.comparison.title}</h2>
-        <p className={body}>{sitework.comparison.intro}</p>
+      <Section tone="tint">
+        <h2 className={heading}>{sitework.cutAndFill.title}</h2>
+        <p className={body}>{sitework.cutAndFill.intro}</p>
         <DataTable
-          caption={sitework.comparison.title}
-          columns={sitework.comparison.columns}
-          rows={sitework.comparison.rows}
+          caption="Earthwork cut-and-fill and sitework measurement rules"
+          columns={sitework.cutAndFill.columns}
+          rows={sitework.cutAndFill.rows}
         />
+        <p className="mt-5 max-w-[68ch] text-sm leading-[1.6] text-ink-soft">{sitework.cutAndFill.note}</p>
+        <div className="mt-6 rounded-xl border border-line bg-surface p-6">
+          <p className="text-base leading-[1.6] text-ink">{sitework.cutAndFill.example}</p>
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-4">
+            <p className="text-sm font-semibold text-ink">{sitework.cutAndFill.prompt}</p>
+            <Button href="#upload">{sitework.cutAndFill.cta}</Button>
+          </div>
+        </div>
       </Section>
 
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{sitework.scope.title}</h2>
-        <p className={body}>{sitework.scope.intro}</p>
-        <DataTable caption={sitework.scope.title} columns={sitework.scope.columns} rows={sitework.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{sitework.scope.key}</p>
+      <Section tone="surface">
+        <h2 className={heading}>{sitework.scopes.title}</h2>
+        <p className={body}>{sitework.scopes.intro}</p>
+        <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {sitework.scopes.cards.map((card) => (
+            <div key={card.title} className="rounded-xl border border-line bg-surface-tint p-5">
+              <h3 className="font-heading text-lg font-semibold text-ink">{card.title}</h3>
+              <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{card.body}</p>
+              {"linkHref" in card && card.linkHref && (
+                <Link
+                  href={card.linkHref}
+                  className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+                >
+                  {card.linkText}
+                </Link>
+              )}
+            </div>
+          ))}
+        </div>
+        <div className="mt-8 rounded-xl border border-line bg-brand-tint p-6">
+          <h3 className="font-heading text-xl font-semibold text-ink">{sitework.schoolSection.title}</h3>
+          <p className="mt-2 max-w-[72ch] text-sm leading-[1.65] text-ink-soft">{sitework.schoolSection.body}</p>
+        </div>
       </Section>
 
-      <Section>
-        <h2 className={heading}>{sitework.pricingMethod.title}</h2>
-        <p className={body}>{sitework.pricingMethod.intro}</p>
-        <DataTable
-          caption={sitework.pricingMethod.title}
-          columns={sitework.pricingMethod.columns}
-          rows={sitework.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
+      <Section tone="tint">
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{sitework.types.title}</h2>
-            <p className={body}>{sitework.types.intro}</p>
+            <h2 className={heading}>{sitework.deliverables.title}</h2>
+            <p className={body}>{sitework.deliverables.intro}</p>
+            <DataTable
+              caption="Sitework estimating deliverables"
+              columns={sitework.deliverables.columns}
+              rows={sitework.deliverables.rows}
+            />
           </div>
           <FramedImage
             section="sitework"
             slotId="types-main"
-            brief="Site excavation, storm structures, and paving on a commercial site"
-            ratio="16 / 10"
-            sizes="(min-width: 1024px) 460px, 100vw"
+            alt="Sitework estimate Excel workbook with itemized earthwork, utility, and paving quantities"
+            width={520}
+            height={420}
+            sizes="(min-width: 1024px) 420px, 100vw"
+            className="w-full"
           />
         </div>
-        <dl className="mt-10 border-t border-line">
-          {sitework.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
       </Section>
 
-      <Section>
-        <h2 className={heading}>{sitework.csi.title}</h2>
-        <p className={body}>{sitework.csi.intro}</p>
-        <DataTable caption={sitework.csi.title} columns={sitework.csi.columns} rows={sitework.csi.rows} />
-      </Section>
-
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{sitework.software.title}</h2>
-        <p className={body}>{sitework.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {sitework.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{sitework.software.note}</p>
-      </Section>
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-2">
+      <Section tone="surface">
+        <div className="grid gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{sitework.start.title}</h2>
-            <p className={body}>{sitework.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{sitework.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {sitework.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{sitework.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {sitework.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
+            <h2 className={heading}>{sitework.checklist.title}</h2>
+            <p className={body}>{sitework.checklist.intro}</p>
+            <ul className="mt-6 space-y-3">
+              {sitework.checklist.items.map((item) => (
+                <li key={item} className="flex items-start gap-3 text-sm leading-[1.6] text-ink-soft">
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
           <div>
-            <h2 className={heading}>{sitework.includes.title}</h2>
-            <p className={body}>{sitework.includes.intro}</p>
-            <dl className="mt-6 border-t border-line">
-              {sitework.includes.items.map((item) => (
-                <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
+            <h2 className={heading}>{sitework.process.title}</h2>
+            <div className="mt-6 space-y-4">
+              {sitework.process.steps.map((item) => (
+                <div key={item.step} className="rounded-xl border border-line bg-surface-tint p-5">
+                  <span className="font-heading text-sm font-semibold tracking-wider text-brand">STEP {item.step}</span>
+                  <h3 className="mt-1 font-heading text-lg font-semibold text-ink">{item.title}</h3>
+                  <p className="mt-1.5 text-sm leading-[1.6] text-ink-soft">{item.body}</p>
                 </div>
               ))}
-            </dl>
-          </div>
-        </div>
-      </Section>
-
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
-        <h2 className={heading}>{sitework.why.title}</h2>
-        <p className={body}>{sitework.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {sitework.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{sitework.why.close}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{sitework.pricing.title}</h2>
-        <p className={body}>{sitework.pricing.intro}</p>
-        <DataTable
-          caption={sitework.pricing.title}
-          columns={sitework.pricing.columns}
-          rows={sitework.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <div>
-            <h2 className={heading}>{sitework.coverage.title}</h2>
-            <p className={body}>{sitework.coverage.body}</p>
-            <p className={body}>{sitework.coverage.note}</p>
-          </div>
-          <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{sitework.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {sitework.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{sitework.faq.title}</h2>
-        <div className="mt-8">
-          <SiteworkFaq />
-        </div>
-      </Section>
-
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" />
-
-      <RelatedLinks cluster="site" excludePath="/sitework-estimating-services/" tint />
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div>
-            <h2 className={heading}>{sitework.finalCta.title}</h2>
-            <p className={body}>{sitework.finalCta.body}</p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Button href="#upload">{sitework.finalCta.primaryCta}</Button>
-              <Button href="#upload" variant="secondary">
-                {sitework.finalCta.secondaryCta}
-              </Button>
             </div>
-            <p className="mt-3 text-sm text-ink-soft">{sitework.finalCta.note}</p>
           </div>
-          <UploadForm />
         </div>
       </Section>
+
+      <Section tone="tint">
+        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+          <div>
+            <h2 className={heading}>{sitework.customers.title}</h2>
+            <p className={body}>{sitework.customers.intro}</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {sitework.customers.cards.map((card) => (
+                <div key={card.title} className="rounded-xl border border-line bg-surface p-5">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{card.title}</h3>
+                  <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{card.body}</p>
+                  {"linkHref" in card && card.linkHref && (
+                    <Link
+                      href={card.linkHref}
+                      className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+                    >
+                      {card.linkText}
+                    </Link>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="rounded-xl border border-line bg-surface p-6">
+            <h3 className="font-heading text-xl font-semibold text-ink">All 50 US States Covered Remotely</h3>
+            <p className="mt-2 text-sm leading-[1.6] text-ink-soft">
+              Every estimate adjusts labor, equipment, and material rates to your project ZIP code using RSMeans data, CostWorks, or your own crew rates.
+            </p>
+            <div className="mt-4">
+              <UsMap />
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      <SiteworkFaq />
+
+      <Section tone="tint">
+        <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
+          <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
+            {sitework.finalCta.title}
+          </h2>
+          <p className="mx-auto mt-4 max-w-[60ch] text-base leading-[1.6] text-ink-soft">{sitework.finalCta.body}</p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Button href="#upload">{sitework.finalCta.primaryCta}</Button>
+            <Button href="/pricing/" variant="secondary">
+              {sitework.finalCta.secondaryCta}
+            </Button>
+          </div>
+        </div>
+      </Section>
+
+      <UploadForm id="upload" />
     </>
   );
 }

@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { landscape } from "@/content/landscape";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
-import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LandscapeFaq } from "@/components/sections/landscape/LandscapeFaq";
 
@@ -42,8 +40,8 @@ function DataTable({
                 <th scope="row" className="px-4 py-3 align-top font-semibold text-ink">
                   {row[0]}
                 </th>
-                {row.slice(1).map((cell) => (
-                  <td key={cell} className="px-4 py-3 align-top text-ink-soft">
+                {row.slice(1).map((cell, index) => (
+                  <td key={`${row[0]}-${index}`} className="px-4 py-3 align-top text-ink-soft">
                     {cell}
                   </td>
                 ))}
@@ -70,6 +68,7 @@ export function LandscapeView() {
   return (
     <>
       <JsonLd data={faqSchema} />
+
       <section className="border-b border-line bg-brand-tint py-14 md:py-[72px] lg:py-24">
         <div className="mx-auto grid w-full max-w-[1240px] items-start gap-10 px-4 min-[480px]:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
           <div>
@@ -83,7 +82,7 @@ export function LandscapeView() {
                 {landscape.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{landscape.hero.note}</p>
+            <p className="mt-3 max-w-[54ch] text-sm text-ink-soft">{landscape.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {landscape.hero.stats.map((stat) => (
                 <div
@@ -100,323 +99,173 @@ export function LandscapeView() {
             <FramedImage
               section="landscape"
               slotId="hero-main"
-              brief="Landscaped commercial property with turf, beds, and hardscape"
-              ratio="4 / 3"
+              alt="Landscape estimating takeoff of planting beds, turf, hardscape pavers, and irrigation zones"
+              width={640}
+              height={440}
+              sizes="(min-width: 1024px) 440px, 100vw"
               priority
-              sizes="(min-width: 1024px) 480px, 100vw"
+              className="w-full"
             />
           </div>
         </div>
       </section>
 
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <h2 className={heading}>{landscape.cover.title}</h2>
-            <p className={body}>{landscape.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{landscape.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {landscape.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
-              ))}
-            </ul>
-            <p className={body}>{landscape.cover.paragraphs[1]}</p>
-          </div>
+      <Section tone="surface">
+        <div className="grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="landscape"
             slotId="cover-plans"
-            brief="Landscape planting and hardscape plan sheets for takeoff"
-            ratio="4 / 3"
-            sizes="(min-width: 1024px) 520px, 100vw"
-          />
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{landscape.automated.title}</h2>
-        <p className={body}>{landscape.automated.intro}</p>
-        <p className={body}>{landscape.automated.body}</p>
-        <DataTable
-          caption={landscape.automated.title}
-          columns={landscape.automated.columns}
-          rows={landscape.automated.rows}
-        />
-        <p className="mt-6 max-w-[68ch] text-ink">{landscape.automated.note}</p>
-      </Section>
-
-      <section className="bg-surface px-4 py-2 min-[480px]:px-6">
-        <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {landscape.automated.prompt}
-          </p>
-          <Button href="#upload" variant="onYellow">
-            {landscape.automated.cta}
-          </Button>
-        </div>
-      </section>
-
-      <Section tint>
-        <h2 className={heading}>{landscape.services.title}</h2>
-        <p className={body}>{landscape.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{landscape.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {landscape.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{landscape.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {landscape.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{landscape.steps.title}</h2>
-        <p className={body}>{landscape.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {landscape.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{landscape.steps.prompt}</p>
-          <Button href="#upload">{landscape.steps.cta}</Button>
-        </div>
-      </Section>
-
-      <Section tint>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
-          <div>
-            <h2 className={heading}>{landscape.howto.title}</h2>
-            <p className={body}>{landscape.howto.intro}</p>
-            <DataTable
-              caption={landscape.howto.title}
-              columns={landscape.howto.columns}
-              rows={landscape.howto.rows}
-            />
-          </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{landscape.howto.example}</p>
-          </aside>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{landscape.scope.title}</h2>
-        <p className={body}>{landscape.scope.intro}</p>
-        <DataTable caption={landscape.scope.title} columns={landscape.scope.columns} rows={landscape.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{landscape.scope.key}</p>
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{landscape.pricingMethod.title}</h2>
-        <p className={body}>{landscape.pricingMethod.intro}</p>
-        <DataTable
-          caption={landscape.pricingMethod.title}
-          columns={landscape.pricingMethod.columns}
-          rows={landscape.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{landscape.issues.title}</h2>
-        <p className={body}>{landscape.issues.intro}</p>
-        <DataTable
-          caption={landscape.issues.title}
-          columns={landscape.issues.columns}
-          rows={landscape.issues.rows}
-        />
-      </Section>
-
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
-          <div>
-            <h2 className={heading}>{landscape.types.title}</h2>
-            <p className={body}>{landscape.types.intro}</p>
-          </div>
-          <FramedImage
-            section="landscape"
-            slotId="types-main"
-            brief="Finished landscape with turf, planting beds, and hardscape"
-            ratio="16 / 10"
+            alt="Marked-up landscape planting schedule and hardscape takeoff drawing"
+            width={560}
+            height={420}
             sizes="(min-width: 1024px) 460px, 100vw"
+            className="w-full"
           />
-        </div>
-        <dl className="mt-10 border-t border-line">
-          {landscape.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{landscape.software.title}</h2>
-        <p className={body}>{landscape.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {landscape.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{landscape.software.note}</p>
-      </Section>
-
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{landscape.start.title}</h2>
-            <p className={body}>{landscape.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{landscape.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {landscape.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{landscape.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {landscape.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+            <h2 className={heading}>{landscape.requirements.title}</h2>
+            {landscape.requirements.paragraphs.map((p) => (
+              <p key={p} className={body}>
+                {p}
+              </p>
+            ))}
           </div>
+        </div>
+      </Section>
+
+      <Section tone="tint">
+        <h2 className={heading}>{landscape.takeoffScope.title}</h2>
+        <p className={body}>{landscape.takeoffScope.intro}</p>
+        <div className="mt-8 grid gap-5 md:grid-cols-2">
+          {landscape.takeoffScope.categories.map((cat) => (
+            <div key={cat.title} className="rounded-xl border border-line bg-surface p-6">
+              <h3 className="font-heading text-xl font-semibold text-ink">{cat.title}</h3>
+              <ul className="mt-4 space-y-2.5">
+                {cat.items.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5 text-sm leading-[1.6] text-ink-soft">
+                    <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="surface">
+        <h2 className={heading}>{landscape.costConversion.title}</h2>
+        <p className={body}>{landscape.costConversion.intro}</p>
+        <DataTable
+          caption="Landscape takeoff vs complete cost estimate comparison"
+          columns={landscape.costConversion.columns}
+          rows={landscape.costConversion.rows}
+        />
+        <p className="mt-5 max-w-[70ch] text-sm leading-[1.65] text-ink-soft">
+          Need quantity-only support across multiple trades? Explore our{" "}
+          <Link href="/construction-takeoff-services/" className="font-semibold text-brand underline underline-offset-4 hover:text-ink">
+            construction takeoff services
+          </Link>
+          . When your contract also includes bulk earthwork, underground storm utilities, or exterior concrete, coordinate cleanly with our{" "}
+          <Link href="/sitework-estimating-services/" className="font-semibold text-brand underline underline-offset-4 hover:text-ink">
+            sitework estimating services
+          </Link>
+          ,{" "}
+          <Link href="/concrete-estimating-services/" className="font-semibold text-brand underline underline-offset-4 hover:text-ink">
+            concrete estimating services
+          </Link>
+          , or{" "}
+          <Link href="/masonry-estimating-services/" className="font-semibold text-brand underline underline-offset-4 hover:text-ink">
+            masonry estimating services
+          </Link>
+          .
+        </p>
+      </Section>
+
+      <Section tone="tint">
+        <h2 className={heading}>{landscape.projectsAndAudiences.title}</h2>
+        <p className={body}>{landscape.projectsAndAudiences.intro}</p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2">
+          {landscape.projectsAndAudiences.projects.map((proj) => (
+            <div key={proj.title} className="rounded-xl border border-line bg-surface p-6">
+              <h3 className="font-heading text-xl font-semibold text-ink">{proj.title}</h3>
+              <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{proj.body}</p>
+              {"linkHref" in proj && proj.linkHref && (
+                <Link
+                  href={proj.linkHref}
+                  className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+                >
+                  {proj.linkText}
+                </Link>
+              )}
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="surface">
+        <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <h2 className={heading}>{landscape.includes.title}</h2>
-            <p className={body}>{landscape.includes.intro}</p>
-            <dl className="mt-6 border-t border-line">
-              {landscape.includes.items.map((item) => (
-                <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
+            <h2 className={heading}>{landscape.deliverablesAndProcess.title}</h2>
+            <p className={body}>{landscape.deliverablesAndProcess.intro}</p>
+            <ul className="mt-6 space-y-3">
+              {landscape.deliverablesAndProcess.deliverables.map((item) => (
+                <li key={item} className="flex items-start gap-3 text-sm leading-[1.6] text-ink-soft">
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 grid gap-4 sm:grid-cols-3">
+              {landscape.deliverablesAndProcess.steps.map((step) => (
+                <div key={step.step} className="rounded-xl border border-line bg-surface-tint p-4">
+                  <span className="font-heading text-xs font-semibold tracking-wider text-brand">STEP {step.step}</span>
+                  <h3 className="mt-1 font-heading text-base font-semibold text-ink">{step.title}</h3>
+                  <p className="mt-1.5 text-xs leading-[1.6] text-ink-soft">{step.body}</p>
                 </div>
               ))}
-            </dl>
-          </div>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{landscape.why.title}</h2>
-        <p className={body}>{landscape.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {landscape.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{landscape.why.close}</p>
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{landscape.pricing.title}</h2>
-        <p className={body}>{landscape.pricing.intro}</p>
-        <DataTable
-          caption={landscape.pricing.title}
-          columns={landscape.pricing.columns}
-          rows={landscape.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <div>
-            <h2 className={heading}>{landscape.coverage.title}</h2>
-            <p className={body}>{landscape.coverage.body}</p>
-            <p className={body}>{landscape.coverage.note}</p>
-          </div>
-          <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{landscape.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {landscape.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{landscape.faq.title}</h2>
-        <div className="mt-8">
-          <LandscapeFaq />
-        </div>
-      </Section>
-
-      <RelatedLinks cluster="site" excludePath="/landscape-estimating-services/" />
-
-      <Section>
-        <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div>
-            <h2 className={heading}>{landscape.finalCta.title}</h2>
-            <p className={body}>{landscape.finalCta.body}</p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Button href="#upload">{landscape.finalCta.primaryCta}</Button>
-              <Button href="#upload" variant="secondary">
-                {landscape.finalCta.secondaryCta}
-              </Button>
             </div>
-            <p className="mt-3 text-sm text-ink-soft">{landscape.finalCta.note}</p>
           </div>
-          <UploadForm />
+          <div className="space-y-6">
+            <FramedImage
+              section="landscape"
+              slotId="types-main"
+              alt="Landscape estimate Excel spreadsheet and color-coded planting takeoff"
+              width={520}
+              height={380}
+              sizes="(min-width: 1024px) 420px, 100vw"
+              className="w-full"
+            />
+            <div className="rounded-xl border border-line bg-surface-tint p-5">
+              <h3 className="font-heading text-lg font-semibold text-ink">All 50 US States Covered Remotely</h3>
+              <p className="mt-1.5 text-sm leading-[1.6] text-ink-soft">
+                Labor and material benchmarks adjust to your project ZIP code using RSMeans data, CostWorks, or your own nursery and crew rates.
+              </p>
+              <div className="mt-3">
+                <UsMap />
+              </div>
+            </div>
+          </div>
         </div>
       </Section>
+
+      <LandscapeFaq />
+
+      <Section tone="tint">
+        <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
+          <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
+            {landscape.finalCta.title}
+          </h2>
+          <p className="mx-auto mt-4 max-w-[60ch] text-base leading-[1.6] text-ink-soft">{landscape.finalCta.body}</p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Button href="#upload">{landscape.finalCta.primaryCta}</Button>
+            <Button href="/pricing/" variant="secondary">
+              {landscape.finalCta.secondaryCta}
+            </Button>
+          </div>
+        </div>
+      </Section>
+
+      <UploadForm id="upload" />
     </>
   );
 }

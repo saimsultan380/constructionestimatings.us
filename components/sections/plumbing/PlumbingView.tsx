@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { statePageHref } from "@/lib/internal-links";
 import { plumbing } from "@/content/plumbing";
 import { Button } from "@/components/ui/Button";
 import { FramedImage } from "@/components/ui/FramedImage";
 import { Section } from "@/components/ui/Section";
 import { UsMap } from "@/components/graphics/UsMap";
 import { UploadForm } from "@/components/sections/UploadForm";
-import { RelatedLinks } from "@/components/sections/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PlumbingFaq } from "@/components/sections/plumbing/PlumbingFaq";
 
@@ -70,6 +68,7 @@ export function PlumbingView() {
   return (
     <>
       <JsonLd data={faqSchema} />
+
       <section className="border-b border-line bg-brand-tint py-14 md:py-[72px] lg:py-24">
         <div className="mx-auto grid w-full max-w-[1240px] items-start gap-10 px-4 min-[480px]:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
           <div>
@@ -83,7 +82,7 @@ export function PlumbingView() {
                 {plumbing.hero.secondaryCta}
               </Button>
             </div>
-            <p className="mt-3 max-w-[48ch] text-sm text-ink-soft">{plumbing.hero.note}</p>
+            <p className="mt-3 max-w-[54ch] text-sm text-ink-soft">{plumbing.hero.note}</p>
             <dl className="mt-8 grid overflow-hidden rounded-xl border border-line bg-surface sm:grid-cols-2">
               {plumbing.hero.stats.map((stat) => (
                 <div
@@ -100,314 +99,173 @@ export function PlumbingView() {
             <FramedImage
               section="plumbing"
               slotId="hero-main"
-              brief="Plumbing plans with fixtures, water pipe, and waste lines marked for takeoff"
-              ratio="4 / 3"
+              alt="Plumbing estimating takeoff of domestic water, DWV piping, and fixture schedules"
+              width={640}
+              height={440}
+              sizes="(min-width: 1024px) 440px, 100vw"
               priority
-              sizes="(min-width: 1024px) 480px, 100vw"
+              className="w-full"
             />
           </div>
         </div>
       </section>
 
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <h2 className={heading}>{plumbing.cover.title}</h2>
-            <p className={body}>{plumbing.cover.paragraphs[0]}</p>
-            <h3 className="mt-8 font-heading text-lg font-semibold">{plumbing.cover.systemsLabel}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {plumbing.cover.systems.map((system) => (
-                <li
-                  key={system}
-                  className="rounded-lg border border-line bg-surface px-3 py-2 text-sm font-medium text-ink"
-                >
-                  {system}
-                </li>
-              ))}
-            </ul>
-            <p className={body}>{plumbing.cover.paragraphs[1]}</p>
-          </div>
+      <Section tone="surface">
+        <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="plumbing"
             slotId="cover-plans"
-            brief="Plumbing riser diagrams and fixture schedules marked for a pipe takeoff"
-            ratio="4 / 3"
-            sizes="(min-width: 1024px) 520px, 100vw"
+            alt="Marked-up commercial plumbing drawings highlighting water supply, waste, and vent runs"
+            width={560}
+            height={420}
+            sizes="(min-width: 1024px) 460px, 100vw"
+            className="w-full"
           />
-        </div>
-      </Section>
-
-      <Section>
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div>
-            <h2 className={heading}>{plumbing.method.title}</h2>
-            <p className={body}>{plumbing.method.intro}</p>
-            <p className="mt-4 max-w-[68ch] text-ink">{plumbing.method.note}</p>
-            <DataTable caption={plumbing.method.title} columns={plumbing.method.columns} rows={plumbing.method.rows} />
+            <h2 className={heading}>{plumbing.summary.title}</h2>
+            <p className="mt-4 rounded-xl border border-line bg-brand-tint p-5 text-base leading-[1.6] text-ink">
+              {plumbing.summary.directAnswer}
+            </p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {plumbing.summary.distinctions.map((item) => (
+                <div key={item.title} className="rounded-xl border border-line bg-surface-tint p-5">
+                  <h3 className="font-heading text-lg font-semibold text-ink">{item.title}</h3>
+                  <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{item.body}</p>
+                  <Link
+                    href={item.linkHref}
+                    className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+                  >
+                    {item.linkText}
+                  </Link>
+                </div>
+              ))}
+            </div>
           </div>
-          <aside className="rounded-xl border border-line bg-brand-tint p-6 shadow-[var(--shadow)] lg:sticky lg:top-32">
-            <p className="text-sm font-semibold uppercase tracking-wide text-brand-strong">Illustrative example</p>
-            <p className="mt-4 text-base leading-[1.6] text-ink">{plumbing.method.example}</p>
-          </aside>
         </div>
       </Section>
 
-      <section className="bg-surface px-4 py-2 min-[480px]:px-6">
-        <div className="mx-auto flex w-full max-w-[1240px] flex-col items-start gap-4 rounded-xl bg-accent px-6 py-8 md:flex-row md:items-center md:justify-between md:px-8">
-          <p className="max-w-[36ch] font-heading text-xl font-semibold leading-snug text-ink lg:text-2xl">
-            {plumbing.method.prompt}
-          </p>
-          <Button href="#upload" variant="onYellow">
-            {plumbing.method.cta}
-          </Button>
-        </div>
-      </section>
-
-      <Section tint>
-        <h2 className={heading}>{plumbing.services.title}</h2>
-        <p className={body}>{plumbing.services.intro}</p>
-        <h3 className="mt-10 font-heading text-xl font-semibold">{plumbing.services.takeoffLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {plumbing.services.takeoff.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-        <h3 className="mt-12 font-heading text-xl font-semibold">{plumbing.services.estimatingLabel}</h3>
-        <div className="mt-4 border-t border-line">
-          {plumbing.services.estimating.map((item, index) => (
-            <article key={item.title} className="grid gap-3 border-b border-line py-6 lg:grid-cols-[16rem_1fr] lg:gap-10">
-              <h4 className="font-heading text-xl font-semibold">
-                <span className="mr-3 tabular text-brand-strong">{String(index + 1).padStart(2, "0")}</span>
-                {item.title}
-              </h4>
-              <p className="max-w-[68ch] text-ink-soft">{item.body}</p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{plumbing.steps.title}</h2>
-        <p className={body}>{plumbing.steps.intro}</p>
-        <ol className="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-0">
-          {plumbing.steps.items.map((item, index) => (
-            <li
-              key={item.title}
-              className="lg:border-l lg:border-line lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0"
-            >
-              <p className="font-heading text-sm font-semibold tabular text-brand-strong">Step {index + 1}</p>
-              <h3 className="mt-2 font-heading text-xl font-semibold">{item.title}</h3>
-              <p className="mt-3 text-ink-soft">{item.body}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-10 flex flex-col items-start gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-heading text-lg font-semibold">{plumbing.steps.prompt}</p>
-          <Button href="#upload">{plumbing.steps.cta}</Button>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{plumbing.comparison.title}</h2>
-        <p className={body}>{plumbing.comparison.intro}</p>
+      <Section tone="tint">
+        <h2 className={heading}>{plumbing.methods.title}</h2>
+        <p className={body}>{plumbing.methods.intro}</p>
         <DataTable
-          caption={plumbing.comparison.title}
-          columns={plumbing.comparison.columns}
-          rows={plumbing.comparison.rows}
+          caption="Plumbing estimating methods and stages"
+          columns={plumbing.methods.columns}
+          rows={plumbing.methods.rows}
         />
+        <p className="mt-5 max-w-[68ch] text-sm leading-[1.6] text-ink-soft">{plumbing.methods.note}</p>
+        <div className="mt-6 rounded-xl border border-line bg-surface p-6">
+          <p className="text-base leading-[1.6] text-ink">{plumbing.methods.example}</p>
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-4">
+            <p className="text-sm font-semibold text-ink">{plumbing.methods.prompt}</p>
+            <Button href="#upload">{plumbing.methods.cta}</Button>
+          </div>
+        </div>
       </Section>
 
-      <Section tint>
-        <h2 className={heading}>{plumbing.scope.title}</h2>
-        <p className={body}>{plumbing.scope.intro}</p>
-        <DataTable caption={plumbing.scope.title} columns={plumbing.scope.columns} rows={plumbing.scope.rows} />
-        <p className="mt-4 text-sm text-ink-soft">{plumbing.scope.key}</p>
+      <Section tone="surface">
+        <h2 className={heading}>{plumbing.systems.title}</h2>
+        <p className={body}>{plumbing.systems.intro}</p>
+        <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {plumbing.systems.cards.map((card) => (
+            <div key={card.title} className="rounded-xl border border-line bg-surface-tint p-5">
+              <h3 className="font-heading text-lg font-semibold text-ink">{card.title}</h3>
+              <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{card.body}</p>
+            </div>
+          ))}
+        </div>
       </Section>
 
-      <Section>
-        <h2 className={heading}>{plumbing.pricingMethod.title}</h2>
-        <p className={body}>{plumbing.pricingMethod.intro}</p>
-        <DataTable
-          caption={plumbing.pricingMethod.title}
-          columns={plumbing.pricingMethod.columns}
-          rows={plumbing.pricingMethod.items.map((item) => [item.title, item.body])}
-        />
+      <Section tone="tint">
+        <h2 className={heading}>{plumbing.projectTypes.title}</h2>
+        <p className={body}>{plumbing.projectTypes.intro}</p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2">
+          {plumbing.projectTypes.cards.map((card) => (
+            <div key={card.title} className="rounded-xl border border-line bg-surface p-6">
+              <h3 className="font-heading text-xl font-semibold text-ink">{card.title}</h3>
+              <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{card.body}</p>
+              <Link
+                href={card.linkHref}
+                className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
+              >
+                {card.linkText}
+              </Link>
+            </div>
+          ))}
+        </div>
       </Section>
 
-      <Section tint>
+      <Section tone="surface">
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <h2 className={heading}>{plumbing.types.title}</h2>
-            <p className={body}>{plumbing.types.intro}</p>
+            <h2 className={heading}>{plumbing.deliverables.title}</h2>
+            <p className={body}>{plumbing.deliverables.intro}</p>
+            <DataTable
+              caption="Plumbing estimate deliverables"
+              columns={plumbing.deliverables.columns}
+              rows={plumbing.deliverables.rows}
+            />
           </div>
           <FramedImage
             section="plumbing"
             slotId="types-main"
-            brief="Commercial restroom rough-in with water closets, lavatories, and waste piping"
-            ratio="16 / 10"
-            sizes="(min-width: 1024px) 460px, 100vw"
+            alt="Plumbing cost estimate Excel workbook and fixture schedule takeoff deliverable"
+            width={520}
+            height={420}
+            sizes="(min-width: 1024px) 420px, 100vw"
+            className="w-full"
           />
         </div>
-        <dl className="mt-10 border-t border-line">
-          {plumbing.types.groups.map((group) => (
-            <div key={group.title} className="grid gap-2 border-b border-line py-4 lg:grid-cols-[16rem_1fr]">
-              <dt className="font-heading text-lg font-semibold">{group.title}</dt>
-              <dd className="text-ink-soft">{group.body}</dd>
-            </div>
-          ))}
-        </dl>
       </Section>
 
-      <Section>
-        <h2 className={heading}>{plumbing.csi.title}</h2>
-        <p className={body}>{plumbing.csi.intro}</p>
-        <DataTable caption={plumbing.csi.title} columns={plumbing.csi.columns} rows={plumbing.csi.rows} />
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{plumbing.software.title}</h2>
-        <p className={body}>{plumbing.software.intro}</p>
-        <dl className="mt-8 border-t border-line">
-          {plumbing.software.rows.map((row) => (
-            <div key={row.label} className="grid gap-1 border-b border-line py-4 sm:grid-cols-[16rem_1fr] sm:gap-6">
-              <dt className="font-semibold text-ink">{row.label}</dt>
-              <dd className="text-ink-soft">{row.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-6 max-w-[68ch] text-ink">{plumbing.software.note}</p>
-      </Section>
-
-      <Section>
+      <Section tone="tint">
         <div className="grid items-start gap-10 lg:grid-cols-2">
           <div>
-            <h2 className={heading}>{plumbing.start.title}</h2>
-            <p className={body}>{plumbing.start.intro}</p>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{plumbing.start.drawingsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {plumbing.start.drawings.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-heading text-lg font-semibold">{plumbing.start.detailsLabel}</h3>
-            <ul className="mt-3 border-t border-line">
-              {plumbing.start.details.map((item, index) => (
-                <li key={item} className="grid grid-cols-[2.5rem_1fr] gap-3 border-b border-line py-3">
-                  <span className="tabular text-sm font-semibold text-brand-strong">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
+            <h2 className={heading}>{plumbing.checklist.title}</h2>
+            <p className={body}>{plumbing.checklist.intro}</p>
+            <ul className="mt-6 space-y-3">
+              {plumbing.checklist.items.map((item) => (
+                <li key={item} className="flex items-start gap-3 text-sm leading-[1.6] text-ink-soft">
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div>
-            <h2 className={heading}>{plumbing.includes.title}</h2>
-            <p className={body}>{plumbing.includes.intro}</p>
-            <dl className="mt-6 border-t border-line">
-              {plumbing.includes.items.map((item) => (
-                <div key={item.title} className="border-b border-line py-3">
-                  <dt className="font-semibold">{item.title}</dt>
-                  <dd className="text-ink-soft">{item.body}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </div>
-      </Section>
-
-      <Section tint>
-        <h2 className={heading}>{plumbing.why.title}</h2>
-        <p className={body}>{plumbing.why.intro}</p>
-        <ul className="mt-8 grid overflow-hidden rounded-xl border border-line sm:grid-cols-2">
-          {plumbing.why.items.map((item) => (
-            <li
-              key={item}
-              className="border-b border-line px-4 py-4 font-semibold last:border-b-0 sm:[&:nth-child(odd)]:border-r sm:[&:nth-last-child(-n+2)]:border-b-0"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[68ch] text-ink-soft">{plumbing.why.close}</p>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{plumbing.pricing.title}</h2>
-        <p className={body}>{plumbing.pricing.intro}</p>
-        <DataTable
-          caption={plumbing.pricing.title}
-          columns={plumbing.pricing.columns}
-          rows={plumbing.pricing.items.map((item) => [item.title, item.body])}
-        />
-      </Section>
-
-      <Section tint>
-        <div className="grid items-center gap-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <div>
-            <h2 className={heading}>{plumbing.coverage.title}</h2>
-            <p className={body}>{plumbing.coverage.body}</p>
-            <p className={body}>{plumbing.coverage.note}</p>
-          </div>
-          <UsMap />
-        </div>
-        <div className="mt-8 border-t border-line pt-6">
-          <h3 className="font-heading text-lg font-semibold">{plumbing.coverage.areasLabel}</h3>
-          <ul className="mt-4 grid gap-x-8 sm:grid-cols-2">
-            {plumbing.coverage.areas.map((area) => {
-              const href = statePageHref(area);
-              return (
-                <li key={area} className="border-b border-line py-3 text-sm text-ink">
-                  {href ? (
-                    <Link href={href} className="font-medium text-brand-strong hover:underline">
-                      {area}
-                    </Link>
-                  ) : (
-                    area
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </Section>
-
-      <Section>
-        <h2 className={heading}>{plumbing.faq.title}</h2>
-        <div className="mt-8">
-          <PlumbingFaq />
-        </div>
-      </Section>
-
-      <RelatedLinks cluster="mep" excludePath="/plumbing-estimating-services/" />
-
-      <Section tint>
-        <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div>
-            <h2 className={heading}>{plumbing.finalCta.title}</h2>
-            <p className={body}>{plumbing.finalCta.body}</p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Button href="#upload">{plumbing.finalCta.primaryCta}</Button>
-              <Button href="#upload" variant="secondary">
-                {plumbing.finalCta.secondaryCta}
-              </Button>
+          <div className="rounded-xl border border-line bg-surface p-6">
+            <h2 className="font-heading text-2xl font-semibold text-ink">{plumbing.pricingAndTurnaround.title}</h2>
+            {plumbing.pricingAndTurnaround.paragraphs.map((p) => (
+              <p key={p} className="mt-3 text-sm leading-[1.65] text-ink-soft">
+                {p}
+              </p>
+            ))}
+            <p className="mt-4 border-t border-line pt-4 text-xs leading-[1.6] text-ink-soft">
+              {plumbing.pricingAndTurnaround.toolsNote}
+            </p>
+            <div className="mt-4">
+              <UsMap />
             </div>
-            <p className="mt-3 text-sm text-ink-soft">{plumbing.finalCta.note}</p>
           </div>
-          <UploadForm />
         </div>
       </Section>
+
+      <PlumbingFaq />
+
+      <Section tone="tint">
+        <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
+          <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
+            {plumbing.finalCta.title}
+          </h2>
+          <p className="mx-auto mt-4 max-w-[60ch] text-base leading-[1.6] text-ink-soft">{plumbing.finalCta.body}</p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Button href="#upload">{plumbing.finalCta.primaryCta}</Button>
+            <Button href="/pricing/" variant="secondary">
+              {plumbing.finalCta.secondaryCta}
+            </Button>
+          </div>
+        </div>
+      </Section>
+
+      <UploadForm id="upload" />
     </>
   );
 }

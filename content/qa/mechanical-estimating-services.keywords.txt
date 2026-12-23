@@ -1,0 +1,21 @@
+# PRIMARY
+mechanical estimating services
+
+# MAIN
+mechanical estimating
+mechanical estimator
+mechanical estimators
+mechanical estimating companies
+mechanical estimate
+
+# SECONDARY
+mechanical takeoff services
+hydronic piping takeoff
+chiller and boiler takeoff
+process piping takeoff
+steam piping estimate
+mechanical equipment takeoff
+
+# EXCLUDED
+FastPIPE / FastDUCT / FastWRAP (unverified tools)
+mechanical engineering design (we estimate only)

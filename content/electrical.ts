@@ -1,418 +1,250 @@
 export const electrical = {
   seo: {
-    title: "Electrical Estimating Services | Electrical Takeoff USA",
+    title: "Electrical Estimating Services | Takeoffs & Costs",
     description:
-      "Electrical estimating services and electrical takeoff services for contractors. Upload plans, get a free quote, and an itemized estimate in 24 to 48 hours.",
+      "Electrical estimating services for contractors: detailed conduit, wire, lighting, and gear takeoffs with itemized costs. Upload plans for a free quote today.",
     path: "/electrical-estimating-services/",
   },
   hero: {
-    title: "Electrical Estimating Services for Takeoffs, Bids, and Quotes You Can Defend",
-    body: "Fixtures, devices, panels, feeders, conduit, and wire are counted from your plans, then priced for labor, material, and equipment. Electrical contractors, electricians, and general contractors upload plans, get a free quote first, and receive an itemized estimate in 24 to 48 hours.",
+    title: "Electrical Estimating Services for Contractors",
+    body: "Switchgear, panels, feeders, branch conduit, conductors, lighting fixtures, and wiring devices are counted and measured directly from your electrical drawings, then priced with ZIP-code-adjusted labor and material rates. Upload your electrical plans to review a free quote first and receive an itemized bid estimate in 24 to 48 hours for typical projects.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "EA + LF + labor hrs", label: "counts, lengths, and labor hours in one takeoff" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "EA + LF + HRS", label: "devices, conduit/wire, and labor" },
+      { value: "50 states", label: "remote pricing by ZIP code" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Electrical Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits.",
+    note: "Free quote before work begins. Completed estimates are paid. NDA available on request. We prepare remote electrical takeoffs and cost estimates; we do not perform electrical installation, engineering, load calculations, or permit pulling.",
   },
-  cover: {
+  summary: {
     title: "What Electrical Estimating Services Include",
-    paragraphs: [
-      "Electrical estimating services turn your drawings into counted devices, measured conduit and wire, and priced labor, material, and equipment. An electrical estimator reads power, lighting, and systems sheets, completes the takeoff, and delivers an itemized electrical estimate you can bid from.",
-      "Comparing electrical estimating companies, or ready to outsource electrical estimating services for a busy bid week? Our electrical estimating service covers electrical takeoff services, electrical job estimating, and electrical quoting, so you can bid more electrical work without adding payroll.",
-    ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "Lighting and controls",
-      "Devices and receptacles",
-      "Panels and switchgear",
-      "Feeders and branch circuits",
-      "Conduit, wire, and cable tray",
-      "Grounding and bonding",
-      "Fire alarm and low voltage",
-      "Site and underground electrical",
+    directAnswer:
+      "Electrical estimating services review your electrical floor plans, single-line diagrams, panel schedules, lighting schedules, and specifications to quantify fixtures, devices, gear, conduit, and conductors, then apply localized material and labor pricing to produce an itemized bid estimate.",
+    distinctions: [
+      {
+        title: "Electrical Material & Quantity Takeoff",
+        body: "Measures device counts, light fixtures, gear tags, conduit linear feet, and conductor lengths without labor markup, ideal when your internal estimators apply shop labor units.",
+        linkHref: "/construction-takeoff-services/",
+        linkText: "Explore quantity-only construction takeoff services",
+      },
+      {
+        title: "Complete Electrical Cost Estimate",
+        body: "Combines verified material quantities with localized labor hours, equipment allowances, and documented exclusions ready for bid review.",
+      },
+      {
+        title: "Combined MEP vs. Electrical-Only",
+        body: "We focus strictly on your electrical scope here; if you are bidding mechanical, plumbing, and electrical together, our MEP team consolidates all three divisions.",
+        linkHref: "/mep-estimating-services/",
+        linkText: "See full MEP estimating services",
+      },
+      {
+        title: "Coordination With Mechanical & HVAC",
+        body: "Disconnects, starters, and motor feeders tied to rooftop units or chillers are cross-checked cleanly against mechanical schedules when provided.",
+        linkHref: "/hvac-estimating-services/",
+        linkText: "View HVAC estimating services",
+      },
     ],
   },
-  methods: {
-    title: "Electrical Estimating Methods We Use",
+  systemsTable: {
+    title: "Electrical Systems and Components We Quantify",
     intro:
-      "We choose the electrical estimating method that fits your drawings and your decision, from fast budgets to line-by-line bid numbers.",
-    columns: ["Method", "How it works", "Best for"],
+      "Quantities are organized under CSI MasterFormat Division 26 (Electrical), with Division 27 (Communications) and Division 28 (Electronic Safety and Security) separated clearly when included in your project scope.",
+    columns: ["System Category", "What Is Measured", "Typical Units", "Supporting Drawings & Schedules"],
     rows: [
       [
-        "Detailed unit-based takeoff",
-        "Every device, fixture, and run is counted, then priced with labor units",
-        "Bid-day electrical estimates",
+        "Power distribution & gear",
+        "Main switchgear, switchboards, transformers, panelboards, breakers, and disconnects",
+        "EA",
+        "Single-line diagrams, riser diagrams, and panel schedules",
       ],
       [
-        "Assembly estimating",
-        "Common groups, such as a fixture with its box and whip, are priced as one item",
-        "Repeating rooms and floors",
+        "Conduit, raceway & cable tray",
+        "EMT, RMC, and PVC conduit runs, elbows, couplings, hangers, pull boxes, and cable tray",
+        "LF, EA",
+        "Power plans, feeder schedules, and routing details",
       ],
       [
-        "Square-foot budgeting",
-        "Cost per square foot gives a fast budget from limited information",
-        "Early design and feasibility",
+        "Conductors & cabling",
+        "Copper/aluminum feeder and branch wire, MC cable, grounding, and bonding conductors",
+        "LF",
+        "Panel schedules, feeder schedules, and circuit home-runs",
       ],
       [
-        "Allowances and vendor quotes",
-        "Specialty systems and long-lead gear are carried from quotes or allowances",
-        "Switchgear, generators, fire alarm, controls",
+        "Lighting & controls",
+        "Interior/exterior fixtures, emergency lights, exit signs, occupancy sensors, and dimmers",
+        "EA",
+        "Lighting plans, reflected ceiling plans, and fixture schedules",
+      ],
+      [
+        "Wiring devices & connections",
+        "Receptacles, switches, GFCI outlets, wall plates, device boxes, and motor/equipment hookups",
+        "EA",
+        "Power plans, equipment schedules, and specifications",
+      ],
+      [
+        "Low-voltage & fire alarm support",
+        "Fire alarm devices, data drops, and rough-in pathways where included in project scope",
+        "EA, LF",
+        "Div 27/28 sheets, riser diagrams, and device schedules",
       ],
     ],
-    close:
-      "That is how electrical estimating methodologies differ when estimating electrical work: detail where drawings are complete, assemblies where they repeat, and allowances where design is still open.",
   },
-  services: {
-    title: "Electrical Estimating Services We Offer",
-    intro: "Pick the electrical estimate that fits your job, from a quick takeoff to a complete bid package.",
-    commercialLabel: "Commercial and Industrial Electrical Estimating",
-    commercial: [
+  technicalDepth: {
+    title: "Power Distribution, Lighting, and Conduit Takeoff Precision",
+    cards: [
       {
-        title: "Electrical Takeoff Services",
-        body: "Devices, fixtures, panels, conduit, and wire counted and measured from power, lighting, and systems sheets. Quantities are grouped by area and CSI division for easy pricing.",
+        title: "Power Distribution & Feeder Routing",
+        body: "We cross-reference single-line diagrams, feeder schedules, and floor plans to track every switchboard, panelboard, transformer, and disconnect by ampacity and pole count, without performing engineering load calculations or sizing.",
       },
       {
-        title: "Commercial Electrical Estimating Services",
-        body: "Offices, retail, healthcare, schools, and mixed-use buildings priced from the electrical drawings and specs. Electrical construction estimates include scope, assumptions, and exclusions written out for bid day.",
+        title: "Lighting & Device Assemblies",
+        body: "Counting fixture and receptacle symbols alone understates true material cost. Our estimators pair each counted fixture or device with its box, plaster ring, whip, supports, and branch circuit home-run requirements shown in your specs.",
       },
       {
-        title: "Industrial Electrical Estimating",
-        body: "Switchgear, motor control centers, cable tray, and hazardous-area scopes priced from one-lines and plan sheets. Long-lead equipment and vendor quotes are carried as clear line items.",
-      },
-      {
-        title: "Lighting and Controls Estimating",
-        body: "Fixtures, drivers, sensors, dimmers, and control panels counted from lighting plans and schedules. Energy code requirements are noted in your assumptions.",
-      },
-      {
-        title: "Low-Voltage and Fire Alarm Estimating",
-        body: "Fire alarm, data, security, and audio-visual devices and cabling counted by type and location. Vendor-supplied systems are priced as allowances or quotes.",
-      },
-    ],
-    residentialLabel: "Residential and Service Electrical Estimating",
-    residential: [
-      {
-        title: "Residential Electrical Estimating",
-        body: "Panels, circuits, devices, lighting, and rough-in for new homes, additions, and remodels priced from your plans. Residential electrical estimation services give you clear line items to quote clients fast.",
-      },
-      {
-        title: "Electrician Estimate Support",
-        body: "Electrician estimating for service upgrades, panel changes, and remodel work, priced room by room. Clear scope notes make each electrician estimate easy to explain.",
-      },
-      {
-        title: "EV Charging and Solar Electrical Estimating",
-        body: "Charger circuits, service upgrades, disconnects, and PV tie-ins priced from your design sheets. Utility and permit requirements are listed as assumptions.",
-      },
-      {
-        title: "Electrical Estimating Outsourcing Services",
-        body: "Overflow bids and full takeoffs handled by our electrical estimators for hire. Electrical takeoff outsourcing services let you scale for busy weeks without hiring.",
+        title: "Conduit, Wire & Undocumented Runs",
+        body: "Horizontal runs are scaled from plan views while vertical drops and ceiling-height risers are derived from section and elevation notes. Where routing is diagrammatic, we state clear height and routing assumptions in our log.",
       },
     ],
   },
-  steps: {
-    title: "How We Build an Electrical Estimate in 3 Steps",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Plan and spec review",
-        body: "We review electrical plans, one-lines, schedules, and specs. Scope gaps, conflicting details, and missing sheets are flagged before any counting begins.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "Our electrical estimators run a digital takeoff by system, counting devices and measuring conduit and wire. Quantities are priced with ZIP-code-based labor, material, and equipment rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks counts, lengths, labor hours, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your plans for a free quote.",
-    cta: "Get My Electrical Estimate",
-  },
-  scope: {
-    title: "Electrical Takeoff Scope by System",
-    intro: "Each system is counted in the unit it is bought and installed in, so labor and material line up with the field.",
-    columns: ["System", "What we count", "Units"],
-    rows: [
-      ["Lighting and controls", "Fixtures by type, drivers, sensors, dimmers, control panels", "EA"],
-      ["Devices and receptacles", "Switches, receptacles, GFCIs, floor boxes, special outlets", "EA"],
-      ["Power distribution", "Switchgear, panelboards, transformers, disconnects, transfer switches", "EA"],
-      ["Feeders and branch circuits", "Conduit by type and size, wire by gauge, fittings", "LF, EA"],
-      ["Cable tray and supports", "Tray, strut, hangers, covers", "LF"],
-      ["Grounding and bonding", "Rods, conductors, bonding jumpers", "EA, LF"],
-      ["Fire alarm and low voltage", "Panels, detectors, devices, data and security cabling", "EA, LF"],
-      ["Site and underground", "Duct banks, pole lighting, pull boxes, trenching", "LF, EA"],
-    ],
-    key: "Key: EA = each. LF = linear feet.",
-  },
-  pricingMethod: {
-    title: "How We Price Electrical Estimates to Win Bids",
+  projectTypes: {
+    title: "Residential, Commercial, and Industrial Electrical Estimating",
     intro:
-      "Top electrical estimating starts with transparent pricing, so every electrical estimate follows these checks.",
-    note: "The producer price index for copper wire and cable was about 31 percent higher in September 2026 than a year earlier, and switchgear was up about 12 percent. We price wire, gear, and conduit to current supplier costs, so your bid does not start from last year’s numbers.",
-    columns: ["Check", "How we handle it"],
-    items: [
-      { title: "Counts by system", body: "lighting, devices, power, and low voltage counted separately" },
-      { title: "Conduit and wire lengths", body: "measured by size, type, and gauge" },
-      { title: "Labor units", body: "hours built from your rates or trade-standard units, with height and congestion noted" },
-      { title: "Copper and wire pricing", body: "follows current supplier pricing for your ZIP code" },
-      { title: "Switchgear and long-lead gear", body: "carried from vendor quotes or allowances, with lead times noted" },
-      { title: "Local labor rates", body: "priced to your region, with union, open-shop, or prevailing wage as you specify" },
-      { title: "Equipment and lifts", body: "lifts, trenchers, and rentals priced to your site" },
-      { title: "Permits and testing", body: "noted when your specs or local rules call for them" },
-      { title: "Allowances and alternates", body: "shown on their own lines so bid decisions stay clear" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Second-estimator review", body: "counts, lengths, hours, and totals checked before delivery" },
-      { title: "Written exclusions", body: "anything not priced is documented" },
-    ],
-  },
-  automation: {
-    title: "Faster Electrical Estimating With Automation and Human Review",
-    intro:
-      "Faster electrical estimating comes from automating the counting, not the thinking, so speed never replaces review.",
-    columns: ["Step", "How it speeds you up", "What stays manual"],
+      "Electrical takeoff complexity varies widely by building type, service voltage, and fixture specification.",
+    columns: ["Project Category", "Typical Scope Covered", "Related Service"],
     rows: [
       [
-        "Digital takeoff",
-        "Symbols and runs are counted on-screen instead of by hand",
-        "Reading scope, specs, and notes",
+        "Residential & Multi-Family",
+        "Single-family homes, townhomes, apartments, and renovations: service panels, branch wiring, receptacles, lighting, and low-voltage rough-ins",
+        "Residential Estimating",
       ],
       [
-        "Reusable assemblies",
-        "Common fixture, device, and circuit groups price consistently",
-        "Choosing the right assembly for each area",
+        "Commercial & Institutional",
+        "Offices, retail, restaurants, hotels, schools, warehouses, and healthcare: multi-panel distribution, lighting controls, emergency egress, and fire alarm rough-in",
+        "Commercial Estimating",
       ],
       [
-        "Vendor quote tracking",
-        "Long-lead items and allowances sit in one list",
-        "Confirming scope and lead times",
-      ],
-      [
-        "Second-estimator review",
-        "Totals are checked before delivery",
-        "Judgment on conditions and risk",
+        "Industrial & Equipment Power",
+        "Manufacturing plants and warehouses: heavy feeders, motor connections, disconnects, high-bay lighting, and equipment hookups shown on drawings",
+        "Industrial Estimating",
       ],
     ],
-    close:
-      "For contractors exploring electrical contractor estimate automation, this is the practical middle ground: software does the repetitive work, and a second estimator reviews every estimate.",
+    linksNote:
+      "Explore dedicated project workflows for residential estimating services, commercial estimating services, industrial estimating services, and renovation estimating services when bidding multi-trade scopes.",
   },
-  bidding: {
-    title: "Electrical Bidding Sites: Where to Find Jobs and Get Them Priced",
+  comparison: {
+    title: "Electrical Material Takeoff vs. Complete Electrical Cost Estimate",
     intro:
-      "Electrical bidding sites and bid platforms are where most invitations arrive, so a fast takeoff turns a download into a quote.",
-    sourcesTitle: "Where Electrical Contractors Find Bids",
-    columns: ["Source", "Examples", "Typical use"],
+      "Choose a quantity-only electrical takeoff if your team prices labor in-house, or a full electrical cost estimate for turnkey bid preparation.",
+    columns: ["Estimate Element", "Electrical Material Takeoff", "Complete Electrical Estimate"],
     rows: [
-      ["Private bid platforms", "BuildingConnected, Procore Bid Board, PlanHub", "Invitations from general contractors"],
-      ["Plan rooms and lead services", "ConstructConnect, Dodge Construction Network", "Plans and project leads"],
-      ["Public portals", "SAM.gov, state and city procurement sites", "Government and municipal work"],
-      ["Direct invitations", "Repeat general contractor relationships", "Private and negotiated work"],
+      [
+        "Material quantities (EA, LF)",
+        "Full fixture, device, gear, conduit, and wire quantities by circuit/system",
+        "Same verified quantities organized by CSI Division 26",
+      ],
+      [
+        "Material pricing",
+        "Excluded (ready for your distributor quotes)",
+        "Priced using RSMeans data, CostWorks, or your supplier quotes",
+      ],
+      [
+        "Labor hours & rates",
+        "Excluded",
+        "Installation labor hours and ZIP-code or union/non-union crew rates",
+      ],
+      [
+        "Equipment & lift allowances",
+        "Excluded",
+        "Scissor lift, trenching, or rigging allowances where documented",
+      ],
+      [
+        "Assumptions, exclusions & O&P",
+        "Assumptions and exclusions log included",
+        "Assumptions log plus optional separate overhead and profit summary",
+      ],
     ],
-    disclaimer: "These electrical bidding websites are named as examples only.",
-    speedTitle: "How We Price Downloaded Plans Faster",
-    speedBody:
-      "Download the plan set from any electrical bidding site, upload it here, and get a free quote before work starts. Your electrical job estimating package, including the takeoff, returns in Excel and PDF, ready to use in your bid.",
   },
-  types: {
-    title: "Electrical Project Types We Estimate",
+  deliverablesAndChecklist: {
+    title: "Deliverables, Required Drawings, and Verified Software",
     intro:
-      "From commercial electrical estimating services to residential work, every project type has its own systems, so we measure them differently.",
-    groups: [
-      { title: "Commercial", body: "offices, retail, restaurants, hotels, tenant improvements" },
-      { title: "Healthcare and education", body: "hospitals, clinics, labs, schools, universities" },
-      { title: "Industrial and warehouses", body: "plants, distribution centers, cold storage, process facilities" },
-      { title: "Residential", body: "single-family homes, townhomes, multifamily, additions, remodels" },
-      { title: "Data centers and technology", body: "power distribution, UPS, generators, structured cabling" },
-      { title: "Site and infrastructure", body: "parking lots, site lighting, EV charging, solar tie-ins" },
+      "Every estimate is built in Bluebeam Revu, PlanSwift, On-Screen Takeoff, or STACK, priced with RSMeans data, CostWorks, or your supplied rates, and audited by a second estimator before delivery.",
+    checklistTitle: "Documents to Upload for Your Quote",
+    checklist: [
+      "Electrical floor plans (power, lighting, and reflected ceiling plans)",
+      "Single-line diagrams, riser diagrams, and feeder schedules",
+      "Panelboard schedules, lighting fixture schedules, and equipment schedules",
+      "Division 26 (and Div 27/28 if applicable) specifications and addenda",
+      "Project ZIP code, bid due date, and preferred labor rates or vendor quotes",
     ],
-  },
-  trades: {
-    title: "Electrical CSI Divisions, Codes, and Standards",
-    intro: "Every scope is organized by MasterFormat section and tied to the codes your drawings reference.",
-    columns: [
-      {
-        title: "Division 26 Electrical",
-        items: [
-          "Common Work Results for Electrical (26 05 00)",
-          "Switchboards and Panelboards (26 24 00)",
-          "Interior Lighting (26 51 00)",
-          "Exterior Lighting (26 56 00)",
-        ],
-      },
-      {
-        title: "Related divisions",
-        items: [
-          "Integrated Automation (Div 25)",
-          "Communications (Div 27)",
-          "Electronic Safety and Security, including Fire Detection and Alarm (Div 28)",
-          "Electrical Power Generation (Div 48)",
-        ],
-      },
-      {
-        title: "Codes and standards",
-        items: [
-          "NEC (NFPA 70)",
-          "NFPA 72 for fire alarm",
-          "IECC and ASHRAE 90.1 energy codes",
-          "Local amendments and utility requirements",
-        ],
-      },
-    ],
-  },
-  software: {
-    title: "Electrical Estimating Software We Use",
-    intro:
-      "We work in the same takeoff and estimating tools electrical teams know, then deliver files you can open right away.",
-    rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Electrical estimating", value: "Accubid, ConEst, McCormick Systems, Trimble" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
-    ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Electrical Estimate",
-    intro: "Send what you have, and your quote confirms what can be priced.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Electrical plans, one-lines, panel schedules, and fixture schedules (PDF or DWG)",
-      "Specifications for Divisions 26, 27, and 28",
-      "Architectural and reflected ceiling plans for fixture locations",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Labor basis: union, open shop, or prevailing wage",
-      "Preferred template or format",
-    ],
-  },
-  includes: {
-    title: "What Your Electrical Estimate Includes",
-    intro: "An itemized package you can bid from, with every device and run accounted for.",
-    items: [
-      { title: "Device and fixture counts", body: "by type and area" },
-      { title: "Conduit and wire lengths", body: "by size and gauge" },
-      { title: "Panels and gear", body: "schedules and quantities" },
-      { title: "Labor hours", body: "by system, with condition factors" },
-      { title: "Material pricing", body: "wire, conduit, and gear by ZIP code" },
-      { title: "Vendor quotes and allowances", body: "shown separately" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was counted" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-    ],
-  },
-  audiences: {
-    title: "Who Uses Our Electrical Estimating Services",
-    intro: "Teams that need dependable estimates for electrical work fast.",
-    items: [
-      "Electrical Contractors",
-      "Electricians",
-      "In-House Electrical Estimators",
-      "General Contractors",
-      "Design-Build Teams",
-      "Developers",
-      "Engineers",
-      "Facility Managers",
-    ],
-  },
-  why: {
-    title: "Why Contractors Hire Us for Electrical Estimating",
-    intro: "Speed, clear pricing, and a written trail for every number.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "System-by-System Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Comparing electrical estimating companies? Ask each one about turnaround, deliverables, and who checks the numbers. Construction Estimations is an electrical estimating company on call. Our electrical estimator services give you an electrical job estimator or electrical contractor estimator for hire whenever your bid calendar fills up.",
-  },
-  pricing: {
-    title: "Electrical Estimating Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Project size and number of systems", body: "more scope means more counting time" },
-      { title: "Drawing completeness", body: "clean plans and schedules move faster" },
-      { title: "Scope mix", body: "power, lighting, and low voltage each add their own takeoff" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "Electrical Estimating Services Near Me: Nationwide Coverage",
-    body: "Searching for electrical estimating services near me? We work online with contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular areas",
-    areas: [
-      "electrical estimating services California",
-      "electrical estimator NJ",
-      "electrical estimating services Illinois",
-      "electrical estimating services Pennsylvania",
-      "electrical estimating services Michigan",
-      "electrical estimating services Georgia",
-      "electrical estimating services Arizona",
-      "electrical estimating services Minnesota",
+    deliverablesTitle: "What You Receive",
+    deliverables: [
+      "Itemized Excel estimate and material takeoff organized by system or CSI section",
+      "Clean PDF estimate summary and color-coded marked-up electrical plans",
+      "Assumptions, clarifications, and exclusions log for missing details or addenda",
+      "Separate overhead and profit summary lines when requested",
     ],
   },
   faq: {
-    title: "Electrical Estimating FAQs",
+    title: "Electrical Estimating Services FAQs",
     items: [
       {
         question: "What do electrical estimating services include?",
         answer:
-          "A takeoff of devices, fixtures, panels, conduit, and wire, plus labor, material, and equipment pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "Electrical estimating services include counting switchgear, panels, disconnects, light fixtures, and wiring devices; measuring conduit, cable tray, and conductors by size and type; applying localized material and labor pricing; and delivering Excel/PDF estimates with marked-up plans and an assumptions log.",
       },
       {
-        question: "How much do electrical estimating services cost?",
+        question: "What is the difference between an electrical material takeoff and a complete estimate?",
         answer:
-          "Cost depends on project size, number of systems, drawing completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first.",
+          "An electrical material takeoff delivers verified quantities (counts and linear feet) without pricing. A complete electrical estimate adds material unit costs, labor hours, localized wage rates, equipment allowances, and optional overhead and profit.",
+      },
+      {
+        question: "How do electrical estimators measure conduit and wire from plans?",
+        answer:
+          "Horizontal runs are scaled directly from electrical floor plans, while vertical drops, panel risers, and ceiling heights are calculated from riser diagrams, sections, and fixture mounting heights. Conduit size, type (EMT, PVC, RMC), and conductor counts follow your feeder and panel schedules.",
+      },
+      {
+        question: "Do you handle residential, commercial, and industrial electrical projects?",
+        answer:
+          "Yes. We estimate single-family and multi-family residential builds, commercial offices, retail, schools, and warehouses, as well as manufacturing equipment power and feeder scopes shown on industrial drawings.",
+      },
+      {
+        question: "Are low-voltage, data, and fire alarm scopes included?",
+        answer:
+          "When Division 27 (Communications) or Division 28 (Fire Alarm/Security) drawings and schedules are included in your scope, we quantify those devices, boxes, and cable pathways separately from Division 26 power and lighting.",
+      },
+      {
+        question: "Do you perform electrical engineering, load calculations, or code certification?",
+        answer:
+          "No. Construction Estimations is a remote estimating and takeoff service. We measure and price the electrical scope shown in your contract documents; we do not design systems, stamp drawings, pull permits, or certify NEC compliance.",
+      },
+      {
+        question: "What software do you use to prepare electrical takeoffs?",
+        answer:
+          "Our estimators use Bluebeam Revu, PlanSwift, On-Screen Takeoff, and STACK for digital measurement, paired with RSMeans data, CostWorks, or your own labor and vendor rate sheets for pricing.",
+      },
+      {
+        question: "What documents are required to start an electrical estimate?",
+        answer:
+          "Upload your electrical floor plans, single-line and riser diagrams, panel and lighting schedules, specifications, addenda, project ZIP code, and bid date in PDF, DWG, or cloud-link format.",
       },
       {
         question: "How long does an electrical estimate take?",
         answer:
-          "Most electrical work estimates are delivered in 24 to 48 hours. Large, multi-system, or incomplete plan sets can take longer, so share your bid due date when you upload.",
+          "Most electrical estimates are delivered in 24 to 48 hours after quote approval. Large multi-building projects or incomplete plan sets may take longer, and we confirm the exact delivery date upfront.",
       },
       {
-        question: "What is the difference between an electrical takeoff and an electrical estimate?",
+        question: "Do you provide a free electrical estimate?",
         answer:
-          "A takeoff counts and measures what is on the drawings, such as fixtures, devices, conduit, and wire. An estimate then prices those quantities with labor, material, equipment, overhead, and profit so you can bid.",
-      },
-      {
-        question: "Can I outsource electrical estimating services for one bid?",
-        answer:
-          "Yes. Our electrical estimating outsourcing works project by project, so you can hire an electrical job estimator for a single bid. Upload your plans, review the quote, and approve only if it fits.",
-      },
-      {
-        question: "Do you offer residential electrical estimating?",
-        answer:
-          "Yes. We price new homes, additions, and remodels, including panels, circuits, devices, and lighting. Send your plans, and your quote confirms the scope we cover.",
-      },
-      {
-        question: "What electrical estimating methods do you use?",
-        answer:
-          "We use detailed unit-based takeoffs for complete drawings, assemblies for repeating areas, square-foot budgets for early design, and allowances or vendor quotes for specialty gear. Your assumptions log states the method.",
-      },
-      {
-        question: "How do you handle copper and switchgear price swings?",
-        answer:
-          "We price wire, conduit, and switchgear to current supplier pricing for your ZIP code and carry long-lead gear as vendor quotes or allowances. Your assumptions log shows each one so you can adjust before bid day.",
+          "No. Reviewing your drawings and sending a flat-fee quote is free before work begins. Once you approve the quote, preparing the completed electrical takeoff and cost estimate is a paid service.",
       },
     ],
   },
   finalCta: {
-    title: "Send Your Plans. Get Your Electrical Quote.",
-    body: "Upload your electrical plans to Construction Estimations for electrical estimating services with a free quote before work starts.",
+    title: "Get Your Electrical Takeoff and Estimate Ready for the Next Bid",
+    body: "Upload your electrical drawings, panel schedules, and specifications below. We will review the scope and send a free quote before any work begins.",
     primaryCta: "Upload Electrical Plans",
     secondaryCta: "Request My Free Quote",
-    note: "NDA on request. Approve only if the quote fits.",
   },
 } as const;

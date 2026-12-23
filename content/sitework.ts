@@ -1,342 +1,276 @@
 export const sitework = {
   seo: {
-    title: "Sitework Estimating Services | Earthwork Takeoff Services",
+    title: "Sitework Estimating Services | Earthwork & Civil Takeoffs",
     description:
-      "Sitework estimating services for cut, fill, utilities, and paving. Upload civil plans, get a free quote, and an itemized sitework estimate in 24 to 48 hours.",
+      "Sitework estimating services for cut-and-fill earthwork, grading, utilities, and paving. Upload your civil plans for a free quote, delivered in 24 to 48 hrs.",
     path: "/sitework-estimating-services/",
   },
   hero: {
-    title: "Sitework Estimating Services for Earth, Utilities, and Paving",
-    body: "Cut, fill, trench excavation, storm lines, and paving are measured from your civil plans, then priced for material and labor. Site contractors upload drawings, get a free quote first, and receive an itemized sitework estimate in 24 to 48 hours.",
+    title: "Sitework Estimating Services for Earthwork, Utilities, and Paving",
+    body: "Cut, fill, trench excavation, storm drainage, underground utilities, and exterior paving are measured directly from your civil drawings, then priced with ZIP-code-adjusted labor, material, and equipment allowances. Sitework and excavation contractors upload civil plans, review a free quote first, and receive an itemized estimate in 24 to 48 hours for typical bids.",
     stats: [
       { value: "24 to 48 hrs", label: "typical turnaround" },
-      { value: "CY + LF + SF", label: "volumes, lengths, and paving areas" },
-      { value: "50 states", label: "covered remotely" },
-      { value: "$0", label: "quote before work starts" },
+      { value: "CY + LF + SF", label: "earthwork, pipe, and paving units" },
+      { value: "50 states", label: "remote pricing by ZIP code" },
+      { value: "$0", label: "free quote before work starts" },
     ],
     primaryCta: "Upload Civil Plans",
     secondaryCta: "Get a Free Quote",
-    note: "Free quote first. NDA on request. Approve only if it fits. We estimate sitework. We do not excavate, grade, pave, or survey the site.",
+    note: "Free quote before work starts. Completed estimates are paid. NDA available on request. We prepare sitework takeoffs and cost estimates from your documents; we do not excavate, grade, pave, survey, or perform geotechnical testing.",
   },
-  cover: {
-    title: "What Sitework Estimating Services Include: Volumes, Utilities, and Paving",
-    paragraphs: [
-      "Sitework estimating services measure earth, utilities, and paving from the civil set, then price material, labor, and equipment hours. A sitework estimator completes the takeoff by system and delivers an itemized estimate you can bid from.",
-      "Need sitework takeoff services for one bid, or a sitework estimator on call all year? Sitework estimating covers excavation, grading, utilities, and paving from first budget to final bid, so you can price more site work without adding payroll.",
-    ],
-    systemsLabel: "Systems at a glance",
-    systems: [
-      "Clearing and demolition of site items",
-      "Cut and fill",
-      "Trench excavation",
-      "Storm, sewer, and water",
-      "Base and paving",
-      "Curb, gutter, and sidewalk",
-      "Site concrete",
-      "Erosion control shown on the plans",
-    ],
-  },
-  method: {
-    title: "How an Excavation Takeoff Turns Trench Size Into Cubic Yards",
-    intro: "Earthwork estimating starts with the length, width, and depth on the civil plan, then converts cubic feet to cubic yards.",
-    note: "Trench volume is length times width times depth. Divide cubic feet by 27 to get cubic yards. Swell, shrink, and waste stay on their own lines when you ask for them.",
-    columns: ["Quantity", "How it is built", "How we show it"],
-    rows: [
-      ["Trench volume", "Length times width times depth", "Cubic yards of excavation"],
-      ["Pipe length", "Measured along the run", "Linear feet by size"],
-      ["Paving area", "Length times width", "Square feet or square yards"],
-      ["Cut and fill", "Average depth times area, from the sections you provide", "Cubic yards, cut and fill listed apart"],
-    ],
-    example:
-      "Illustrative example: a trench 200 feet long, 2 feet wide, and 4 feet deep holds 1,600 cubic feet. Divided by 27, that is about 59.3 cubic yards of excavation before swell or waste. Pipe in that run is 200 linear feet and is listed separately from the excavation.",
-    prompt: "Site bid due this week? Get your free sitework quote and see your price first.",
-    cta: "Get Sitework Quote",
-  },
-  services: {
-    title: "Sitework Takeoff Services and Sitework Estimating Services We Offer",
-    intro: "Pick an earthwork takeoff, or a full sitework estimate with labor, material, and equipment hours.",
-    takeoffLabel: "Earthwork Takeoff Services",
-    takeoff: [
-      {
-        title: "Earthwork Takeoff",
-        body: "Cut and fill measured from the sections and spot grades on your civil plans. Cut and fill are listed apart so haul can be priced.",
-      },
-      {
-        title: "Excavation Takeoff",
-        body: "Basins, footings, and trenches measured by volume from the details. Each excavation type stays on its own line.",
-      },
-      {
-        title: "Grading Takeoff Services",
-        body: "Grading takeoff services measure the area and depth shown for fine grade and subgrade. Depths come from the plans, not from a site visit.",
-      },
-      {
-        title: "Utility Takeoffs",
-        body: "Storm, sewer, and water measured in linear feet by size, with structures counted. Trench volume is listed with the pipe it belongs to.",
-      },
-      {
-        title: "Paving and Site Concrete Takeoffs",
-        body: "Asphalt, base, curb, sidewalk, and site concrete measured by area or length. Thickness is taken from the pavement section.",
-      },
-    ],
-    estimatingLabel: "Sitework Estimating and Pricing",
-    estimating: [
+  distinction: {
+    title: "Sitework Estimating vs. Earthwork Takeoffs: How Each Scope Fits Your Bid",
+    intro:
+      "Contractors often use sitework estimating and earthwork takeoff interchangeably, yet each deliverable serves a different stage of preconstruction and bid pricing.",
+    items: [
       {
         title: "Sitework Estimating Services",
-        body: "Material, labor, and equipment hours priced from the takeoff, with scope, assumptions, and exclusions written out. Use the estimate to bid the site package.",
+        body: "Covers the full civil site package shown on your drawings: clearing, demolition, earthwork, grading, storm and sanitary utilities, water lines, aggregate base, asphalt and concrete paving, curbs, sidewalks, and site improvements, priced with labor, material, and equipment allowances.",
       },
       {
         title: "Earthwork Quantity Takeoff Services",
-        body: "Earthwork quantity takeoff services can stop at cubic yards. Use them to price haul, disposal, and equipment before you build the full bid.",
+        body: "Focuses strictly on soil and rock volumes: topsoil stripping, cut, fill, net import or export, structural excavation, trenching, and embankment quantities in cubic yards so your team can price haul trucks and heavy iron in-house.",
+        linkHref: "/construction-takeoff-services/",
+        linkText: "Explore quantity-only construction takeoff services",
       },
       {
-        title: "School Sitework Takeoff Services",
-        body: "School sitework takeoff services measure the campus civil set: paving, utilities, and play or bus areas shown on the drawings. Each area stays labeled.",
+        title: "Sitework Takeoff Services",
+        body: "Delivers measured quantities across earthwork, utilities, drainage structures, and paving without applying labor or markup rates, ideal when your estimators plug quantities into an internal bid sheet.",
       },
       {
-        title: "Labor and Equipment Splits",
-        body: "Crew hours and machine hours are built from quantity, depth, and haul, with your rates or stated assumptions. Equipment stays on its own lines.",
-      },
-      {
-        title: "Sitework Revision Pricing",
-        body: "Fast updates when grades, pipe sizes, or pavement sections change. You get a clear list of what changed before the bid goes out.",
+        title: "Building Trades & Full Project Bids",
+        body: "When your contract extends beyond the civil sitework boundary into building pads, foundations, or exterior masonry walls, we coordinate quantities cleanly alongside adjacent structural and architectural trades.",
+        linkHref: "/commercial-estimating-service/",
+        linkText: "See commercial estimating services",
       },
     ],
   },
-  steps: {
-    title: "How Sitework Estimating Moves From Civil Plans to a Bid",
-    intro: "Three steps take you from plan upload to a bid-ready number, with your free quote first.",
-    items: [
-      {
-        title: "Upload and get your quote",
-        body: "Upload civil plans with your ZIP code and bid date. You get a free quote before work starts, and you approve only if it fits.",
-      },
-      {
-        title: "Takeoff and pricing",
-        body: "A sitework estimator measures volumes, lengths, and areas from the civil set. Quantities are priced with ZIP-code-based material, labor, and equipment rates.",
-      },
-      {
-        title: "Check and deliver",
-        body: "A second estimator checks volumes, lengths, and totals. You receive an itemized Excel and PDF estimate, ready for your bid day.",
-      },
-    ],
-    prompt: "Ready to see your number? Upload your civil plans for a free quote.",
-    cta: "Get My Sitework Estimate",
-  },
-  comparison: {
-    title: "Excavation vs Grading vs Paving: What Changes in an Earthwork Takeoff",
-    intro: "An earthwork takeoff uses a different unit for each system, so excavation, grading, and paving are not forced into one number.",
-    columns: ["Factor", "Excavation and grading", "Paving and utilities"],
+  cutAndFill: {
+    title: "Cut-and-Fill Calculations and Excavation Volume Measurement",
+    intro:
+      "Accurate earthwork estimating starts with comparing existing ground contours, spot elevations, and cross-sections against proposed subgrade and finish-grade elevations shown on your civil plans.",
+    note: "Earthwork volumes depend on the surface data, boring logs, and grading limits provided in your plan set. We report cut, fill, and net quantities separately rather than producing 3D machine-control files, GPS models, or mass-haul diagrams.",
+    columns: ["Quantity Type", "How It Is Measured From Civil Plans", "How It Appears in Your Estimate"],
     rows: [
-      ["Main unit", "Cubic yards of cut, fill, or trench", "Square yards of pavement and linear feet of pipe"],
-      ["Plan source", "Sections, contours, and spot grades", "Plan views, profiles, and pavement sections"],
-      ["Cost drivers", "Depth, haul, and disposal", "Thickness, pipe size, and structures"],
-      ["Labor and machines", "Excavator, dozer, and truck hours", "Paving crew, pipe crew, and compaction"],
-      ["What we do not do", "Field survey or stakeout", "Install pipe or place pavement"],
+      [
+        "Cut and fill earthwork",
+        "Existing versus proposed contours, spot elevations, and cross-sections within grading limits",
+        "Gross cut CY, gross fill CY, and net import or export listed separately",
+      ],
+      [
+        "Topsoil stripping & replacement",
+        "Disturbed area multiplied by specified stripping and respread depths",
+        "Cubic yards of stripping, stockpiling, and respread on dedicated lines",
+      ],
+      [
+        "Trench excavation & backfill",
+        "Utility run length multiplied by trench width and invert-to-grade depth",
+        "Cubic yards of excavation, bedding, and backfill paired with pipe LF",
+      ],
+      [
+        "Paving, base & flatwork",
+        "Plan area scaled by length and width with thickness from pavement details",
+        "Square feet or square yards of asphalt, aggregate base, curb, and sidewalk",
+      ],
+    ],
+    example:
+      "Illustrative example: a utility trench 200 feet long, 2 feet wide, and 4 feet deep equals 1,600 cubic feet, or about 59.3 cubic yards of excavation before swell or shrink factors. The 200 linear feet of pipe, bedding stone, and compacted backfill are listed on separate lines so hauling, disposal, and crew production rates stay transparent.",
+    prompt: "Need earthwork or sitework quantities before bid day? Upload your civil set for a free quote.",
+    cta: "Get Sitework Quote",
+  },
+  scopes: {
+    title: "Complete Sitework Scopes Covered From Clearing to Paving",
+    intro:
+      "Our sitework estimators organize quantities by civil sheet and CSI MasterFormat Divisions 02, 31, 32, and 33 so every scope aligns with how subcontractors bid.",
+    cards: [
+      {
+        title: "Clearing, Grubbing & Site Demolition",
+        body: "Tree removal, brush clearing, topsoil stripping, pavement sawcutting, and removal of existing curbs, walks, or site structures shown on demolition plans.",
+        linkHref: "/demolition-estimating-services/",
+        linkText: "View demolition estimating services",
+      },
+      {
+        title: "Rough & Fine Grading",
+        body: "Building pad preparation, parking subgrades, slopes, embankments, compacted structural fill, and fine grading measured from grading plans and sections.",
+      },
+      {
+        title: "Underground Utilities & Trenching",
+        body: "Storm drainage, sanitary sewer, and domestic water piping measured in linear feet by diameter, along with manholes, catch basins, inlets, valves, and trench backfill.",
+      },
+      {
+        title: "Stormwater & Erosion Control",
+        body: "Detention and retention basin excavation, riprap, silt fence, inlet protection, stabilized construction entrances, and drainage structures shown on SWPPP and civil sheets.",
+      },
+      {
+        title: "Asphalt, Concrete Paving & Curbs",
+        body: "Aggregate base courses, asphalt paving lifts, concrete aprons, curb and gutter, sidewalks, ADA ramps, wheel stops, and pavement striping.",
+        linkHref: "/concrete-estimating-services/",
+        linkText: "See concrete estimating services",
+      },
+      {
+        title: "Site Walls, Hardscapes & Exterior Finish",
+        body: "Retaining walls, site masonry, fencing, and exterior planting prep areas when included in your sitework contract package.",
+        linkHref: "/landscape-estimating-services/",
+        linkText: "Explore landscape estimating services",
+      },
     ],
   },
-  scope: {
-    title: "Sitework Takeoff Scope: What We Measure and in Which Units",
-    intro: "Each system is counted in the unit it is bought and built in, so material, labor, and equipment line up.",
-    columns: ["Element", "What we measure", "Units"],
+  schoolSection: {
+    title: "School Sitework Takeoff Services for Campus and Educational Bids",
+    body: "Educational and municipal campus bids pack multiple site scopes onto tight phasing schedules. Our school sitework takeoff services separate building-pad earthwork, bus loops, student drop-off lanes, staff and visitor parking lots, sidewalks, athletic or playground subgrades, stormwater detention, and utility connections into clearly labeled zones so you can price phased work without cross-checking dozens of sheets manually.",
+  },
+  deliverables: {
+    title: "What Your Sitework Estimate Package Includes",
+    intro:
+      "Every completed sitework takeoff and cost estimate undergoes a second-estimator review and arrives in clean Excel and PDF files ready for bid review.",
+    columns: ["Deliverable Item", "What Is Included", "How Contractors Use It"],
     rows: [
-      ["Clearing", "Area shown to be cleared", "SF, AC"],
-      ["Cut", "Cut volume from sections or average depth", "CY"],
-      ["Fill", "Fill volume, listed apart from cut", "CY"],
-      ["Trench excavation", "Length, width, and depth", "CY, LF"],
-      ["Storm, sewer, and water", "Pipe by size and structures", "LF, EA"],
-      ["Base and paving", "Area and thickness from the section", "SY, SF, CY"],
-      ["Curb and gutter", "Length by detail", "LF"],
-      ["Sidewalk and site concrete", "Area and thickness", "SF, CY"],
-      ["Inlets and manholes", "Structures from the plan", "EA"],
-      ["Erosion control", "Items shown on the erosion plan", "LF, EA, SF"],
+      [
+        "Itemized Excel Takeoff & Cost Workbook",
+        "Earthwork volumes, linear utility runs, paving areas, material pricing, labor, and equipment hours",
+        "Plug in your crew and haul rates, adjust shrink/swell, and finalize bid margins",
+      ],
+      [
+        "Marked-Up Civil Plans (PDF)",
+        "Color-coded grading zones, pipe runs, structures, and paving areas tied to line items",
+        "Verify takeoff completeness visually and share clear scope boundaries with foremen",
+      ],
+      [
+        "Assumptions & Exclusions Log",
+        "Documented notes on soil shrink/swell assumptions, rock clauses, dewatering, and missing details",
+        "Write clear bid qualifications and protect against hidden subsurface risk",
+      ],
+      [
+        "Optional Overhead & Profit Summary",
+        "Separate summary lines for supervision, mobilization, overhead, and profit when requested",
+        "Keep direct site costs separated from markup on prime and sub bids",
+      ],
     ],
-    key: "Key: CY = cubic yards. LF = linear feet. SF = square feet. SY = square yards. EA = each. AC = acres.",
   },
-  pricingMethod: {
-    title: "What Goes Into Earthwork Estimating: Our Pricing Checks",
-    intro: "A sitework bid you can defend starts with transparent quantities, so every estimate follows these checks.",
-    columns: ["Check", "How we handle it"],
+  checklist: {
+    title: "Civil Plans and Documents Needed for an Accurate Sitework Estimate",
+    intro:
+      "Upload PDFs, DWG files, or a shared drive link. Including these sheets helps our estimators deliver tighter cut-and-fill and utility quantities with fewer assumptions:",
     items: [
-      { title: "Cut and fill split", body: "cut and fill listed separately" },
-      { title: "Trench size", body: "width and depth taken from the detail" },
-      { title: "Pipe and structures", body: "size, length, and structure counts from the utility plan" },
-      { title: "Pavement section", body: "thickness of base and surface taken from the section" },
-      { title: "Waste and overage", body: "shown as a separate allowance so you can adjust it" },
-      { title: "Haul and disposal", body: "called out when the plans or notes define a haul" },
-      { title: "Current material costs", body: "follow supplier pricing for your ZIP code" },
-      { title: "Equipment hours", body: "built from quantity, depth, and the machine type" },
-      { title: "Local labor rates", body: "priced to your city and region, not a national average" },
-      { title: "Overhead and profit lines", body: "visible so that you can set your margin" },
-      { title: "Assumptions log", body: "missing sections, swell, and exclusions written down" },
-      { title: "Second-estimator review", body: "volumes, lengths, and totals checked before delivery" },
+      "Existing conditions, survey, and demolition plans",
+      "Proposed grading plans with contours, spot elevations, and cross-sections",
+      "Site layout, paving, and striping plans with pavement section details",
+      "Stormwater, sanitary sewer, and domestic water utility plans and profiles",
+      "Erosion and sediment control (SWPPP) sheets and civil specifications",
+      "Geotechnical report (if available), project ZIP code, bid date, and any addenda",
     ],
   },
-  types: {
-    title: "Sitework Project Types We Price From Civil Plans",
-    intro: "Every site has its own grades and utilities, so we price them from that sheet set.",
-    groups: [
-      { title: "Commercial sites", body: "pads, parking, curb, and storm systems" },
-      { title: "Subdivisions", body: "lots, streets, and utility mains" },
-      { title: "Schools", body: "campus paving, utilities, and bus or play areas shown on the plans" },
-      { title: "Industrial yards", body: "heavy pavement, truck courts, and site drainage" },
-      { title: "Roads and drives", body: "pavement sections, curb, and related earthwork" },
-      { title: "Utility extensions", body: "water, sewer, and storm runs with trench volumes" },
+  process: {
+    title: "3-Step Sitework Estimating Process",
+    steps: [
+      {
+        step: "01",
+        title: "Submit Plans & Receive a Free Quote",
+        body: "Upload your civil drawings, specs, and bid deadline. We review sheet count and scope complexity and send a flat-fee quote before any estimating work begins.",
+      },
+      {
+        step: "02",
+        title: "Measure Earthwork, Utilities & Paving",
+        body: "A sitework estimator measures cut, fill, trenching, pipe, structures, and paving in Bluebeam Revu, PlanSwift, On-Screen Takeoff, or STACK, applying RSMeans data, CostWorks, or your rates.",
+      },
+      {
+        step: "03",
+        title: "Second-Estimator Check & Delivery",
+        body: "A second estimator audits elevation readings, unit conversions, and exclusions before sending your Excel workbook, PDF summary, and marked-up plans in 24 to 48 hours for typical projects.",
+      },
     ],
   },
-  csi: {
-    title: "Sitework CSI Divisions We Organize Earth, Utilities, and Paving By",
-    intro: "Every sitework scope is organized by MasterFormat section and tied to the civil specs your plans reference.",
-    columns: ["Earth", "Paving", "Utilities"],
-    rows: [
-      ["Earth Moving (31 20 00)", "Flexible Paving (32 12 00)", "Water Utilities (33 10 00)"],
-      ["Excavation and Fill (31 23 00)", "Rigid Paving (32 13 00)", "Sanitary Sewerage Utilities (33 30 00)"],
-      ["Grading (31 22 00)", "Curbs, Gutters, and Sidewalks (32 16 00)", "Storm Drainage Utilities (33 40 00)"],
-      ["Erosion controls shown on the plans", "Pavement sections in the spec", "Structure schedules on the civil set"],
-    ],
-  },
-  software: {
-    title: "Takeoff Tools We Use for Sitework Quantities",
-    intro: "We work in the same takeoff and cost tools estimators know, then deliver files you can open right away.",
-    rows: [
-      { label: "Digital takeoff", value: "Bluebeam Revu, PlanSwift, On-Screen Takeoff, STACK" },
-      { label: "Cost data", value: "RSMeans data, CostWorks" },
-      { label: "Rate sources", value: "your supplier quotes, haul rates, and labor rates, or local rate references" },
-      { label: "Delivery", value: "Excel and PDF, in your template or ours" },
-    ],
-    note: "Every estimate runs through the relevant software, then a second estimator reviews it by hand.",
-  },
-  start: {
-    title: "What We Need to Start Your Sitework Takeoff",
-    intro: "Send what you have, and your quote confirms what can be measured.",
-    drawingsLabel: "Drawings and specs",
-    drawings: [
-      "Civil plans, grading plans, and utility plans (PDF or DWG)",
-      "Details, pavement sections, and pipe schedules",
-      "Specs, addenda, and geotechnical notes if you have them",
-    ],
-    detailsLabel: "Project details",
-    details: [
-      "Project ZIP code and bid due date",
-      "Earth, utilities, paving, or the full site package",
-      "Your labor, equipment, or haul rates, if you want the estimate to use them",
-    ],
-  },
-  includes: {
-    title: "What Your Sitework Estimate Includes",
-    intro: "An itemized package you can bid from, with volumes, pipe, and paving accounted for.",
-    items: [
-      { title: "Earthwork takeoff", body: "cut, fill, and trench volumes" },
-      { title: "Utility list", body: "pipe lengths and structures" },
-      { title: "Paving", body: "area and thickness by section" },
-      { title: "Curb and sidewalk", body: "lengths and areas" },
-      { title: "Equipment hours", body: "by machine and task" },
-      { title: "Labor hours", body: "by crew and system" },
-      { title: "Waste and haul", body: "shown as their own lines when used" },
-      { title: "Material pricing", body: "by ZIP code, or your quotes" },
-      { title: "Assumptions and exclusions logs", body: "written down" },
-      { title: "Marked-up plan sheets", body: "color-coded to show what was measured" },
-      { title: "Overhead and profit", body: "on its own line" },
-      { title: "Excel and PDF files", body: "by CSI division or your cost codes" },
-    ],
-  },
-  why: {
-    title: "Why Site Contractors Choose Sitework Estimating Services",
-    intro: "Speed, clear volumes, and a written trail for every quantity.",
-    items: [
-      "24 to 48 Hour Turnaround",
-      "Free Quote First",
-      "Cut, Fill, and Utility Takeoffs",
-      "Second-Estimator Check",
-      "ZIP-Code Pricing",
-      "NDA on Request",
-      "Excel and PDF Files",
-      "Nationwide Remote Service",
-    ],
-    close:
-      "Our sitework takeoff services work project by project. Construction Estimations is an estimating company on call, with a sitework estimator for hire when your bid calendar fills up. Landscaping takeoff services for planting and irrigation are a separate scope from this earthwork takeoff.",
-  },
-  pricing: {
-    title: "Sitework Pricing and Turnaround",
-    intro: "You see the price first, and most estimates arrive in 24 to 48 hours.",
-    columns: ["What affects your quote", "Why it matters"],
-    items: [
-      { title: "Sheet count and systems", body: "grading, utilities, and paving each add measuring time" },
-      { title: "Plan completeness", body: "sections and profiles move faster than a plan with no depths" },
-      { title: "Quantities only or priced", body: "equipment and haul pricing adds a pass after the takeoff" },
-      { title: "Bid due date", body: "tell us when you upload" },
-    ],
-  },
-  coverage: {
-    title: "Sitework Estimating Services Near Me: Remote Coverage in All 50 States",
-    body: "Searching for sitework estimating services in the USA, or sitework estimating services near me? We work online with site contractors in all 50 states.",
-    note: "ZIP-code pricing builds in local labor and material rates, so you do not need a local office.",
-    areasLabel: "Popular searches",
-    areas: [
-      "sitework estimating services California",
-      "sitework estimating services Texas",
-      "sitework estimating services Florida",
-      "sitework estimating services Georgia",
-      "sitework estimating services Arizona",
-      "sitework estimating services Illinois",
-      "sitework estimating services Minnesota",
-      "sitework estimating services Colorado",
+  customers: {
+    title: "Contractors and Project Types We Support Across All 50 States",
+    intro:
+      "Construction Estimations works remotely with sitework teams nationwide, adjusting labor and material benchmarks to your project ZIP code.",
+    cards: [
+      {
+        title: "Excavation, Grading & Earthwork Contractors",
+        body: "Independent cut-and-fill takeoffs, topsoil stripping volumes, and import/export checks to validate dirt balances before mobilizing heavy equipment.",
+      },
+      {
+        title: "Underground Utility & Paving Contractors",
+        body: "Line-by-line storm, sewer, water, trench backfill, aggregate base, asphalt, and curb quantities organized for rapid unit-price bidding.",
+      },
+      {
+        title: "Residential Subdivisions & Multi-Family",
+        body: "Mass grading, road subgrades, retention basins, and utility corridors for single-family developments and apartment sites.",
+        linkHref: "/residential-estimating-services/",
+        linkText: "Explore residential estimating services",
+      },
+      {
+        title: "Commercial, Industrial & Institutional Sites",
+        body: "Retail centers, warehouses, industrial parks, and school campuses requiring coordinated earthwork, utilities, and exterior site concrete.",
+        linkHref: "/industrial-estimating-services/",
+        linkText: "See industrial estimating services",
+      },
     ],
   },
   faq: {
-    title: "Sitework Estimating FAQs",
+    title: "Sitework Estimating Services FAQs",
     items: [
       {
-        question: "What do sitework estimating services include?",
+        question: "What is included in sitework estimating services?",
         answer:
-          "A takeoff of cut, fill, trenches, utilities, paving, curb, and site concrete, plus material, labor, and equipment pricing, overhead and profit, and written assumptions and exclusions. You receive the package in Excel and PDF.",
+          "Sitework estimating services cover clearing and site demolition, topsoil stripping, cut-and-fill earthwork, rough and fine grading, trench excavation, underground storm, sanitary, and water utilities, stormwater structures, aggregate base, asphalt and concrete paving, curbs, sidewalks, and erosion control shown on your civil drawings.",
       },
       {
-        question: "How much do sitework estimating services cost?",
+        question: "What is the difference between a sitework estimate and an earthwork takeoff?",
         answer:
-          "Cost depends on sheet count, number of systems, plan completeness, and your deadline. Construction Estimations gives you a free quote before any work starts, so you see the price first. The quote is free. The estimate is priced.",
+          "An earthwork takeoff focuses on soil and excavation volumes such as cut, fill, net import or export, stripping, and trench cubic yards. A full sitework estimate includes those earthwork quantities plus underground utilities, paving, curbs, site concrete, and itemized labor, material, and equipment pricing.",
       },
       {
-        question: "How long does an earthwork takeoff take?",
+        question: "How are cut-and-fill quantities calculated from civil plans?",
         answer:
-          "Most earthwork takeoff services and sitework estimates are delivered in 24 to 48 hours. Large civil sets or missing sections can take longer, so share your bid due date when you upload.",
+          "Our estimators compare existing ground elevations against proposed subgrade and finish elevations using the contours, spot grades, and cross-sections provided in your civil set. Cut and fill volumes are reported separately along with documented shrink, swell, and topsoil-stripping assumptions.",
       },
       {
-        question: "How do you calculate trench excavation?",
+        question: "Do you provide 3D models, GPS machine-control files, or civil engineering?",
         answer:
-          "We multiply length, width, and depth from the detail, then divide cubic feet by 27 to get cubic yards. Pipe length is a separate line. Swell or shrink is shown only as a stated allowance.",
+          "No. Construction Estimations prepares 2D digital quantity takeoffs and itemized cost estimates in Excel and PDF using Bluebeam Revu, PlanSwift, On-Screen Takeoff, and STACK. We do not generate Trimble or AGTEK machine-control files, perform land surveying, conduct geotechnical testing, or provide civil engineering design.",
       },
       {
-        question: "What is the difference between a sitework takeoff and a sitework estimate?",
+        question: "What plans and documents should I submit for a sitework estimate?",
         answer:
-          "A sitework takeoff is the quantities: cubic yards, linear feet, and areas. A sitework estimate prices those quantities with material, labor, equipment, overhead, and profit so you can bid.",
+          "Submit your existing conditions/demolition plan, proposed grading plan, site layout and paving plan, utility and drainage plans/profiles, civil details, specifications, addenda, project ZIP code, and bid date. If a geotechnical report is available, include it so we can reflect documented soil or shrink/swell notes.",
       },
       {
-        question: "Can I order earthwork quantity takeoff services without a full estimate?",
+        question: "Do you estimate underground utilities and drainage structures?",
         answer:
-          "Yes. Earthwork quantity takeoff services can stop at volumes and lengths. Use them to price haul, disposal, or your own crews.",
+          "Yes. When shown on your civil drawings, we measure storm drainage, sanitary sewer, and domestic water piping in linear feet by size and material, count manholes, catch basins, inlets, and valves, and calculate associated trench excavation, bedding, and backfill volumes.",
       },
       {
-        question: "Do you sell sitework estimating software or survey the site?",
+        question: "Can you prepare school sitework takeoff services?",
         answer:
-          "No. We do not sell sitework estimating software or site work estimating software. We also do not excavate, grade, pave, or survey. Quantities come from the civil plans you upload.",
+          "Yes. We regularly prepare takeoffs for school and campus civil packages, separating building pads, bus loops, parking lots, sidewalks, athletic or playground subgrades, utilities, and stormwater detention into clear zones.",
       },
       {
-        question: "Can I hire a sitework estimator for one project or for the year?",
+        question: "Do sitework estimates include labor, equipment, and hauling costs?",
         answer:
-          "Either. Send one civil set, or keep a sitework estimator on call when bids stack up. Each job still starts with a free quote.",
+          "Yes, for full cost estimates we include labor hours, equipment allowances, and documented hauling or disposal allowances using RSMeans data, CostWorks, or your own crew and truck rates. If you only want quantities, you can order a takeoff-only deliverable.",
       },
       {
-        question: "Do you include landscaping in the sitework estimate?",
+        question: "Can you estimate soil import and export quantities?",
         answer:
-          "No. Landscaping takeoff services for planting and irrigation are separate. This page covers earth, utilities, paving, and site concrete shown on the civil plans.",
+          "Yes. By separating gross cut, gross fill, topsoil stripping, and utility trench spoil, we calculate the net import or export balance implied by your plans and list shrink or swell assumptions clearly in our exclusions log.",
+      },
+      {
+        question: "How long does a sitework estimate take, and how much does it cost?",
+        answer:
+          "Typical sitework estimates are delivered in 24 to 48 hours after quote approval, while large subdivisions or incomplete civil sets may take longer. Pricing depends on acreage, sheet count, and scope complexity. Reviewing your plans and sending a quote is free; the completed estimate is paid.",
+      },
+      {
+        question: "Do you offer a free sitework estimate?",
+        answer:
+          "No. We provide a free quote and turnaround confirmation after reviewing your drawings before any work starts. Once you approve the quote, preparing the completed sitework takeoff and cost estimate is a paid service.",
       },
     ],
   },
   finalCta: {
-    title: "Get Your Earthwork Volumes Counted Before the Site Bid Is Due",
-    body: "Upload your civil plans to Construction Estimations for sitework estimating services with a free quote before work starts.",
+    title: "Ready to Bid Your Next Sitework Package?",
+    body: "Upload your civil drawings, grading plans, and specifications below. We will review your scope and send a free quote before work begins.",
     primaryCta: "Upload Civil Plans",
-    secondaryCta: "Request My Free Quote",
-    note: "NDA on request. Approve only if the quote fits.",
+    secondaryCta: "View Pricing Options",
   },
 } as const;
