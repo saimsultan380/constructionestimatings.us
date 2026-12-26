@@ -1,3 +1,39 @@
+import { miamiCity, tampaCity, jacksonvilleCity } from "@/content/cities-florida";
+import { sanFranciscoCity, losAngelesCity, fortWorthCity } from "@/content/cities-west";
+
+export type CityRichContent = {
+  supportTitle: string;
+  supportAnswer: string;
+  supportBullets: string[];
+  servicesTitle: string;
+  servicesIntro: string;
+  serviceCards: { title: string; body: string; linkHref?: string; linkText?: string }[];
+  projectTypesTitle: string;
+  projectTypesIntro: string;
+  projectRows: [string, string, string][];
+  costFactorsTitle: string;
+  costFactorsIntro: string;
+  costFactorsBullets: string[];
+  takeoffVsEstimateTitle: string;
+  takeoffVsEstimateIntro: string;
+  takeoffComparisonRows: [string, string, string][];
+  tradesTitle: string;
+  tradesIntro: string;
+  tradeGroups: {
+    title: string;
+    body: string;
+    links: { label: string; href: string }[];
+  }[];
+  checklistTitle: string;
+  checklistIntro: string;
+  checklistItems: string[];
+  deliverablesTitle: string;
+  deliverablesItems: string[];
+  remoteTitle: string;
+  remoteBody: string;
+  audiences: string[];
+};
+
 export type CityPage = {
   key: string;
   slug: string;
@@ -20,6 +56,7 @@ export type CityPage = {
   faq: { question: string; answer: string }[];
   ctaTitle: string;
   ctaBody: string;
+  rich?: CityRichContent;
 };
 
 const trade = (title: string, href: string, note: string) => ({ title, href, note });
@@ -120,52 +157,7 @@ export const cities: CityPage[] = [
     ctaTitle: "Get Dallas Quantities Before the Bid Deadline",
     ctaBody: "Upload your plans to Construction Estimations for Dallas construction estimating with a free quote before work starts.",
   },
-  {
-    key: "fortWorth",
-    slug: "texas/fort-worth-construction-estimating",
-    city: "Fort Worth",
-    state: "Texas",
-    parentHref: "/texas-construction-estimating-services/",
-    parentLabel: "Texas construction estimating",
-    title: "Fort Worth Construction Estimating | Free Quote",
-    description: "Fort Worth construction estimating for commercial and trade bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
-    heroTitle: "Fort Worth Construction Estimating for Bid Day",
-    heroBody: "We measure Fort Worth drawings and price labor and material to the project ZIP code. Upload the set, approve a free quote, and receive the estimate in 24 to 48 hours.",
-    upload: "Upload Fort Worth Plans",
-    note: "Free quote first. We estimate from plans. We do not pull Fort Worth permits or claim a local office.",
-    answerTitle: "What Fort Worth Construction Estimating Includes",
-    answer: "We measure the trades on your set and we price a Fort Worth ZIP code. Public wage lines appear only when the bid documents require them.",
-    factsTitle: "Fort Worth Facts That Change an Estimate",
-    facts: [
-      { label: "Permits", body: "The City of Fort Worth Development Services reviews building permits in the city." },
-      { label: "Codes", body: "Fort Worth adopts ICC codes on its own cycle. Confirm the edition on the permit set." },
-      { label: "Climate", body: "Tarrant County sits in the North Texas hot-humid region. Confirm the IECC zone on the energy forms." },
-      { label: "Soils", body: "Expansive soils are common. Foundation quantities follow the geotech report." },
-      { label: "Wind", body: "Wind design is site specific. We follow the structural notes, not a statewide default." },
-      { label: "Licensing", body: "No statewide general contractor license. The city may still require registration." },
-    ],
-    services: [
-      trade("Commercial Estimating", "/commercial-estimating-service/", "Commercial shells and interiors"),
-      trade("Concrete Estimating", "/concrete-estimating-services/", "Foundations and flatwork"),
-      trade("Sitework Estimating", "/sitework-estimating-services/", "Pads and utilities"),
-      trade("Electrical Estimating", "/electrical-estimating-services/", "Power and lighting"),
-    ],
-    siblings: [
-      { title: "Dallas", href: "/texas/dallas-construction-estimating/" },
-      { title: "Austin", href: "/texas/austin-construction-estimating/" },
-      { title: "Houston", href: "/texas/houston-construction-estimating/" },
-    ],
-    faq: [
-      { question: "How much does Fort Worth construction estimating cost?", answer: "The quote follows sheet count, trades, and deadline. Construction Estimations shows that price before work starts." },
-      { question: "Is this the same as Dallas estimating?", answer: "The remote steps match. The ZIP code, city code, and soil report do not. Send the Fort Worth set for a Fort Worth price." },
-      { question: "Can I hire construction estimators for one bid?", answer: "Yes. One project or ongoing support. Each job starts with a free quote." },
-      { question: "Do you price prevailing wage?", answer: "Yes, when the Fort Worth public bid names a wage schedule. Send that schedule with the plans." },
-      { question: "How fast is delivery?", answer: "Most estimates return in 24 to 48 hours." },
-      { question: "Do you pull Fort Worth permits?", answer: "No. We estimate from the documents you upload." },
-    ],
-    ctaTitle: "Upload the Fort Worth Set",
-    ctaBody: "Upload your plans to Construction Estimations for Fort Worth construction estimating with a free quote before work starts.",
-  },
+  fortWorthCity,
   {
     key: "austin",
     slug: "texas/austin-construction-estimating",
@@ -258,53 +250,7 @@ export const cities: CityPage[] = [
     ctaTitle: "Send the San Antonio Drawings",
     ctaBody: "Upload your plans to Construction Estimations for San Antonio construction estimating with a free quote before work starts.",
   },
-  {
-    key: "losAngeles",
-    slug: "california/los-angeles-construction-estimating",
-    city: "Los Angeles",
-    state: "California",
-    parentHref: "/california-construction-estimating-services/",
-    parentLabel: "California construction estimating",
-    title: "Los Angeles Construction Estimating | Free Quote",
-    description: "Los Angeles construction estimating for commercial and trade bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
-    heroTitle: "Los Angeles Construction Estimating for Bid Day",
-    heroBody: "We measure Los Angeles drawings and price labor and material to the project ZIP code. Upload the set, approve a free quote, and receive the estimate in 24 to 48 hours.",
-    upload: "Upload Los Angeles Plans",
-    note: "Free quote first. We estimate from plans. We do not pull LADBS permits or hold a CSLB license for you.",
-    answerTitle: "What Los Angeles Construction Estimating Includes",
-    answer: "We measure the sheets you send, including seismic and Title 24 notes when they change quantities, then we price a Los Angeles ZIP code.",
-    factsTitle: "Los Angeles Facts That Change an Estimate",
-    facts: [
-      { label: "Permits", body: "The Los Angeles Department of Building and Safety reviews permits in the city." },
-      { label: "Codes", body: "Los Angeles enforces the California Building Standards Code with local amendments." },
-      { label: "Energy", body: "Title 24 climate zones in the Los Angeles basin are often zone 8, 9, or 10. Use the zone on the energy forms." },
-      { label: "Seismic", body: "Much of the city falls in a high seismic design category. We follow the structural sheets." },
-      { label: "Hillsides", body: "Hillside and wildland-urban interface rules apply only where the site and the code notes require them." },
-      { label: "Wages", body: "California public works use Department of Industrial Relations prevailing wage when the bid requires it." },
-    ],
-    services: [
-      trade("Commercial Estimating", "/commercial-estimating-service/", "Cores, podiums, and TI work"),
-      trade("Electrical Estimating", "/electrical-estimating-services/", "Power and lighting"),
-      trade("Plumbing Estimating", "/plumbing-estimating-services/", "Fixtures and piping"),
-      trade("Drywall Estimating", "/drywall-estimating-services/", "Walls and ceilings"),
-      trade("HVAC Estimating", "/hvac-estimating-services/", "Equipment and distribution"),
-    ],
-    siblings: [
-      { title: "San Diego", href: "/california/san-diego-construction-estimating/" },
-      { title: "San Francisco", href: "/california/san-francisco-construction-estimating/" },
-      { title: "California", href: "/california-construction-estimating-services/" },
-    ],
-    faq: [
-      { question: "How much does Los Angeles construction estimating cost?", answer: "Sheet count, trades, and the deadline set the fee. You receive a free quote before work starts." },
-      { question: "Do you price Title 24 quantities?", answer: "Yes, when the energy forms are in the upload. We follow the climate zone printed on those forms." },
-      { question: "Can I hire construction estimators in Los Angeles for one bid?", answer: "Yes. One project or ongoing bid support. We work remotely and price the ZIP code." },
-      { question: "Do you have an office near me in Los Angeles?", answer: "No. ZIP-code pricing covers local labor and material rates without a local office." },
-      { question: "How fast is a Los Angeles takeoff?", answer: "Most estimates return in 24 to 48 hours. Seismic-heavy sets can take longer." },
-      { question: "Do you pull LADBS permits?", answer: "No. We estimate. Your team submits the permit." },
-    ],
-    ctaTitle: "Upload the Los Angeles Plan Set",
-    ctaBody: "Upload your plans to Construction Estimations for Los Angeles construction estimating with a free quote before work starts.",
-  },
+  losAngelesCity,
   {
     key: "sanDiego",
     slug: "california/san-diego-construction-estimating",
@@ -351,192 +297,10 @@ export const cities: CityPage[] = [
     ctaTitle: "Send the San Diego Drawings",
     ctaBody: "Upload your plans to Construction Estimations for San Diego construction estimating with a free quote before work starts.",
   },
-  {
-    key: "sanFrancisco",
-    slug: "california/san-francisco-construction-estimating",
-    city: "San Francisco",
-    state: "California",
-    parentHref: "/california-construction-estimating-services/",
-    parentLabel: "California construction estimating",
-    title: "San Francisco Construction Estimating | Free Quote",
-    description: "San Francisco construction estimating for commercial and trade bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
-    heroTitle: "San Francisco Construction Estimating for Bid Day",
-    heroBody: "We measure San Francisco drawings and price labor and material to the project ZIP code. Upload the set, approve a free quote, and receive the estimate in 24 to 48 hours.",
-    upload: "Upload San Francisco Plans",
-    note: "Free quote first. We estimate from plans. We do not pull DBI permits or claim a San Francisco office.",
-    answerTitle: "What San Francisco Construction Estimating Includes",
-    answer: "We measure the sheets you send, including seismic and existing-building notes when they change quantities, then we price a San Francisco ZIP code.",
-    factsTitle: "San Francisco Facts That Change an Estimate",
-    facts: [
-      { label: "Permits", body: "The San Francisco Department of Building Inspection reviews building permits." },
-      { label: "Codes", body: "San Francisco enforces the California Building Standards Code with local amendments." },
-      { label: "Energy", body: "San Francisco is commonly Title 24 climate zone 3. Confirm the zone on the energy forms." },
-      { label: "Seismic", body: "The city is a high-seismic region. Soft-story and existing-building notes change retrofit scope when shown." },
-      { label: "Site", body: "Some neighborhoods have liquefaction or steep-slope conditions. We follow the geotech report." },
-      { label: "Wages", body: "Public works use California prevailing wage when the bid requires it." },
-    ],
-    services: [
-      trade("Commercial Estimating", "/commercial-estimating-service/", "TI, seismic, and core work"),
-      trade("Electrical Estimating", "/electrical-estimating-services/", "Power and lighting"),
-      trade("Plumbing Estimating", "/plumbing-estimating-services/", "Fixtures and piping"),
-      trade("Drywall Estimating", "/drywall-estimating-services/", "Interior partitions"),
-    ],
-    siblings: [
-      { title: "Los Angeles", href: "/california/los-angeles-construction-estimating/" },
-      { title: "San Diego", href: "/california/san-diego-construction-estimating/" },
-      { title: "California", href: "/california-construction-estimating-services/" },
-    ],
-    faq: [
-      { question: "How much does San Francisco construction estimating cost?", answer: "The fee follows sheet count, existing-building notes, and the deadline. You get a free quote first." },
-      { question: "Do you price soft-story retrofit work?", answer: "Yes, when the structural drawings show that scope. We do not add it to a set that does not include it." },
-      { question: "Can I hire estimators for one San Francisco bid?", answer: "Yes. One project or ongoing support. Each upload starts with a free quote." },
-      { question: "Do you have an office near me in San Francisco?", answer: "No. We price the ZIP code remotely." },
-      { question: "How fast is delivery?", answer: "Most estimates return in 24 to 48 hours." },
-      { question: "Do you file with San Francisco DBI?", answer: "No. We estimate. Your team files the permit." },
-    ],
-    ctaTitle: "Upload the San Francisco Set",
-    ctaBody: "Upload your plans to Construction Estimations for San Francisco construction estimating with a free quote before work starts.",
-  },
-  {
-    key: "jacksonville",
-    slug: "florida/jacksonville-construction-estimating",
-    city: "Jacksonville",
-    state: "Florida",
-    parentHref: "/florida-construction-estimating-services/",
-    parentLabel: "Florida construction estimating",
-    title: "Jacksonville Construction Estimating | Free Quote",
-    description: "Jacksonville construction estimating for commercial and trade bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
-    heroTitle: "Jacksonville Construction Estimating for Bid Day",
-    heroBody: "We measure Jacksonville drawings and price labor and material to the project ZIP code. Upload plans, approve a free quote, and receive the estimate in 24 to 48 hours.",
-    upload: "Upload Jacksonville Plans",
-    note: "Free quote first. We estimate from plans. We do not pull city permits or claim a Jacksonville office.",
-    answerTitle: "What Jacksonville Construction Estimating Includes",
-    answer: "We measure the trades on your set and we price a Jacksonville ZIP code. Wind and flood notes stay in the estimate when the drawings show them. Jacksonville is outside the High-Velocity Hurricane Zone.",
-    factsTitle: "Jacksonville Facts That Change an Estimate",
-    facts: [
-      { label: "Permits", body: "The City of Jacksonville Building Inspection Division reviews permits for the consolidated city and Duval County." },
-      { label: "Code", body: "Projects follow the Florida Building Code. Confirm the edition on the permit set." },
-      { label: "Climate", body: "Northeast Florida is commonly energy climate zone 2." },
-      { label: "Wind", body: "Coastal and river sites carry design wind speeds. We follow the structural wind notes." },
-      { label: "Flood", body: "Mapped flood zones along the St. Johns River and the coast change floor elevation when shown." },
-      { label: "HVHZ", body: "Jacksonville is not in the Miami-Dade and Broward High-Velocity Hurricane Zone." },
-    ],
-    services: [
-      trade("Commercial Estimating", "/commercial-estimating-service/", "Commercial and multifamily bids"),
-      trade("Roofing Estimating", "/roofing-estimating-services/", "Wind-rated roof packages"),
-      trade("Electrical Estimating", "/electrical-estimating-services/", "Power and lighting"),
-      trade("Plumbing Estimating", "/plumbing-estimating-services/", "Fixtures and piping"),
-      trade("Concrete Estimating", "/concrete-estimating-services/", "Foundations and slabs"),
-    ],
-    siblings: [
-      { title: "Tampa", href: "/florida/tampa-construction-estimating/" },
-      { title: "Miami", href: "/florida/miami-construction-estimating/" },
-      { title: "Florida", href: "/florida-construction-estimating-services/" },
-    ],
-    faq: [
-      { question: "How much does Jacksonville construction estimating cost?", answer: "The fee follows the drawings, the trades, and the bid date. You get a free quote first." },
-      { question: "Is Jacksonville in the HVHZ?", answer: "No. Miami-Dade and Broward are the High-Velocity Hurricane Zone. We still price the wind notes on a Jacksonville set." },
-      { question: "Can I hire estimators for one Jacksonville bid?", answer: "Yes. One project or ongoing help. Each job starts with a free quote." },
-      { question: "Do you work near me in Jacksonville?", answer: "We price Jacksonville ZIP codes online. We do not keep a local office." },
-      { question: "How fast is delivery?", answer: "Most estimates return in 24 to 48 hours." },
-      { question: "Do you pull Jacksonville permits?", answer: "No. We estimate from the plans." },
-    ],
-    ctaTitle: "Send the Jacksonville Plans",
-    ctaBody: "Upload your plans to Construction Estimations for Jacksonville construction estimating with a free quote before work starts.",
-  },
-  {
-    key: "tampa",
-    slug: "florida/tampa-construction-estimating",
-    city: "Tampa",
-    state: "Florida",
-    parentHref: "/florida-construction-estimating-services/",
-    parentLabel: "Florida construction estimating",
-    title: "Tampa Construction Estimating | Free Quote",
-    description: "Tampa construction estimating for commercial and trade bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
-    heroTitle: "Tampa Construction Estimating for Bid Day",
-    heroBody: "We measure Tampa drawings and price labor and material to the project ZIP code. Upload the set, approve a free quote, and receive the estimate in 24 to 48 hours.",
-    upload: "Upload Tampa Plans",
-    note: "Free quote first. We estimate from plans. We do not pull Tampa permits or claim a Tampa office.",
-    answerTitle: "What Tampa Construction Estimating Includes",
-    answer: "We measure the sheets you send and we price a Tampa ZIP code. Wind and flood items stay on their own lines when the drawings require them.",
-    factsTitle: "Tampa Facts That Change an Estimate",
-    facts: [
-      { label: "Permits", body: "The City of Tampa Construction Services Division reviews building permits in the city." },
-      { label: "Code", body: "Tampa enforces the Florida Building Code. Hillsborough County reviews work outside the city." },
-      { label: "Climate", body: "The Tampa Bay area is commonly energy climate zone 2." },
-      { label: "Wind", body: "Design wind speed is on the structural sheets. We measure the roof and openings those notes require." },
-      { label: "Flood", body: "Coastal and river flood zones change finished-floor scope when the civil set shows them." },
-      { label: "HVHZ", body: "Tampa is not in the Miami-Dade and Broward High-Velocity Hurricane Zone." },
-    ],
-    services: [
-      trade("Commercial Estimating", "/commercial-estimating-service/", "Multifamily and commercial bids"),
-      trade("Roofing Estimating", "/roofing-estimating-services/", "Wind-rated roofs"),
-      trade("HVAC Estimating", "/hvac-estimating-services/", "Cooling equipment"),
-      trade("Plumbing Estimating", "/plumbing-estimating-services/", "Fixtures and piping"),
-    ],
-    siblings: [
-      { title: "Miami", href: "/florida/miami-construction-estimating/" },
-      { title: "Jacksonville", href: "/florida/jacksonville-construction-estimating/" },
-      { title: "Florida", href: "/florida-construction-estimating-services/" },
-    ],
-    faq: [
-      { question: "How much does Tampa construction estimating cost?", answer: "The quote follows sheet count, trades, and deadline. The quote is free. The estimate is priced." },
-      { question: "Do you price Tampa wind requirements?", answer: "Yes, when the structural wind notes are on the set. We do not copy Miami HVHZ rules onto a Tampa job." },
-      { question: "Can I hire an estimator for one Tampa bid?", answer: "Yes. One project or a full bid calendar. Each job starts with a free quote." },
-      { question: "Do you work near me in Tampa?", answer: "We price Tampa ZIP codes remotely. We do not keep a local office." },
-      { question: "How fast is delivery?", answer: "Most estimates return in 24 to 48 hours." },
-      { question: "Do you pull Tampa permits?", answer: "No. We estimate from the documents." },
-    ],
-    ctaTitle: "Upload the Tampa Drawings",
-    ctaBody: "Upload your plans to Construction Estimations for Tampa construction estimating with a free quote before work starts.",
-  },
-  {
-    key: "miami",
-    slug: "florida/miami-construction-estimating",
-    city: "Miami",
-    state: "Florida",
-    parentHref: "/florida-construction-estimating-services/",
-    parentLabel: "Florida construction estimating",
-    title: "Miami Construction Estimating | Free Quote",
-    description: "Miami construction estimating for HVHZ commercial and trade bids. Upload plans, get a free quote, and ZIP-code pricing in 24 to 48 hours.",
-    heroTitle: "Miami Construction Estimating for HVHZ Bids",
-    heroBody: "We measure Miami drawings and price labor and material to the project ZIP code, including High-Velocity Hurricane Zone notes when the set requires them. Upload plans, approve a free quote, and receive the estimate in 24 to 48 hours.",
-    upload: "Upload Miami Plans",
-    note: "Free quote first. We estimate from plans. We do not pull Miami-Dade permits or claim a Miami office.",
-    answerTitle: "What Miami Construction Estimating Includes",
-    answer: "We measure doors, roofs, concrete, and MEP from your set. HVHZ product lines stay separate from inland Florida pricing when the project is in Miami-Dade.",
-    factsTitle: "Miami Facts That Change an Estimate",
-    facts: [
-      { label: "Permits", body: "Miami-Dade County Regulatory and Economic Resources reviews building permits for the unincorporated county, and the City of Miami reviews work inside the city." },
-      { label: "Code", body: "Projects follow the Florida Building Code. Confirm the edition on the permit set." },
-      { label: "HVHZ", body: "Miami-Dade is a High-Velocity Hurricane Zone with product-approval rules." },
-      { label: "Climate", body: "Miami-Dade is commonly energy climate zone 1." },
-      { label: "Flood", body: "Coastal flood zones change floor elevation and foundation scope when the civil sheets show them." },
-      { label: "Wind", body: "Impact openings and roof tie-downs follow the wind design on the structural set." },
-    ],
-    services: [
-      trade("Commercial Estimating", "/commercial-estimating-service/", "Towers, podiums, and hospitality"),
-      trade("Roofing Estimating", "/roofing-estimating-services/", "HVHZ roof assemblies"),
-      trade("Openings Estimating", "/openings-estimating-services/", "Impact doors and windows"),
-      trade("Concrete Estimating", "/concrete-estimating-services/", "Foundations and decks"),
-      trade("MEP Estimating", "/mep-estimating-services/", "Combined systems"),
-    ],
-    siblings: [
-      { title: "Tampa", href: "/florida/tampa-construction-estimating/" },
-      { title: "Jacksonville", href: "/florida/jacksonville-construction-estimating/" },
-      { title: "Florida", href: "/florida-construction-estimating-services/" },
-    ],
-    faq: [
-      { question: "How much does Miami construction estimating cost?", answer: "HVHZ product lines and sheet count change the fee. You get a free quote before work starts." },
-      { question: "Do you price Miami-Dade product approvals?", answer: "Yes, when the drawings name the HVHZ products. We list them apart from a standard Florida opening." },
-      { question: "Is Broward the same page?", answer: "Broward is also HVHZ. Send the Broward ZIP code so we price that city, not a Miami default." },
-      { question: "Can I hire estimators for one Miami bid?", answer: "Yes. One project or ongoing support. Each job starts with a free quote." },
-      { question: "Do you work near me in Miami?", answer: "We price Miami ZIP codes online. We do not keep a Miami office." },
-      { question: "Do you pull Miami-Dade permits?", answer: "No. We estimate from the plans." },
-    ],
-    ctaTitle: "Upload the Miami HVHZ Set",
-    ctaBody: "Upload your plans to Construction Estimations for Miami construction estimating with a free quote before work starts.",
-  },
+  sanFranciscoCity,
+  jacksonvilleCity,
+  tampaCity,
+  miamiCity,
 ];
 
 export const cityBySlug = Object.fromEntries(cities.map((city) => [city.slug, city]));
