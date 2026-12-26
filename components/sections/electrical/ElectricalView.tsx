@@ -99,9 +99,8 @@ export function ElectricalView() {
             <FramedImage
               section="electrical"
               slotId="hero-main"
-              alt="Electrical estimating takeoff of power distribution, lighting fixtures, conduit, and wire runs"
-              width={640}
-              height={440}
+              brief="Electrical estimating takeoff of power distribution, lighting fixtures, conduit, and wire runs"
+              ratio="4 / 3"
               sizes="(min-width: 1024px) 440px, 100vw"
               priority
               className="w-full"
@@ -110,14 +109,13 @@ export function ElectricalView() {
         </div>
       </section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="electrical"
             slotId="cover-plans"
-            alt="Marked-up commercial electrical floor plan showing panel feeders and lighting circuits"
-            width={560}
-            height={420}
+            brief="Marked-up commercial electrical floor plan showing panel feeders and lighting circuits"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 460px, 100vw"
             className="w-full"
           />
@@ -146,7 +144,7 @@ export function ElectricalView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{electrical.systemsTable.title}</h2>
         <p className={body}>{electrical.systemsTable.intro}</p>
         <DataTable
@@ -156,7 +154,7 @@ export function ElectricalView() {
         />
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <h2 className={heading}>{electrical.technicalDepth.title}</h2>
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {electrical.technicalDepth.cards.map((card) => (
@@ -168,7 +166,7 @@ export function ElectricalView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{electrical.projectTypes.title}</h2>
         <p className={body}>{electrical.projectTypes.intro}</p>
         <DataTable
@@ -197,7 +195,7 @@ export function ElectricalView() {
         </p>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{electrical.comparison.title}</h2>
@@ -211,16 +209,15 @@ export function ElectricalView() {
           <FramedImage
             section="electrical"
             slotId="types-main"
-            alt="Electrical estimate Excel workbook showing conduit, wire, and device pricing"
-            width={520}
-            height={420}
+            brief="Electrical estimate Excel workbook showing conduit, wire, and device pricing"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 420px, 100vw"
             className="w-full"
           />
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{electrical.deliverablesAndChecklist.title}</h2>
         <p className={body}>{electrical.deliverablesAndChecklist.intro}</p>
         <div className="mt-8 grid gap-8 lg:grid-cols-3">
@@ -264,7 +261,7 @@ export function ElectricalView() {
 
       <ElectricalFaq />
 
-      <Section tone="tint">
+      <Section tint>
         <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
           <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
             {electrical.finalCta.title}
@@ -279,7 +276,9 @@ export function ElectricalView() {
         </div>
       </Section>
 
-      <UploadForm id="upload" />
+      <Section id="upload">
+        <UploadForm />
+      </Section>
     </>
   );
 }

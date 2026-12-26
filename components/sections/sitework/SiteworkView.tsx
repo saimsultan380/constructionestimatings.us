@@ -99,9 +99,8 @@ export function SiteworkView() {
             <FramedImage
               section="sitework"
               slotId="hero-main"
-              alt="Civil sitework estimating takeoff showing grading contours, storm utilities, and paving zones"
-              width={640}
-              height={440}
+              brief="Civil sitework estimating takeoff showing grading contours, storm utilities, and paving zones"
+              ratio="4 / 3"
               sizes="(min-width: 1024px) 440px, 100vw"
               priority
               className="w-full"
@@ -110,14 +109,13 @@ export function SiteworkView() {
         </div>
       </section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="sitework"
             slotId="cover-plans"
-            alt="Marked-up civil grading and utility plan showing cut-and-fill limits and trench measurements"
-            width={560}
-            height={420}
+            brief="Marked-up civil grading and utility plan showing cut-and-fill limits and trench measurements"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 460px, 100vw"
             className="w-full"
           />
@@ -144,7 +142,7 @@ export function SiteworkView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{sitework.cutAndFill.title}</h2>
         <p className={body}>{sitework.cutAndFill.intro}</p>
         <DataTable
@@ -162,7 +160,7 @@ export function SiteworkView() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <h2 className={heading}>{sitework.scopes.title}</h2>
         <p className={body}>{sitework.scopes.intro}</p>
         <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -187,7 +185,7 @@ export function SiteworkView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{sitework.deliverables.title}</h2>
@@ -201,16 +199,15 @@ export function SiteworkView() {
           <FramedImage
             section="sitework"
             slotId="types-main"
-            alt="Sitework estimate Excel workbook with itemized earthwork, utility, and paving quantities"
-            width={520}
-            height={420}
+            brief="Sitework estimate Excel workbook with itemized earthwork, utility, and paving quantities"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 420px, 100vw"
             className="w-full"
           />
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
             <h2 className={heading}>{sitework.checklist.title}</h2>
@@ -239,7 +236,7 @@ export function SiteworkView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{sitework.customers.title}</h2>
@@ -275,7 +272,7 @@ export function SiteworkView() {
 
       <SiteworkFaq />
 
-      <Section tone="tint">
+      <Section tint>
         <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
           <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
             {sitework.finalCta.title}
@@ -290,7 +287,9 @@ export function SiteworkView() {
         </div>
       </Section>
 
-      <UploadForm id="upload" />
+      <Section id="upload">
+        <UploadForm />
+      </Section>
     </>
   );
 }

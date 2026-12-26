@@ -99,9 +99,8 @@ export function LandscapeView() {
             <FramedImage
               section="landscape"
               slotId="hero-main"
-              alt="Landscape estimating takeoff of planting beds, turf, hardscape pavers, and irrigation zones"
-              width={640}
-              height={440}
+              brief="Landscape estimating takeoff of planting beds, turf, hardscape pavers, and irrigation zones"
+              ratio="4 / 3"
               sizes="(min-width: 1024px) 440px, 100vw"
               priority
               className="w-full"
@@ -110,14 +109,13 @@ export function LandscapeView() {
         </div>
       </section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="landscape"
             slotId="cover-plans"
-            alt="Marked-up landscape planting schedule and hardscape takeoff drawing"
-            width={560}
-            height={420}
+            brief="Marked-up landscape planting schedule and hardscape takeoff drawing"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 460px, 100vw"
             className="w-full"
           />
@@ -132,7 +130,7 @@ export function LandscapeView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{landscape.takeoffScope.title}</h2>
         <p className={body}>{landscape.takeoffScope.intro}</p>
         <div className="mt-8 grid gap-5 md:grid-cols-2">
@@ -152,7 +150,7 @@ export function LandscapeView() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <h2 className={heading}>{landscape.costConversion.title}</h2>
         <p className={body}>{landscape.costConversion.intro}</p>
         <DataTable
@@ -181,7 +179,7 @@ export function LandscapeView() {
         </p>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{landscape.projectsAndAudiences.title}</h2>
         <p className={body}>{landscape.projectsAndAudiences.intro}</p>
         <div className="mt-8 grid gap-5 sm:grid-cols-2">
@@ -202,7 +200,7 @@ export function LandscapeView() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <h2 className={heading}>{landscape.deliverablesAndProcess.title}</h2>
@@ -229,9 +227,8 @@ export function LandscapeView() {
             <FramedImage
               section="landscape"
               slotId="types-main"
-              alt="Landscape estimate Excel spreadsheet and color-coded planting takeoff"
-              width={520}
-              height={380}
+              brief="Landscape estimate Excel spreadsheet and color-coded planting takeoff"
+              ratio="4 / 3"
               sizes="(min-width: 1024px) 420px, 100vw"
               className="w-full"
             />
@@ -250,7 +247,7 @@ export function LandscapeView() {
 
       <LandscapeFaq />
 
-      <Section tone="tint">
+      <Section tint>
         <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
           <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
             {landscape.finalCta.title}
@@ -265,7 +262,9 @@ export function LandscapeView() {
         </div>
       </Section>
 
-      <UploadForm id="upload" />
+      <Section id="upload">
+        <UploadForm />
+      </Section>
     </>
   );
 }

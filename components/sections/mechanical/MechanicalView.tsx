@@ -99,9 +99,8 @@ export function MechanicalView() {
             <FramedImage
               section="mechanical"
               slotId="hero-main"
-              alt="Mechanical estimating takeoff of chillers, pumps, and hydronic piping on commercial plans"
-              width={640}
-              height={440}
+              brief="Mechanical estimating takeoff of chillers, pumps, and hydronic piping on commercial plans"
+              ratio="4 / 3"
               sizes="(min-width: 1024px) 440px, 100vw"
               priority
               className="w-full"
@@ -110,14 +109,13 @@ export function MechanicalView() {
         </div>
       </section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="mechanical"
             slotId="cover-plans"
-            alt="Marked-up mechanical room drawings showing boiler, pump, and header pipe measurements"
-            width={560}
-            height={420}
+            brief="Marked-up mechanical room drawings showing boiler, pump, and header pipe measurements"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 460px, 100vw"
             className="w-full"
           />
@@ -142,7 +140,7 @@ export function MechanicalView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{mechanical.method.title}</h2>
         <p className={body}>{mechanical.method.intro}</p>
         <DataTable
@@ -160,7 +158,7 @@ export function MechanicalView() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <h2 className={heading}>{mechanical.scopes.title}</h2>
         <p className={body}>{mechanical.scopes.intro}</p>
         <p className="mt-3 max-w-[68ch] text-sm leading-[1.6] text-ink-soft">
@@ -191,7 +189,7 @@ export function MechanicalView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{mechanical.deliverables.title}</h2>
@@ -205,16 +203,15 @@ export function MechanicalView() {
           <FramedImage
             section="mechanical"
             slotId="types-main"
-            alt="Mechanical estimate spreadsheet and color-coded piping takeoff deliverables"
-            width={520}
-            height={420}
+            brief="Mechanical estimate spreadsheet and color-coded piping takeoff deliverables"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 420px, 100vw"
             className="w-full"
           />
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
             <h2 className={heading}>{mechanical.checklist.title}</h2>
@@ -243,7 +240,7 @@ export function MechanicalView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{mechanical.process.title}</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {mechanical.process.steps.map((item) => (
@@ -256,7 +253,7 @@ export function MechanicalView() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{mechanical.customers.title}</h2>
@@ -292,7 +289,7 @@ export function MechanicalView() {
 
       <MechanicalFaq />
 
-      <Section tone="tint">
+      <Section tint>
         <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
           <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
             {mechanical.finalCta.title}
@@ -307,7 +304,9 @@ export function MechanicalView() {
         </div>
       </Section>
 
-      <UploadForm id="upload" />
+      <Section id="upload">
+        <UploadForm />
+      </Section>
     </>
   );
 }

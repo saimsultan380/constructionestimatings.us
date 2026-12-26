@@ -99,9 +99,8 @@ export function FireproofingView() {
             <FramedImage
               section="fireproofing"
               slotId="hero-main"
-              alt="Fireproofing estimating takeoff of structural steel beams, columns, and firestop penetrations"
-              width={640}
-              height={440}
+              brief="Fireproofing estimating takeoff of structural steel beams, columns, and firestop penetrations"
+              ratio="4 / 3"
               sizes="(min-width: 1024px) 440px, 100vw"
               priority
               className="w-full"
@@ -110,14 +109,13 @@ export function FireproofingView() {
         </div>
       </section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-[0.95fr_1.05fr]">
           <FramedImage
             section="fireproofing"
             slotId="cover-plans"
-            alt="Marked-up structural steel framing plan showing fire-resistance ratings and SFRM thickness zones"
-            width={560}
-            height={420}
+            brief="Marked-up structural steel framing plan showing fire-resistance ratings and SFRM thickness zones"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 460px, 100vw"
             className="w-full"
           />
@@ -146,7 +144,7 @@ export function FireproofingView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{fireproofing.fireproofingVsFirestopping.title}</h2>
         <p className={body}>{fireproofing.fireproofingVsFirestopping.intro}</p>
         <DataTable
@@ -156,7 +154,7 @@ export function FireproofingView() {
         />
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <h2 className={heading}>{fireproofing.systems.title}</h2>
         <p className={body}>{fireproofing.systems.intro}</p>
         <div className="mt-8 grid gap-5 md:grid-cols-3">
@@ -179,7 +177,7 @@ export function FireproofingView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <div className="grid items-start gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <h2 className={heading}>{fireproofing.measurementTable.title}</h2>
@@ -204,16 +202,15 @@ export function FireproofingView() {
           <FramedImage
             section="fireproofing"
             slotId="types-main"
-            alt="Fireproofing estimate Excel sheet with board-foot steel calculations and firestop counts"
-            width={520}
-            height={420}
+            brief="Fireproofing estimate Excel sheet with board-foot steel calculations and firestop counts"
+              ratio="4 / 3"
             sizes="(min-width: 1024px) 420px, 100vw"
             className="w-full"
           />
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <h2 className={heading}>{fireproofing.projectsAndCosts.title}</h2>
         <p className={body}>{fireproofing.projectsAndCosts.intro}</p>
         <div className="mt-8 grid gap-5 sm:grid-cols-2">
@@ -234,7 +231,7 @@ export function FireproofingView() {
         </div>
       </Section>
 
-      <Section tone="tint">
+      <Section tint>
         <h2 className={heading}>{fireproofing.checklistAndDeliverables.title}</h2>
         <p className={body}>{fireproofing.checklistAndDeliverables.intro}</p>
         <div className="mt-8 grid gap-8 lg:grid-cols-3">
@@ -278,7 +275,7 @@ export function FireproofingView() {
 
       <FireproofingFaq />
 
-      <Section tone="tint">
+      <Section tint>
         <div className="rounded-2xl border border-line bg-surface p-8 text-center lg:p-12">
           <h2 className="font-heading text-[28px] font-semibold leading-[1.15] text-ink lg:text-[36px]">
             {fireproofing.finalCta.title}
@@ -293,7 +290,9 @@ export function FireproofingView() {
         </div>
       </Section>
 
-      <UploadForm id="upload" />
+      <Section id="upload">
+        <UploadForm />
+      </Section>
     </>
   );
 }
