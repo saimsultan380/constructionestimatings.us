@@ -376,6 +376,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: absoluteUrl("/blog/"),
+      lastModified: "2026-12-29",
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: absoluteUrl("/cost-to-build-a-garage/"),
+      lastModified: "2026-12-29",
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: absoluteUrl("/contact/"),
       lastModified: "2026-11-07",
       changeFrequency: "monthly",

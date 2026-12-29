@@ -697,6 +697,7 @@ export const homepage = {
     { href: "/concrete-estimating-services/", label: "Trades", menu: "trades" as const },
     { href: "/texas-construction-estimating-services/", label: "Areas", menu: "areas" as const },
     { href: "/pricing/", label: "Pricing" },
+    { href: "/blog/", label: "Blog" },
     { href: "/about/", label: "About" },
     { href: "/contact/", label: "Contact" },
   ],
