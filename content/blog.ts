@@ -42,7 +42,8 @@ export const blogPosts: BlogPost[] = [
       "Discover the cost to build a garage, compare one, two and three car garage prices & understand garage addition costs, materials, labor & permits as you plan.",
     excerpt:
       "Compare 2026 planning ranges for one-car, two-car, three-car, attached, and detached garages, plus square-foot benchmarks, addition pricing, and key cost factors.",
-    imageAlt: "Garage construction blueprint showing slab, framing, roofing, and two-car door layout",
+    imageSrc: "/images/blog/cost-to-build-a-garage.jpg",
+    imageAlt: "Cost to Build a Garage $20K-$60K+ blueprint and framing illustration",
     imagePlaceholderLabel: "Featured garage construction image (upload ready)",
   },
 ];

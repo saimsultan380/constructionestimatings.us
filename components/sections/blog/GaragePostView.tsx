@@ -70,13 +70,13 @@ export function GaragePostView() {
           </div>
 
           <div className="blueprint-grid rounded-xl border border-line p-4 lg:p-6">
-            <div className="aspect-[4/3] overflow-hidden rounded-lg border border-line bg-surface-tint">
+            <div className="aspect-[16/9] overflow-hidden rounded-lg border border-line bg-surface-tint">
               {post.imageSrc ? (
                 <Image
                   src={post.imageSrc}
                   alt={post.imageAlt}
-                  width={640}
-                  height={480}
+                  width={1280}
+                  height={720}
                   priority
                   className="h-full w-full object-cover"
                 />
