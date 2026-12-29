@@ -160,7 +160,7 @@ export function GaragePostView() {
             <div key={item.label} className="rounded-xl border border-line bg-surface-tint p-5">
               <h3 className="font-heading text-lg font-semibold text-ink">{item.label.replace(":", "")}</h3>
               <p className="mt-2 text-sm leading-[1.6] text-ink-soft">{item.body}</p>
-              {item.href && (
+              {"href" in item && item.href && (
                 <Link
                   href={item.href}
                   className="mt-3 inline-block text-sm font-semibold text-brand underline underline-offset-4 hover:text-ink"
