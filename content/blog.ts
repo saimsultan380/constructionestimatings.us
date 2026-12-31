@@ -46,6 +46,36 @@ export const blogPosts: BlogPost[] = [
     imageAlt: "Cost to Build a Garage $20K-$60K+ blueprint and framing illustration",
     imagePlaceholderLabel: "Featured garage construction image (upload ready)",
   },
+  {
+    slug: "how-much-does-it-cost-to-build-a-bowling-alley",
+    href: "/how-much-does-it-cost-to-build-a-bowling-alley/",
+    category: "Cost Guides",
+    publishedAt: "2026-12-31",
+    readTime: "10 min read",
+    title: "How Much Does It Cost to Build a Bowling Alley? Complete US Cost Guide",
+    seoTitle: "How Much Does It Cost to Build a Bowling Alley in the USA?",
+    seoDescription:
+      "How much does it cost to build a bowling alley? Explore home and commercial bowling lane costs, installation, lane sizes, dimensions, and construction costs.",
+    excerpt:
+      "Compare residential, mini, and commercial bowling center construction costs, lane installation pricing, pinsetter expenses, USBC dimensions, and a 12-lane sample budget.",
+    imageAlt: "Bowling alley construction and lane layout cost guide",
+    imagePlaceholderLabel: "Featured bowling alley image (upload ready)",
+  },
+  {
+    slug: "cost-to-build-a-quadplex",
+    href: "/cost-to-build-a-quadplex/",
+    category: "Cost Guides",
+    publishedAt: "2026-12-31",
+    readTime: "11 min read",
+    title: "Cost to Build a Quadplex in the USA: A Complete Fourplex Building Guide",
+    seoTitle: "Cost to Build a Quadplex in the USA: Full Construction Guide",
+    seoDescription:
+      "Explore the cost to build a quadplex in the USA, including fourplex construction cost per square foot, labor, materials, permits and detailed cost estimates.",
+    excerpt:
+      "Explore fourplex construction costs per square foot and per unit, trade-by-trade cost breakdowns, a 4,000 sq. ft. sample estimate, and hard vs. soft cost planning.",
+    imageAlt: "Quadplex four-unit residential building construction cost guide",
+    imagePlaceholderLabel: "Featured quadplex construction image (upload ready)",
+  },
 ];
 
 export const garageArticle = {
