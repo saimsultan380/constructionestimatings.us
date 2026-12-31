@@ -58,6 +58,7 @@ export const blogPosts: BlogPost[] = [
       "How much does it cost to build a bowling alley? Explore home and commercial bowling lane costs, installation, lane sizes, dimensions, and construction costs.",
     excerpt:
       "Compare residential, mini, and commercial bowling center construction costs, lane installation pricing, pinsetter expenses, USBC dimensions, and a 12-lane sample budget.",
+    imageSrc: "/bowling-alley-cost-guide.jpg",
     imageAlt: "Bowling alley construction and lane layout cost guide",
     imagePlaceholderLabel: "Featured bowling alley image (upload ready)",
   },
@@ -73,6 +74,7 @@ export const blogPosts: BlogPost[] = [
       "Explore the cost to build a quadplex in the USA, including fourplex construction cost per square foot, labor, materials, permits and detailed cost estimates.",
     excerpt:
       "Explore fourplex construction costs per square foot and per unit, trade-by-trade cost breakdowns, a 4,000 sq. ft. sample estimate, and hard vs. soft cost planning.",
+    imageSrc: "/quadplex-cost-guide.jpg",
     imageAlt: "Quadplex four-unit residential building construction cost guide",
     imagePlaceholderLabel: "Featured quadplex construction image (upload ready)",
   },
